@@ -2,20 +2,20 @@
 // 직접 편집 금지
 window.APP_DATA = {
   "meta": {
-    "generated_at": "2026-11-27T00:02:52",
+    "generated_at": "2026-11-28T19:35:42",
     "source_file": "2026 가계부.xlsx",
     "current_month": "11월"
   },
   "summary": {
-    "total_wealth": 5464.47,
+    "total_wealth": 5299.93,
     "cash_total": 497.63,
     "saving": 5113.15,
     "prev_balance": 4744.73,
-    "card_balance": -146.31,
-    "net": 351.32,
+    "card_balance": -310.85,
+    "net": 186.78,
     "total_positive": 5610.78,
-    "total_negative": -2070.17,
-    "net_worth": 3540.61
+    "total_negative": -2488.32,
+    "net_worth": 3122.46
   },
   "accounts": [
     {
@@ -39,10 +39,10 @@ window.APP_DATA = {
       "logo": "CS",
       "logo_bg": "#1d4f8b",
       "logo_fg": "#fff",
-      "balance": 0.0,
+      "balance": -161.55,
       "prev_balance": -76.01,
       "income": 155.84,
-      "expense": 79.83
+      "expense": 241.38
     },
     {
       "key": "Chase Marriott",
@@ -65,10 +65,10 @@ window.APP_DATA = {
       "logo": "D",
       "logo_bg": "#7c1d1d",
       "logo_fg": "#fca5a5",
-      "balance": -146.31,
+      "balance": -149.3,
       "prev_balance": -31.97,
       "income": 57.96,
-      "expense": 172.3
+      "expense": 175.29
     },
     {
       "key": "Robinhood Bank",
@@ -78,10 +78,10 @@ window.APP_DATA = {
       "logo": "RB",
       "logo_bg": "#0a572b",
       "logo_fg": "#00C896",
-      "balance": -1923.86,
+      "balance": -2177.47,
       "prev_balance": -2912.39,
       "income": 2895.65,
-      "expense": 1907.12
+      "expense": 2160.73
     },
     {
       "key": "Robinhood",
@@ -111,8 +111,8 @@ window.APP_DATA = {
     }
   ],
   "group_totals": {
-    "현금성 자산": -1426.23,
-    "신용카드 (부채)": -146.31,
+    "현금성 자산": -1679.84,
+    "신용카드 (부채)": -310.85,
     "투자 자산": 5113.15
   },
   "categories": {
@@ -131,7 +131,7 @@ window.APP_DATA = {
       },
       {
         "name": "구독",
-        "amount": 74.99
+        "amount": 77.98
       },
       {
         "name": "가족지원",
@@ -145,15 +145,15 @@ window.APP_DATA = {
     "variable": [
       {
         "name": "식비",
-        "amount": 886.08
+        "amount": 1194.04
       },
       {
         "name": "생활용품",
-        "amount": 708.66
+        "amount": 715.86
       },
       {
         "name": "건강/의료",
-        "amount": 23.69
+        "amount": 123.69
       },
       {
         "name": "여행",
@@ -266,7 +266,7 @@ window.APP_DATA = {
       ]
     }
   },
-  "category_total": 6599.53,
+  "category_total": 7017.68,
   "monthly": {
     "2026-01": {
       "expense": 5879.41,
@@ -879,10 +879,10 @@ window.APP_DATA = {
       }
     },
     "2026-11": {
-      "expense": 6599.53,
+      "expense": 7017.68,
       "income": 3214.65,
-      "fixed": 4429.07,
-      "variable": 2170.46,
+      "fixed": 4432.06,
+      "variable": 2585.62,
       "invest_deposit": 0.0,
       "categories": {
         "fixed": [
@@ -900,7 +900,7 @@ window.APP_DATA = {
           },
           {
             "name": "구독",
-            "amount": 74.99
+            "amount": 77.98
           },
           {
             "name": "가족지원",
@@ -914,15 +914,15 @@ window.APP_DATA = {
         "variable": [
           {
             "name": "식비",
-            "amount": 886.08
+            "amount": 1194.04
           },
           {
             "name": "생활용품",
-            "amount": 708.66
+            "amount": 715.86
           },
           {
             "name": "건강/의료",
-            "amount": 23.69
+            "amount": 123.69
           },
           {
             "name": "여행",
@@ -3241,6 +3241,51 @@ window.APP_DATA = {
       "subcategory": "입금",
       "memo": "입금 내역",
       "type": "income"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "구독",
+      "subcategory": "클라우드",
+      "memo": "Apple",
+      "account": "Discover",
+      "amount": 2.99,
+      "type": "fixed"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "식비",
+      "subcategory": "외식",
+      "memo": "점심 - 곱창스토리",
+      "account": "Chase Sphire",
+      "amount": 161.55,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "식비",
+      "subcategory": "술/유흥",
+      "memo": "Binny’s",
+      "account": "Robinhood Bank",
+      "amount": 146.41,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "생활용품",
+      "subcategory": "소모품",
+      "memo": "Amazon -  dish cloth",
+      "account": "Robinhood Bank",
+      "amount": 7.2,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "건강/의료",
+      "subcategory": "운동/스포츠",
+      "memo": "Planet Rock",
+      "account": "Robinhood Bank",
+      "amount": 100.0,
+      "type": "variable"
     },
     {
       "date": "2026-11-26",
@@ -12382,11 +12427,11 @@ window.APP_DATA = {
     "as_of": "2026-11-25",
     "value": 0,
     "cost": 0,
-    "unreal": 928.45,
+    "unreal": 2148.24,
     "trade_pl": 37314.91,
     "income_total": 2144.16,
     "realized_total": 39459.07,
-    "total_pl": 40387.52,
+    "total_pl": 41607.31,
     "ytd_income": 1031.52,
     "ytd_realized": 38153.78,
     "holdings": [],
@@ -12396,76 +12441,76 @@ window.APP_DATA = {
         "cost": 27756.22,
         "trade_pl": 21109.68,
         "income": 1364.88,
-        "unreal": -1304.62,
-        "total": 21169.94
+        "unreal": -866.66,
+        "total": 21607.9
       },
       {
         "account": "Roth IRA",
         "cost": 14484.66,
         "trade_pl": 16205.23,
         "income": 779.28,
-        "unreal": 2233.07,
-        "total": 19217.58
+        "unreal": 3014.9,
+        "total": 19999.41
       }
     ],
     "prices": {
       "AAPL": {
-        "price": 355.58,
+        "price": 358.54,
         "src": "Finnhub",
         "manual": false
       },
       "MSFT": {
-        "price": 489.93,
+        "price": 492.85,
         "src": "Finnhub",
         "manual": false
       },
       "NVDY": {
-        "price": 8.13,
+        "price": 8.14,
         "src": "Finnhub",
         "manual": false
       },
       "QLD": {
-        "price": 68.15,
+        "price": 71.75,
         "src": "Finnhub",
         "manual": false
       },
       "SCHD": {
-        "price": 35.29,
+        "price": 35.67,
         "src": "Finnhub",
         "manual": false
       },
       "SGOV": {
-        "price": 100.68,
+        "price": 100.71,
         "src": "Finnhub",
         "manual": false
       },
       "SOXL": {
-        "price": 32.02,
+        "price": 36.57,
         "src": "Finnhub",
         "manual": false
       },
       "TSLA": {
-        "price": 380.14,
+        "price": 400.0,
         "src": "Finnhub",
         "manual": false
       },
       "TSLT": {
-        "price": 13.46,
+        "price": 14.83,
         "src": "Finnhub",
         "manual": false
       },
       "TSLY": {
-        "price": 20.58,
+        "price": 21.19,
         "src": "Finnhub",
         "manual": false
       },
       "USD": {
-        "price": 39.37,
+        "price": 41.88,
         "src": "Finnhub",
         "manual": false
       },
       "ETH": {
-        "price": 1733.94,
+        "price": 1640.51,
         "src": "Coinbase",
         "manual": false
       }
@@ -28059,7 +28104,7 @@ window.APP_DATA = {
         "m": "RH 명세서 2020-05 주식 리워드"
       }
     ],
-    "price_file_mtime": "2026-11-27T00:02"
+    "price_file_mtime": "2026-11-28T19:35"
   },
   "insights": [
     {
