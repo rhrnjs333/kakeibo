@@ -2,20 +2,20 @@
 // 직접 편집 금지
 window.APP_DATA = {
   "meta": {
-    "generated_at": "2026-11-30T00:02:25",
+    "generated_at": "2026-12-01T15:56:34",
     "source_file": "2026 가계부.xlsx",
-    "current_month": "11월"
+    "current_month": "12월"
   },
   "summary": {
-    "total_wealth": 7473.79,
-    "cash_total": 3065.76,
+    "total_wealth": 7990.35,
+    "cash_total": 3534.11,
     "saving": 5113.15,
-    "prev_balance": 4744.73,
-    "card_balance": -705.12,
-    "net": 2360.64,
-    "total_positive": 8178.91,
-    "total_negative": -2940.66,
-    "net_worth": 5238.25
+    "prev_balance": 2539.41,
+    "card_balance": -656.91,
+    "net": 2877.2,
+    "total_positive": 8647.26,
+    "total_negative": -3578.2,
+    "net_worth": 5069.06
   },
   "accounts": [
     {
@@ -26,10 +26,10 @@ window.APP_DATA = {
       "logo": "CH",
       "logo_bg": "#1d4f8b",
       "logo_fg": "#fff",
-      "balance": 3065.76,
-      "prev_balance": 4881.71,
-      "income": 5775.58,
-      "expense": 7591.53
+      "balance": 3534.11,
+      "prev_balance": 3245.28,
+      "income": 3214.65,
+      "expense": 2925.82
     },
     {
       "key": "Chase Sphire",
@@ -39,10 +39,10 @@ window.APP_DATA = {
       "logo": "CS",
       "logo_bg": "#1d4f8b",
       "logo_fg": "#fff",
-      "balance": -555.82,
-      "prev_balance": -76.01,
-      "income": 155.84,
-      "expense": 635.65
+      "balance": -556.57,
+      "prev_balance": -556.57,
+      "income": 0.0,
+      "expense": 0.0
     },
     {
       "key": "Chase Marriott",
@@ -53,9 +53,9 @@ window.APP_DATA = {
       "logo_bg": "#7c2d12",
       "logo_fg": "#fdba74",
       "balance": 0.0,
-      "prev_balance": -29.0,
-      "income": 87.0,
-      "expense": 58.0
+      "prev_balance": 0.0,
+      "income": 0.0,
+      "expense": 0.0
     },
     {
       "key": "Discover",
@@ -65,10 +65,10 @@ window.APP_DATA = {
       "logo": "D",
       "logo_bg": "#7c1d1d",
       "logo_fg": "#fca5a5",
-      "balance": -149.3,
-      "prev_balance": -31.97,
-      "income": 57.96,
-      "expense": 175.29
+      "balance": -100.34,
+      "prev_balance": -149.3,
+      "income": 48.96,
+      "expense": 0.0
     },
     {
       "key": "Robinhood Bank",
@@ -78,10 +78,10 @@ window.APP_DATA = {
       "logo": "RB",
       "logo_bg": "#0a572b",
       "logo_fg": "#00C896",
-      "balance": -2235.54,
-      "prev_balance": -2912.39,
-      "income": 2895.65,
-      "expense": 2218.8
+      "balance": -2921.29,
+      "prev_balance": -2669.01,
+      "income": 0.0,
+      "expense": 252.28
     },
     {
       "key": "Robinhood",
@@ -111,57 +111,21 @@ window.APP_DATA = {
     }
   ],
   "group_totals": {
-    "현금성 자산": 830.22,
-    "신용카드 (부채)": -705.12,
+    "현금성 자산": 612.82,
+    "신용카드 (부채)": -656.91,
     "투자 자산": 5113.15
   },
   "categories": {
     "fixed": [
       {
         "name": "주거비",
-        "amount": 2957.48
-      },
-      {
-        "name": "통신비",
-        "amount": 92.26
-      },
-      {
-        "name": "대출",
-        "amount": 475.34
-      },
-      {
-        "name": "구독",
-        "amount": 77.98
-      },
-      {
-        "name": "가족지원",
-        "amount": 800.0
-      },
-      {
-        "name": "기타",
-        "amount": 29.0
+        "amount": 2876.86
       }
     ],
     "variable": [
       {
-        "name": "식비",
-        "amount": 1512.98
-      },
-      {
         "name": "생활용품",
-        "amount": 791.33
-      },
-      {
-        "name": "건강/의료",
-        "amount": 123.69
-      },
-      {
-        "name": "여행",
-        "amount": 427.66
-      },
-      {
-        "name": "차량유지비",
-        "amount": 175.1
+        "amount": 252.28
       }
     ]
   },
@@ -266,7 +230,7 @@ window.APP_DATA = {
       ]
     }
   },
-  "category_total": 7462.82,
+  "category_total": 3129.14,
   "monthly": {
     "2026-01": {
       "expense": 5879.41,
@@ -879,10 +843,10 @@ window.APP_DATA = {
       }
     },
     "2026-11": {
-      "expense": 7462.82,
-      "income": 5775.58,
+      "expense": 7971.54,
+      "income": 6029.6,
       "fixed": 4432.06,
-      "variable": 3030.76,
+      "variable": 3539.48,
       "invest_deposit": 0.0,
       "categories": {
         "fixed": [
@@ -914,7 +878,7 @@ window.APP_DATA = {
         "variable": [
           {
             "name": "식비",
-            "amount": 1512.98
+            "amount": 1592.25
           },
           {
             "name": "생활용품",
@@ -926,11 +890,32 @@ window.APP_DATA = {
           },
           {
             "name": "여행",
-            "amount": 427.66
+            "amount": 805.66
           },
           {
             "name": "차량유지비",
-            "amount": 175.1
+            "amount": 226.55
+          }
+        ]
+      }
+    },
+    "2026-12": {
+      "expense": 3129.14,
+      "income": 3214.65,
+      "fixed": 2876.86,
+      "variable": 252.28,
+      "invest_deposit": 0.0,
+      "categories": {
+        "fixed": [
+          {
+            "name": "주거비",
+            "amount": 2876.86
+          }
+        ],
+        "variable": [
+          {
+            "name": "생활용품",
+            "amount": 252.28
           }
         ]
       }
@@ -938,8 +923,8 @@ window.APP_DATA = {
   },
   "history": {
     "source_sheet": "연말정산 RAW DATA",
-    "records_count": 2930,
-    "expense_records_count": 2729,
+    "records_count": 2938,
+    "expense_records_count": 2736,
     "range": {
       "start": "2024-01",
       "end": "2026-11",
@@ -3141,10 +3126,10 @@ window.APP_DATA = {
         }
       },
       "2026-11": {
-        "income": 5775.58,
+        "income": 6029.6,
         "fixed": 4429.07,
-        "variable": 2999.64,
-        "expense": 7428.71,
+        "variable": 3522.23,
+        "expense": 7951.3,
         "savings": 0.0,
         "carryover": 0.0,
         "categories": {
@@ -3155,11 +3140,11 @@ window.APP_DATA = {
           "통신비": 92.26,
           "기타": 29.0,
           "생활용품": 791.33,
-          "식비": 1461.86,
+          "식비": 1555.0,
           "건강/의료": 123.69,
-          "차량유지비": 175.1,
+          "차량유지비": 226.55,
           "문화/여가": 20.0,
-          "여행": 427.66
+          "여행": 805.66
         },
         "fixed_categories": {
           "주거비": 2957.48,
@@ -3171,11 +3156,11 @@ window.APP_DATA = {
         },
         "variable_categories": {
           "생활용품": 791.33,
-          "식비": 1461.86,
+          "식비": 1555.0,
           "건강/의료": 123.69,
-          "차량유지비": 175.1,
+          "차량유지비": 226.55,
           "문화/여가": 20.0,
-          "여행": 427.66
+          "여행": 805.66
         },
         "daily_expense": {
           "1": 2902.85,
@@ -3202,9 +3187,10 @@ window.APP_DATA = {
           "21": 244.01,
           "22": 628.52,
           "26": 226.53,
-          "27": 587.54,
+          "27": 638.66,
           "28": 65.68,
-          "29": 36.1
+          "29": 414.1,
+          "30": 93.47
         }
       }
     },
@@ -3226,10 +3212,10 @@ window.APP_DATA = {
         "carryover": 0.0
       },
       "2026": {
-        "income": 83024.84,
+        "income": 83278.86,
         "fixed": 35436.74,
-        "variable": 30937.53,
-        "expense": 66374.27,
+        "variable": 31460.12,
+        "expense": 66896.86,
         "savings": -15500.0,
         "carryover": 0.0
       }
@@ -3237,9 +3223,108 @@ window.APP_DATA = {
   },
   "transactions": [
     {
+      "date": "2026-12-15",
+      "account": "Chase",
+      "amount": 3214.65,
+      "category": "수입",
+      "subcategory": "입금",
+      "memo": "입금 내역",
+      "type": "income"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "주거비",
+      "subcategory": "Mortgage",
+      "memo": "12월 mortgage",
+      "account": "Chase",
+      "amount": 2876.86,
+      "type": "fixed"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "생활용품",
+      "subcategory": "소모품",
+      "memo": "amazon - LP player",
+      "account": "Robinhood Bank",
+      "amount": 252.28,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "식비",
+      "subcategory": "술/유흥",
+      "memo": "술",
+      "account": "Chase",
+      "amount": 37.25,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "차량유지비",
+      "subcategory": "주차비",
+      "memo": "parking",
+      "account": "Chase Sphire",
+      "amount": 0.75,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "차량유지비",
+      "subcategory": "주유",
+      "memo": "주유",
+      "account": "Robinhood Bank",
+      "amount": 11.0,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "차량유지비",
+      "subcategory": "주유",
+      "memo": "주유",
+      "account": "Robinhood Bank",
+      "amount": 37.1,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "차량유지비",
+      "subcategory": "주차비",
+      "memo": "주차",
+      "account": "Robinhood Bank",
+      "amount": 2.6,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "식비",
+      "subcategory": "간식/카페",
+      "memo": "커피",
+      "account": "Robinhood Bank",
+      "amount": 4.77,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "식비",
+      "subcategory": "술/유흥",
+      "memo": "술",
+      "account": "Chase",
+      "amount": 37.25,
+      "type": "variable"
+    },
+    {
       "date": "2026-11-30",
       "account": "Chase",
       "amount": 2560.93,
+      "category": "수입",
+      "subcategory": "입금",
+      "memo": "입금 내역",
+      "type": "income"
+    },
+    {
+      "date": "2026-11-30",
+      "account": "Chase",
+      "amount": 254.02,
       "category": "수입",
       "subcategory": "입금",
       "memo": "입금 내역",
@@ -3261,6 +3346,15 @@ window.APP_DATA = {
       "memo": "hmart",
       "account": "Robinhood Bank",
       "amount": 32.01,
+      "type": "variable"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "여행",
+      "subcategory": "숙박",
+      "memo": "airbnb",
+      "account": "Robinhood Bank",
+      "amount": 378.0,
       "type": "variable"
     },
     {
@@ -12490,15 +12584,15 @@ window.APP_DATA = {
     }
   ],
   "portfolio": {
-    "as_of": "2026-11-25",
+    "as_of": "2026-12-01",
     "value": 0,
     "cost": 0,
-    "unreal": 2176.51,
+    "unreal": 4090.11,
     "trade_pl": 37314.91,
-    "income_total": 2144.16,
-    "realized_total": 39459.07,
-    "total_pl": 41635.58,
-    "ytd_income": 1031.52,
+    "income_total": 2173.26,
+    "realized_total": 39488.17,
+    "total_pl": 43578.28,
+    "ytd_income": 1060.62,
     "ytd_realized": 38153.78,
     "holdings": [],
     "by_account": [
@@ -12506,77 +12600,77 @@ window.APP_DATA = {
         "account": "Robinhood",
         "cost": 27756.22,
         "trade_pl": 21109.68,
-        "income": 1364.88,
-        "unreal": -838.39,
-        "total": 21636.17
+        "income": 1392.8,
+        "unreal": -87.69,
+        "total": 22414.79
       },
       {
         "account": "Roth IRA",
         "cost": 14484.66,
         "trade_pl": 16205.23,
-        "income": 779.28,
-        "unreal": 3014.9,
-        "total": 19999.41
+        "income": 780.46,
+        "unreal": 4177.8,
+        "total": 21163.49
       }
     ],
     "prices": {
       "AAPL": {
-        "price": 358.54,
+        "price": 350.83,
         "src": "Finnhub",
         "manual": false
       },
       "MSFT": {
-        "price": 492.85,
+        "price": 475.05,
         "src": "Finnhub",
         "manual": false
       },
       "NVDY": {
-        "price": 8.14,
+        "price": 8.42,
         "src": "Finnhub",
         "manual": false
       },
       "QLD": {
-        "price": 71.75,
+        "price": 75.89,
         "src": "Finnhub",
         "manual": false
       },
       "SCHD": {
-        "price": 35.67,
+        "price": 35.36,
         "src": "Finnhub",
         "manual": false
       },
       "SGOV": {
-        "price": 100.71,
+        "price": 100.4159,
         "src": "Finnhub",
         "manual": false
       },
       "SOXL": {
-        "price": 36.57,
+        "price": 45.61,
         "src": "Finnhub",
         "manual": false
       },
       "TSLA": {
-        "price": 400.0,
+        "price": 424.11,
         "src": "Finnhub",
         "manual": false
       },
       "TSLT": {
-        "price": 14.83,
+        "price": 16.63,
         "src": "Finnhub",
         "manual": false
       },
       "TSLY": {
-        "price": 21.19,
+        "price": 22.24,
         "src": "Finnhub",
         "manual": false
       },
       "USD": {
-        "price": 41.88,
+        "price": 47.53,
         "src": "Finnhub",
         "manual": false
       },
       "ETH": {
-        "price": 1680.895,
+        "price": 1682.955,
         "src": "Coinbase",
         "manual": false
       }
@@ -13045,13 +13139,66 @@ window.APP_DATA = {
         "sell": 0.0
       },
       "2026-11": {
-        "income": 57.81,
+        "income": 61.96,
         "realized": 1.93,
         "buy": 9900.58,
         "sell": 1408.96
+      },
+      "2026-12": {
+        "income": 24.95,
+        "realized": 0.0,
+        "buy": 0.0,
+        "sell": 0.0
       }
     },
     "trades": [
+      {
+        "d": "2026-12-01",
+        "a": "Robinhood",
+        "s": "Interest",
+        "t": "현금",
+        "k": "이자",
+        "q": 1.0,
+        "p": 24.95,
+        "f": 0,
+        "amt": 24.95,
+        "pl": 24.95
+      },
+      {
+        "d": "2026-11-27",
+        "a": "Robinhood",
+        "s": "NVDY",
+        "t": "주식",
+        "k": "배당",
+        "q": 1.0,
+        "p": 2.97,
+        "f": 0,
+        "amt": 2.97,
+        "pl": 2.97
+      },
+      {
+        "d": "2026-11-27",
+        "a": "Roth IRA",
+        "s": "TSLY",
+        "t": "주식",
+        "k": "매수",
+        "q": 0,
+        "p": 0,
+        "f": 0,
+        "amt": 0
+      },
+      {
+        "d": "2026-11-27",
+        "a": "Roth IRA",
+        "s": "TSLY",
+        "t": "주식",
+        "k": "배당",
+        "q": 1.0,
+        "p": 1.18,
+        "f": 0,
+        "amt": 1.18,
+        "pl": 1.18
+      },
       {
         "d": "2026-11-25",
         "a": "Robinhood",
@@ -28170,14 +28317,14 @@ window.APP_DATA = {
         "m": "RH 명세서 2020-05 주식 리워드"
       }
     ],
-    "price_file_mtime": "2026-11-30T00:02"
+    "price_file_mtime": "2026-12-01T15:56"
   },
   "insights": [
     {
       "tier": "alert",
       "icon": "📉",
-      "title": "10월 적자 -$1,152",
-      "body": "10월은 수입 $5,776보다 지출 $6,927이 많아 $1,152 적자입니다. 가장 큰 변동지출부터 줄이면 흑자 전환이 가능합니다.",
+      "title": "11월 적자 -$1,942",
+      "body": "11월은 수입 $6,030보다 지출 $7,972이 많아 $1,942 적자입니다. 가장 큰 변동지출부터 줄이면 흑자 전환이 가능합니다.",
       "severity": "high",
       "score": 95,
       "top": true
@@ -28185,45 +28332,57 @@ window.APP_DATA = {
     {
       "tier": "alert",
       "icon": "🔺",
-      "title": "여행 지출 204% 급증",
-      "body": "10월 여행 지출이 $1,774로 과거 평균 $583보다 204%($1,191) 많습니다. 일회성인지 반복되는지 확인하세요.",
+      "title": "식비 지출 79% 급증",
+      "body": "11월 식비 지출이 $1,592로 과거 평균 $889보다 79%($704) 많습니다. 일회성인지 반복되는지 확인하세요.",
       "severity": "high",
-      "score": 95,
+      "score": 90.8,
       "evidence": [
-        "비교 대상: 최근 7개월 평균 $583"
+        "비교 대상: 최근 10개월 평균 $889"
       ],
       "top": true
     },
     {
       "tier": "alert",
       "icon": "🔺",
-      "title": "주거비 지출 72% 급증",
-      "body": "10월 주거비 지출이 $3,013로 과거 평균 $1,747보다 72%($1,266) 많습니다. 일회성인지 반복되는지 확인하세요.",
-      "severity": "high",
-      "score": 89.5,
+      "title": "주거비 지출 58% 급증",
+      "body": "11월 주거비 지출이 $2,957로 과거 평균 $1,874보다 58%($1,084) 많습니다. 일회성인지 반복되는지 확인하세요.",
+      "severity": "medium",
+      "score": 86.6,
       "evidence": [
-        "비교 대상: 최근 9개월 평균 $1,747"
+        "비교 대상: 최근 10개월 평균 $1,874"
       ],
       "top": true
     },
     {
       "tier": "alert",
       "icon": "📆",
-      "title": "2026년 11월까지 지출 +19%",
-      "body": "Raw Data 기준 2026년 1~11월 지출은 $66,374로, 2025년 같은 기간 $55,748보다 $10,627 늘었습니다.",
+      "title": "2026년 11월까지 지출 +20%",
+      "body": "Raw Data 기준 2026년 1~11월 지출은 $66,897로, 2025년 같은 기간 $55,748보다 $11,149 늘었습니다.",
       "severity": "high",
       "score": 86,
       "history": {
         "period": "2026-01~2026-11",
-        "delta": 10626.69,
-        "ratio": 0.1906
+        "delta": 11149.28,
+        "ratio": 0.2
       },
       "evidence": [
-        "2026년 YTD: $66,374",
+        "2026년 YTD: $66,897",
         "2025년 YTD: $55,748",
         "비교 기간: 1월~11월"
       ],
       "source": "연말정산 RAW DATA",
+      "top": true
+    },
+    {
+      "tier": "alert",
+      "icon": "🔺",
+      "title": "가족지원 지출 46% 급증",
+      "body": "11월 가족지원 지출이 $800로 과거 평균 $547보다 46%($253) 많습니다. 일회성인지 반복되는지 확인하세요.",
+      "severity": "medium",
+      "score": 84.3,
+      "evidence": [
+        "비교 대상: 최근 6개월 평균 $547"
+      ],
       "top": true
     },
     {
@@ -28244,38 +28403,49 @@ window.APP_DATA = {
         "차이: $4,333"
       ],
       "source": "연말정산 RAW DATA",
-      "top": true
-    },
-    {
-      "tier": "alert",
-      "icon": "🔺",
-      "title": "생활용품 지출 36% 급증",
-      "body": "10월 생활용품 지출이 $753로 과거 평균 $556보다 36%($198) 많습니다. 일회성인지 반복되는지 확인하세요.",
-      "severity": "medium",
-      "score": 82.1,
-      "evidence": [
-        "비교 대상: 최근 8개월 평균 $556"
-      ],
       "top": false
     },
     {
       "tier": "alert",
       "icon": "💸",
-      "title": "10월 투자 납입 $0 (저축률 0%)",
-      "body": "이번 달 Robinhood·Roth IRA 납입이 없습니다. 최근 평균 저축률은 6%였습니다. 정기 납입 재개를 검토하세요.",
+      "title": "11월 투자 납입 $0 (저축률 0%)",
+      "body": "이번 달 Robinhood·Roth IRA 납입이 없습니다. 최근 평균 저축률은 0%였습니다. 정기 납입 재개를 검토하세요.",
       "severity": "medium",
       "score": 82,
       "top": false
     },
     {
+      "tier": "insight",
+      "icon": "🧭",
+      "title": "12월 예상 지출 $5,387",
+      "body": "15일차 현재 지출 $3,129입니다. 과거 지출 시점을 반영하면 월말 $5,387로 최근 기준 $5,879 대비 -$493 차이로 마감될 수 있어요.",
+      "severity": "good",
+      "score": 74,
+      "forecast": {
+        "expense": 5386.66,
+        "daily_limit": 173.1,
+        "historical_progress": 0.616,
+        "sample_months": 18,
+        "method": "historical_remaining_spend"
+      },
+      "evidence": [
+        "분석일수: 15/31일",
+        "현재 지출: $3,129",
+        "과거 지출 중앙값: $5,879",
+        "과거 패턴상 현재 시점 누적 비중: 62% (18개월)",
+        "남은 기간 변동지출 일일 한도: $173"
+      ],
+      "top": false
+    },
+    {
       "tier": "alert",
       "icon": "🧭",
-      "title": "최근 12개월 월평균 지출 $5,863",
-      "body": "최근 12개월 평균은 $5,863이고, 그 이전 12개월 평균 $5,327 대비 +10%입니다. 월 예산 기준선은 최근 12개월 평균을 우선으로 잡는 편이 현실적입니다.",
+      "title": "최근 12개월 월평균 지출 $5,906",
+      "body": "최근 12개월 평균은 $5,906이고, 그 이전 12개월 평균 $5,327 대비 +11%입니다. 월 예산 기준선은 최근 12개월 평균을 우선으로 잡는 편이 현실적입니다.",
       "severity": "medium",
       "score": 74,
       "history": {
-        "recent_12_avg": 5862.72,
+        "recent_12_avg": 5906.27,
         "previous_12_avg": 5326.9
       },
       "evidence": [
@@ -28302,44 +28472,43 @@ window.APP_DATA = {
     {
       "tier": "recommendation",
       "icon": "🔁",
-      "title": "확인된 구독 4종 월 $83 (연 $996)",
-      "body": "헬스장 $29, 세차 구독 $26, ai 구독 $20, ott $8. 최근 10개월 중 최소 절반 이상 반복되고 금액 변동이 작은 항목만 포함했습니다. 가장 큰 항목은 헬스장($29/월)입니다.",
+      "title": "확인된 구독 3종 월 $75 (연 $900)",
+      "body": "헬스장 $29, 세차 구독 $26, ai 구독 $20. 최근 11개월 중 최소 절반 이상 반복되고 금액 변동이 작은 항목만 포함했습니다. 가장 큰 항목은 헬스장($29/월)입니다.",
       "severity": "medium",
       "score": 60,
       "evidence": [
-        "헬스장: 10개월 결제, 출현율 100%, 중앙값 $29",
-        "세차 구독: 8개월 결제, 출현율 80%, 중앙값 $26",
-        "ai 구독: 6개월 결제, 출현율 60%, 중앙값 $20",
-        "ott: 5개월 결제, 출현율 50%, 중앙값 $8"
+        "헬스장: 11개월 결제, 출현율 100%, 중앙값 $29",
+        "세차 구독: 9개월 결제, 출현율 82%, 중앙값 $26",
+        "ai 구독: 7개월 결제, 출현율 64%, 중앙값 $20"
       ],
       "top": false
     },
     {
       "tier": "insight",
       "icon": "🔮",
-      "title": "90일 후 현금 예상 범위 $3,373~$9,643",
-      "body": "최근 10개월 순현금흐름의 25~75백분위를 적용한 범위입니다. 중앙 시나리오는 $5,549이며, 최근 범위에서는 현금이 유지됩니다.",
+      "title": "90일 후 현금 예상 범위 $1,913~$9,010",
+      "body": "최근 11개월 순현금흐름의 25~75백분위를 적용한 범위입니다. 중앙 시나리오는 $5,694이며, 최근 범위에서는 현금이 유지됩니다.",
       "severity": "good",
       "score": 58,
       "cash_forecast": {
-        "low": 3373.45,
-        "mid": 5549.12,
-        "high": 9643.07,
-        "sample_months": 10
+        "low": 1912.79,
+        "mid": 5693.75,
+        "high": 9009.94,
+        "sample_months": 11
       },
       "evidence": [
-        "현재 현금: $3,066",
-        "월 순현금흐름 25백분위: $103",
-        "월 순현금흐름 중앙값: $828",
-        "월 순현금흐름 75백분위: $2,192"
+        "현재 현금: $3,534",
+        "월 순현금흐름 25백분위: -$540",
+        "월 순현금흐름 중앙값: $720",
+        "월 순현금흐름 75백분위: $1,825"
       ],
       "top": false
     },
     {
       "tier": "insight",
       "icon": "🏠",
-      "title": "고정비가 지출의 53%",
-      "body": "10월 고정비 $3,659로 전체 지출의 53%를 차지합니다. 고정비는 한 번 줄이면 매달 절약되므로 보험·통신·구독 재협상 효과가 큽니다.",
+      "title": "고정비가 지출의 56%",
+      "body": "11월 고정비 $4,432로 전체 지출의 56%를 차지합니다. 고정비는 한 번 줄이면 매달 절약되므로 보험·통신·구독 재협상 효과가 큽니다.",
       "severity": "medium",
       "score": 58,
       "top": false
@@ -28347,14 +28516,14 @@ window.APP_DATA = {
     {
       "tier": "recommendation",
       "icon": "✂️",
-      "title": "식비 평소 지출 10% 조정 시 월 $80",
-      "body": "최근 6개월 중 6개월 발생했고 중앙값은 $797입니다. 일회성 급증이 아닌 평소 수준에서 10%인 $80을 줄이는 목표가 현실적입니다.",
+      "title": "생활용품 평소 지출 10% 조정 시 월 $75",
+      "body": "최근 6개월 중 6개월 발생했고 중앙값은 $772입니다. 일회성 급증이 아닌 평소 수준에서 10%인 $75을 줄이는 목표가 현실적입니다.",
       "severity": "medium",
       "score": 57,
       "evidence": [
-        "최근 중앙값: $797",
+        "최근 중앙값: $772",
         "출현율: 100%",
-        "월 목표: $80"
+        "월 목표: $75"
       ],
       "top": false
     },
@@ -28366,22 +28535,22 @@ window.APP_DATA = {
       "severity": "low",
       "score": 56,
       "evidence": [
-        "mazda: 10개월 반복, 출현율 100%, 중앙값 $475",
-        "dte: 9개월 반복, 출현율 90%, 중앙값 $77",
-        "verizon: 9개월 반복, 출현율 90%, 중앙값 $50",
-        "xfinity: 10개월 반복, 출현율 100%, 중앙값 $40"
+        "mazda: 11개월 반복, 출현율 100%, 중앙값 $475",
+        "dte: 10개월 반복, 출현율 91%, 중앙값 $77",
+        "verizon: 10개월 반복, 출현율 91%, 중앙값 $50",
+        "xfinity: 11개월 반복, 출현율 100%, 중앙값 $40"
       ],
       "top": false
     },
     {
       "tier": "insight",
       "icon": "🌱",
-      "title": "식비 지출 $560 감소",
-      "body": "식비 지출이 과거 평균보다 $560 줄었습니다. 무리 없이 줄어든 항목이라면 다음 달에도 같은 패턴을 유지해보세요.",
+      "title": "차량유지비 지출 $202 감소",
+      "body": "차량유지비 지출이 과거 평균보다 $202 줄었습니다. 무리 없이 줄어든 항목이라면 다음 달에도 같은 패턴을 유지해보세요.",
       "severity": "good",
       "score": 54,
       "evidence": [
-        "식비 과거 평균 대비 변화: -$560"
+        "차량유지비 과거 평균 대비 변화: -$202"
       ],
       "top": false
     },
@@ -28389,7 +28558,7 @@ window.APP_DATA = {
       "tier": "insight",
       "icon": "🧩",
       "title": "2024년 이후 상위 3개 항목이 지출의 51%",
-      "body": "2024-01~2026-11 누적 지출 $188,435 중 상위 3개 항목은 주거/통신 $43,635, 식비 $34,752, 대출 $17,132입니다. 필수비와 선택비를 나눈 뒤 조정 가능한 항목부터 보는 것이 좋습니다.",
+      "body": "2024-01~2026-11 누적 지출 $188,958 중 상위 3개 항목은 주거/통신 $43,635, 식비 $34,845, 대출 $17,132입니다. 필수비와 선택비를 나눈 뒤 조정 가능한 항목부터 보는 것이 좋습니다.",
       "severity": "low",
       "score": 52,
       "history": {
@@ -28400,18 +28569,18 @@ window.APP_DATA = {
           },
           {
             "name": "식비",
-            "amount": 34751.85
+            "amount": 34844.99
           },
           {
             "name": "대출",
             "amount": 17131.9
           }
         ],
-        "share": 0.5069
+        "share": 0.506
       },
       "evidence": [
         "주거/통신: $43,635",
-        "식비: $34,752",
+        "식비: $34,845",
         "대출: $17,132"
       ],
       "source": "연말정산 RAW DATA",
@@ -28429,13 +28598,13 @@ window.APP_DATA = {
     {
       "tier": "insight",
       "icon": "📊",
-      "title": "최근 3개월 지출 증가 추세",
-      "body": "최근 3개월 중앙값 $6,927은 이전 3개월 중앙값 $6,196 대비 +12%입니다.",
+      "title": "최근 3개월 지출 안정 추세",
+      "body": "최근 3개월 중앙값 $6,927은 이전 3개월 중앙값 $7,410 대비 -7%입니다.",
       "severity": "low",
       "score": 40,
       "evidence": [
-        "이전 3개월: $6,196, $5,308, $7,410",
-        "최근 3개월: $7,853, $5,472, $6,927"
+        "이전 3개월: $5,308, $7,410, $7,853",
+        "최근 3개월: $5,472, $6,927, $7,972"
       ],
       "top": false
     }
@@ -28453,8 +28622,8 @@ window.APP_DATA = {
       "method": "ratio_based_heuristic"
     },
     "lifestyle_inflation": {
-      "score": 75,
-      "label": "높음",
+      "score": 35,
+      "label": "낮음",
       "method": "recent_3m_vs_prior_3m"
     },
     "savings_momentum": {
@@ -28465,13 +28634,15 @@ window.APP_DATA = {
   },
   "action_items": {
     "now": [
-      "10월 적자 $1,152 — 다음달 변동지출 한도 $4,925 설정",
-      "주거비 급증분 점검 (과거比 +$1,266)"
+      "11월 적자 $1,942 — 다음달 변동지출 한도 $5,108 설정",
+      "주거비 급증분 점검 (과거比 +$1,084)"
     ],
-    "keep": [],
+    "keep": [
+      "현재 지출 속도 유지 — 예상 월말 지출 $5,387"
+    ],
     "reduce": [
-      "확인된 구독 4종 중 ott 이용 여부 점검",
-      "식비 평소 지출 월 $80 조정 목표"
+      "확인된 구독 3종 중 ai 구독 이용 여부 점검",
+      "생활용품 평소 지출 월 $75 조정 목표"
     ],
     "watch": [
       "반복지출 후보 7개 확인",
@@ -28479,7 +28650,7 @@ window.APP_DATA = {
     ]
   },
   "insight_meta": {
-    "analysis_month": "2026-10",
+    "analysis_month": "2026-11",
     "baseline_months": [
       "2026-01",
       "2026-02",
@@ -28489,35 +28660,36 @@ window.APP_DATA = {
       "2026-06",
       "2026-07",
       "2026-08",
-      "2026-09"
+      "2026-09",
+      "2026-10"
     ],
     "assumptions": "비상금 4개월, 예산 없음→과거 완료월 기준",
     "cat_increase_top": [
       {
-        "name": "여행",
-        "delta": 1320
-      },
-      {
         "name": "주거비",
-        "delta": 1266
+        "delta": 1084
       },
       {
-        "name": "생활용품",
-        "delta": 259
+        "name": "식비",
+        "delta": 704
+      },
+      {
+        "name": "가족지원",
+        "delta": 472
       }
     ],
     "cat_decrease_top": [
       {
-        "name": "식비",
-        "delta": -560
-      },
-      {
-        "name": "가족지원",
-        "delta": -364
-      },
-      {
         "name": "차량유지비",
-        "delta": -258
+        "delta": -202
+      },
+      {
+        "name": "기타",
+        "delta": -201
+      },
+      {
+        "name": "보험",
+        "delta": -182
       }
     ],
     "history_range": {
