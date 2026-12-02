@@ -4259,6 +4259,9 @@
     }
 
     // 보유 종목 — 표 (4열 × 2줄 셀: 종목/수량 · 현재가/평단 · 평가금액/비중 · 손익$/%)
+    if (!s.pos.length) {
+      html += `<div class="pf-card" style="margin-top:22px;"><div class="pf-note" style="margin:0;">보유 종목을 읽지 못했어요. 엑셀 '거래내역' 시트의 보유 현황 표(계좌·종목·유형·보유수량 머리글)가 바뀌었는지 확인해 주세요. 거래 ${pfTradesFor(acc).length}건은 정상으로 읽혔어요.</div></div>`;
+    } else {
     const plDay = pfState.plMode === 'day' && s.live;
     const plOf = p => plDay
       ? (p.day != null && p.prevValue ? { amt: p.day, pct: p.day / p.prevValue } : null)
@@ -4295,6 +4298,7 @@
         </div>
       </div>
       <div class="pf-note" style="padding:8px 4px 0;">머리글을 누르면 정렬, 종목을 누르면 계좌별·거래 내역이 펼쳐져요.</div>`;
+    }
 
     // 월별 배당·이자
     html += pfMonthlyHTML(s.mon);
