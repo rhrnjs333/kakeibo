@@ -82,7 +82,7 @@
   }
 
   /* 데스크탑 미리보기용: 화면이 넓으면 가운데에 폰처럼 표시 */
-  @media (min-width: 500px) {
+  @media (min-width: 500px) and (hover: hover) and (pointer: fine) {
     html, body {
       overflow: hidden;
       background: radial-gradient(circle at 30% 20%, #1a2230 0%, #060809 70%);
@@ -1042,7 +1042,7 @@
    * min-height:700 조건으로 가로폰(landscape phone, 높이<500)은 제외.
    * 소스 순서상 뒤에 있으므로 동일 선택자에서 폰 목업 규칙을 덮어쓴다.
    * ═══════════════════════════════════════════════════════════════ */
-  @media (hover: none) and (pointer: coarse) and (min-width: 768px) and (min-height: 700px) {
+  @media (hover: none) and (pointer: coarse) and (min-width: 700px) and (min-height: 700px) {
     /* 폰 목업 해제 → 화면 전체를 진짜 앱처럼 사용 */
     html, body { overflow: hidden; background: var(--bg); }
     body { display: block; }
@@ -1056,14 +1056,7 @@
       padding-top: var(--safe-top);
     }
 
-    /* 타이포·여백 업스케일 (큰 화면 가독성) */
-    .page-title    { font-size: 34px; }
-    .page-subtitle { font-size: 15px; }
-    .hero          { padding: 32px; border-radius: 28px; margin-bottom: 20px; }
-    .hero-amount   { font-size: 54px; }
-    .hero-amount .currency { font-size: 32px; }
-    .section-title { font-size: 17px; }
-    .section-head  { padding: 26px 4px 14px; }
+    /* 글자 크기는 아래 'iPad 가독성' 블록의 zoom으로 일괄 확대 */
 
     /* 터치 타깃 키우기 */
     .tab svg { width: 27px; height: 27px; }
@@ -1087,14 +1080,14 @@
   }
 
   /* ── 태블릿 세로(portrait): 하단 탭바 유지 + 콘텐츠 가독 폭 제한 ── */
-  @media (hover: none) and (pointer: coarse) and (min-width: 768px) and (min-height: 700px) and (orientation: portrait) {
+  @media (hover: none) and (pointer: coarse) and (min-width: 700px) and (min-height: 700px) and (orientation: portrait) {
     :root { --tabbar-h: 56px; }
     .page { max-width: 768px; margin: 0 auto; padding: 0 36px; }
     .tabbar { padding-bottom: calc(10px + var(--safe-bottom)); }
   }
 
   /* ── 태블릿 가로(landscape): 하단 탭바 → 좌측 사이드바 레일 ── */
-  @media (hover: none) and (pointer: coarse) and (min-width: 768px) and (min-height: 700px) and (orientation: landscape) {
+  @media (hover: none) and (pointer: coarse) and (min-width: 700px) and (min-height: 700px) and (orientation: landscape) {
     /* 탭바를 좌측 세로 레일로 변환 */
     .tabbar {
       top: 0;
@@ -1151,7 +1144,7 @@
   .ins-card.sev-medium .ins-emoji { background: var(--warn); }
 
   /* 홈: 총자산·예산 카드는 자산 탭/페이스 카드로 대체 */
-  #page-home > .hero, #page-home > .budget-card { display: none; }
+  #page-home > .hero, #page-home > .budget-card, #page-home .tab-col > .hero, #page-home .tab-col > .budget-card { display: none; }
   .pace-card, .fx-card { background: var(--surface); border-radius: 20px; padding: 18px 18px 14px; margin-bottom: 12px; }
   .pace-label { font-size: 13px; color: var(--text-dim); }
   .pace-amt { font-family: var(--num); font-size: 40px; font-weight: 700; letter-spacing: -1px; margin-top: 4px; font-variant-numeric: tabular-nums; }
@@ -1318,6 +1311,54 @@
   .pf-row.open { border-bottom-color: transparent; }
   .pf-tfoot { border-bottom: none; background: var(--surface-2); }
   .pf-table .pf-detail { border-bottom: 1px solid var(--border); }
+  /* ═══════════════════════════════════════════════════════════════
+   * iPad 가독성 (2026-12-02)
+   * - 화면 전체를 zoom으로 키워 글자·숫자·터치 영역을 함께 확대 (폰 비율 유지)
+   * - 세로: 한 줄 폭 제한 / 가로: 2단(홈·자산·내역·포트폴리오), 분석 인사이트는 카드 2열
+   * - 터치 태블릿만 (hover:none + pointer:coarse, 높이 700+) → 폰·데스크탑 미리보기 영향 없음
+   * ═══════════════════════════════════════════════════════════════ */
+  @media (hover: none) and (pointer: coarse) and (min-width: 700px) and (min-height: 700px) and (orientation: portrait) {
+    .page { max-width: 620px; padding: 0 22px; zoom: 1.15; }
+    .pace-chart { margin-top: 8px; }
+  }
+  @media (hover: none) and (pointer: coarse) and (min-width: 810px) and (min-height: 700px) and (orientation: portrait) {
+    .page { zoom: 1.22; }
+  }
+  @media (hover: none) and (pointer: coarse) and (min-width: 1000px) and (min-height: 700px) and (orientation: portrait) {
+    .page { zoom: 1.32; }
+  }
+  @media (hover: none) and (pointer: coarse) and (min-width: 700px) and (min-height: 700px) and (orientation: landscape) {
+    .page { max-width: 920px; padding: 0 20px; zoom: 1.08; }
+    #page-categories, #page-detail { max-width: 640px; }
+
+    /* 2단 그리드 공통 */
+    #page-home.active, #page-assets.active, #page-tx.active, .pf-cols, #analysisBody {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 24px; row-gap: 0; align-items: start;
+    }
+    #page-home > .page-header, #page-assets > .page-header, #page-tx > .page-header { grid-column: 1 / -1; }
+    .tab-col { min-width: 0; }
+
+    /* 자산: 왼쪽 순자산·포트폴리오 / 오른쪽 계좌 목록 (JS pageColumns가 칸으로 묶음) */
+
+    /* 내역: 왼쪽 캘린더(스크롤해도 고정) / 오른쪽 거래 목록 */
+    #page-tx > #txCal { grid-column: 1; grid-row: 2 / span 30; position: sticky; top: 12px; }
+    #page-tx > :not(.page-header):not(#txCal) { grid-column: 2; }
+
+    /* 포트폴리오: 왼쪽 요약·구성·월별 / 오른쪽 보유 종목·매매 */
+    .pf-colwrap { min-width: 0; }
+    .pf-colwrap > .section-head:first-child { padding-top: 0 !important; }
+
+    /* 분석: 제목·표는 전체 폭, 인사이트·행동 카드는 2열 타일 */
+    #analysisBody { column-gap: 12px; align-items: stretch; }
+    #analysisBody > * { grid-column: 1 / -1; }
+    #analysisBody > .ins-card, #analysisBody > .action-block { grid-column: auto; }
+  }
+  @media (hover: none) and (pointer: coarse) and (min-width: 1150px) and (min-height: 700px) and (orientation: landscape) {
+    .page { zoom: 1.15; }
+  }
+  @media (hover: none) and (pointer: coarse) and (min-width: 1300px) and (min-height: 700px) and (orientation: landscape) {
+    .page { zoom: 1.22; }
+  }
 </style>
 </head>
 <body>
@@ -4213,6 +4254,7 @@
     let html = `<div class="pf-seg">${['all', ...accs].map(a =>
       `<button class="seg-btn${acc === a ? ' active' : ''}" data-pf-acc="${pfEsc(a)}">${a === 'all' ? '전체' : pfEsc(a)}</button>`).join('')}</div>`;
 
+    const c0 = html.length;
     // 요약
     html += `<div class="pf-hero">
       <div class="pf-hero-label">평가금액</div>
@@ -4258,6 +4300,7 @@
       </div>`;
     }
 
+    const c1 = html.length;
     // 보유 종목 — 표 (4열 × 2줄 셀: 종목/수량 · 현재가/평단 · 평가금액/비중 · 손익$/%)
     if (!s.pos.length) {
       html += `<div class="pf-card" style="margin-top:22px;"><div class="pf-note" style="margin:0;">보유 종목을 읽지 못했어요. 엑셀 '거래내역' 시트의 보유 현황 표(계좌·종목·유형·보유수량 머리글)가 바뀌었는지 확인해 주세요. 거래 ${pfTradesFor(acc).length}건은 정상으로 읽혔어요.</div></div>`;
@@ -4300,9 +4343,11 @@
       <div class="pf-note" style="padding:8px 4px 0;">머리글을 누르면 정렬, 종목을 누르면 계좌별·거래 내역이 펼쳐져요.</div>`;
     }
 
+    const c2 = html.length;
     // 월별 배당·이자
     html += pfMonthlyHTML(s.mon);
 
+    const c3 = html.length;
     // 최근 매매
     const trades = pfTradesFor(acc).filter(t => t.k !== '배당' && t.k !== '이자');
     const shown = trades.slice(0, pfState.shown);
@@ -4312,7 +4357,13 @@
       </div>
       ${trades.length > shown.length ? `<button class="pf-more" data-pf-more style="border:none;">더 보기 (${trades.length - shown.length}건 남음)</button>` : ''}`;
 
+    const c4 = html.length;
     html += `<div class="pf-note" style="padding:14px 4px 0;">기준: 엑셀 '거래내역' 시트 (마지막 거래 ${pfDateLabel(pf.as_of)}). 평단·실현손익은 엑셀 계산값이에요.${s.live ? ' 오늘 변동은 주식은 전일 종가, 코인은 24시간 전 대비예요.' : ''}</div>`;
+    if (isTabletLand()) {   // iPad 가로: 왼쪽 요약·구성·월별 / 오른쪽 보유 종목·매매
+      const H = html;
+      html = H.slice(0, c0) + '<div class="pf-cols"><div class="pf-colwrap">' + H.slice(c0, c1) + H.slice(c2, c3) +
+             '</div><div class="pf-colwrap">' + H.slice(c1, c2) + H.slice(c3, c4) + '</div></div>' + H.slice(c4);
+    }
     body.innerHTML = html;
   }
 
@@ -4479,6 +4530,46 @@
   })();
 
   // ============================================================
+  // iPad 가로 2단 배치 (2026-12-02) — 가로일 때만 홈 화면을 두 칸으로 묶고, 세로/폰이면 원래대로
+  // ============================================================
+  function isTabletLand() {
+    return !!(window.matchMedia && window.matchMedia('(hover: none) and (pointer: coarse) and (min-width: 700px) and (min-height: 700px) and (orientation: landscape)').matches);
+  }
+  // 페이지 자식들을 왼쪽/오른쪽 칸으로 묶는다(가로일 때). 다시 호출해도 안전 — 새로 붙은 요소도 칸에 넣음.
+  function pageColumns(pageId, isLeft, on) {
+    const page = document.getElementById(pageId);
+    if (!page) return;
+    let a = page.querySelector(':scope > .tab-col-a'), b = page.querySelector(':scope > .tab-col-b');
+    const header = page.querySelector(':scope > .page-header');
+    if (on) {
+      if (!a) {
+        a = document.createElement('div'); a.className = 'tab-col tab-col-a';
+        b = document.createElement('div'); b.className = 'tab-col tab-col-b';
+        if (header) header.after(a, b); else page.prepend(a, b);
+      }
+      [...page.children].filter(c => c !== header && c !== a && c !== b)
+        .forEach(k => (isLeft(k) ? a : b).appendChild(k));
+    } else if (a) {
+      [...a.children, ...b.children].forEach(k => page.insertBefore(k, a));
+      a.remove(); b.remove();
+    }
+  }
+  function homeColumns(on) {
+    pageColumns('page-home', k => k.id === 'homePace' || k.id === 'homeFixed', on);
+    pageColumns('page-assets', k => k.classList.contains('networth-card') || k.id === 'pfEntry', on);
+  }
+  function applyTabletLayout() {
+    try { homeColumns(isTabletLand()); } catch (e) { console.error('homeColumns', e); }
+    try { if (window.APP_DATA && window.APP_DATA.portfolio) renderPortfolio(); } catch (e) { console.error('renderPortfolio', e); }
+  }
+  (function bindTabletLayout() {
+    if (!window.matchMedia) return;
+    const mq = window.matchMedia('(hover: none) and (pointer: coarse) and (min-width: 700px) and (min-height: 700px) and (orientation: landscape)');
+    if (mq.addEventListener) mq.addEventListener('change', applyTabletLayout);
+    else if (mq.addListener) mq.addListener(applyTabletLayout);
+  })();
+
+  // ============================================================
   // 부트스트랩 — window.APP_DATA 바인딩 (앱 로드 시 1회)
   // ============================================================
   (function init() {
@@ -4491,6 +4582,7 @@
       try { renderHome(d); }         catch (e) { console.error('renderHome', e); }
       try { renderAssets(d); }       catch (e) { console.error('renderAssets', e); }
       try { renderPfEntry(); }       catch (e) { console.error('renderPfEntry', e); }
+      try { homeColumns(isTabletLand()); } catch (e) { console.error('homeColumns', e); }
       try { renderTransactions(d); } catch (e) { console.error('renderTransactions', e); }
       try { renderGoals(d); }        catch (e) { console.error('renderGoals', e); }
       try { renderInsights(d); }     catch (e) { console.error('renderInsights', e); }
