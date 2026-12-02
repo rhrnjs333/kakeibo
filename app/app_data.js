@@ -2,7 +2,7 @@
 // 직접 편집 금지
 window.APP_DATA = {
   "meta": {
-    "generated_at": "2026-12-02T17:49:13",
+    "generated_at": "2026-12-02T18:32:11",
     "source_file": "2026 가계부.xlsx",
     "current_month": "12월"
   },
@@ -12594,13 +12594,13 @@ window.APP_DATA = {
   ],
   "portfolio": {
     "as_of": "2026-12-01",
-    "value": 45781.94,
+    "value": 45772.79,
     "cost": 42240.89,
-    "unreal": 3541.06,
+    "unreal": 3531.91,
     "trade_pl": 37314.91,
     "income_total": 2173.26,
     "realized_total": 39488.17,
-    "total_pl": 43029.23,
+    "total_pl": 43020.08,
     "ytd_income": 1060.62,
     "ytd_realized": 38153.78,
     "holdings": [
@@ -13383,9 +13383,9 @@ window.APP_DATA = {
         "cost": 2685.68,
         "trade_pl": 0,
         "income": 0,
-        "price": 1657.625,
-        "value": 1160.34,
-        "unreal": -1525.34,
+        "price": 1644.56,
+        "value": 1151.19,
+        "unreal": -1534.49,
         "priced": true
       },
       {
@@ -13591,8 +13591,8 @@ window.APP_DATA = {
         "cost": 27756.22,
         "trade_pl": 21109.68,
         "income": 1392.8,
-        "unreal": -311.68,
-        "total": 22190.8
+        "unreal": -320.83,
+        "total": 22181.65
       },
       {
         "account": "Roth IRA",
@@ -13660,7 +13660,7 @@ window.APP_DATA = {
         "manual": false
       },
       "ETH": {
-        "price": 1657.625,
+        "price": 1644.56,
         "src": "Coinbase",
         "manual": false
       }
@@ -29307,7 +29307,7 @@ window.APP_DATA = {
         "m": "RH 명세서 2020-05 주식 리워드"
       }
     ],
-    "price_file_mtime": "2026-12-02T17:48"
+    "price_file_mtime": "2026-12-02T18:31"
   },
   "insights": [
     {
