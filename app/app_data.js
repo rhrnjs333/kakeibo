@@ -2,7 +2,7 @@
 // 직접 편집 금지
 window.APP_DATA = {
   "meta": {
-    "generated_at": "2026-12-01T15:56:34",
+    "generated_at": "2026-12-01T23:00:45",
     "source_file": "2026 가계부.xlsx",
     "current_month": "12월"
   },
@@ -14,8 +14,8 @@ window.APP_DATA = {
     "card_balance": -656.91,
     "net": 2877.2,
     "total_positive": 8647.26,
-    "total_negative": -3578.2,
-    "net_worth": 5069.06
+    "total_negative": -3597.27,
+    "net_worth": 5049.99
   },
   "accounts": [
     {
@@ -78,10 +78,10 @@ window.APP_DATA = {
       "logo": "RB",
       "logo_bg": "#0a572b",
       "logo_fg": "#00C896",
-      "balance": -2921.29,
+      "balance": -2940.36,
       "prev_balance": -2669.01,
       "income": 0.0,
-      "expense": 252.28
+      "expense": 271.35
     },
     {
       "key": "Robinhood",
@@ -111,7 +111,7 @@ window.APP_DATA = {
     }
   ],
   "group_totals": {
-    "현금성 자산": 612.82,
+    "현금성 자산": 593.75,
     "신용카드 (부채)": -656.91,
     "투자 자산": 5113.15
   },
@@ -125,7 +125,7 @@ window.APP_DATA = {
     "variable": [
       {
         "name": "생활용품",
-        "amount": 252.28
+        "amount": 271.35
       }
     ]
   },
@@ -230,7 +230,7 @@ window.APP_DATA = {
       ]
     }
   },
-  "category_total": 3129.14,
+  "category_total": 3148.21,
   "monthly": {
     "2026-01": {
       "expense": 5879.41,
@@ -900,10 +900,10 @@ window.APP_DATA = {
       }
     },
     "2026-12": {
-      "expense": 3129.14,
+      "expense": 3148.21,
       "income": 3214.65,
       "fixed": 2876.86,
-      "variable": 252.28,
+      "variable": 271.35,
       "invest_deposit": 0.0,
       "categories": {
         "fixed": [
@@ -915,7 +915,7 @@ window.APP_DATA = {
         "variable": [
           {
             "name": "생활용품",
-            "amount": 252.28
+            "amount": 271.35
           }
         ]
       }
@@ -3247,6 +3247,15 @@ window.APP_DATA = {
       "memo": "amazon - LP player",
       "account": "Robinhood Bank",
       "amount": 252.28,
+      "type": "variable"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "생활용품",
+      "subcategory": "소모품",
+      "memo": "amazon - Cabinet light",
+      "account": "Robinhood Bank",
+      "amount": 19.07,
       "type": "variable"
     },
     {
@@ -12587,11 +12596,11 @@ window.APP_DATA = {
     "as_of": "2026-12-01",
     "value": 0,
     "cost": 0,
-    "unreal": 4090.11,
+    "unreal": 4099.95,
     "trade_pl": 37314.91,
     "income_total": 2173.26,
     "realized_total": 39488.17,
-    "total_pl": 43578.28,
+    "total_pl": 43588.12,
     "ytd_income": 1060.62,
     "ytd_realized": 38153.78,
     "holdings": [],
@@ -12601,76 +12610,76 @@ window.APP_DATA = {
         "cost": 27756.22,
         "trade_pl": 21109.68,
         "income": 1392.8,
-        "unreal": -87.69,
-        "total": 22414.79
+        "unreal": -94.21,
+        "total": 22408.27
       },
       {
         "account": "Roth IRA",
         "cost": 14484.66,
         "trade_pl": 16205.23,
         "income": 780.46,
-        "unreal": 4177.8,
-        "total": 21163.49
+        "unreal": 4194.16,
+        "total": 21179.85
       }
     ],
     "prices": {
       "AAPL": {
-        "price": 350.83,
+        "price": 351.19,
         "src": "Finnhub",
         "manual": false
       },
       "MSFT": {
-        "price": 475.05,
+        "price": 475.46,
         "src": "Finnhub",
         "manual": false
       },
       "NVDY": {
-        "price": 8.42,
+        "price": 8.4,
         "src": "Finnhub",
         "manual": false
       },
       "QLD": {
-        "price": 75.89,
+        "price": 75.98,
         "src": "Finnhub",
         "manual": false
       },
       "SCHD": {
-        "price": 35.36,
+        "price": 35.33,
         "src": "Finnhub",
         "manual": false
       },
       "SGOV": {
-        "price": 100.4159,
+        "price": 100.4,
         "src": "Finnhub",
         "manual": false
       },
       "SOXL": {
-        "price": 45.61,
+        "price": 45.67,
         "src": "Finnhub",
         "manual": false
       },
       "TSLA": {
-        "price": 424.11,
+        "price": 424.46,
         "src": "Finnhub",
         "manual": false
       },
       "TSLT": {
-        "price": 16.63,
+        "price": 16.68,
         "src": "Finnhub",
         "manual": false
       },
       "TSLY": {
-        "price": 22.24,
+        "price": 22.26,
         "src": "Finnhub",
         "manual": false
       },
       "USD": {
-        "price": 47.53,
+        "price": 47.51,
         "src": "Finnhub",
         "manual": false
       },
       "ETH": {
-        "price": 1682.955,
+        "price": 1663.05,
         "src": "Coinbase",
         "manual": false
       }
@@ -28317,7 +28326,7 @@ window.APP_DATA = {
         "m": "RH 명세서 2020-05 주식 리워드"
       }
     ],
-    "price_file_mtime": "2026-12-01T15:56"
+    "price_file_mtime": "2026-12-01T23:00"
   },
   "insights": [
     {
@@ -28417,23 +28426,23 @@ window.APP_DATA = {
     {
       "tier": "insight",
       "icon": "🧭",
-      "title": "12월 예상 지출 $5,387",
-      "body": "15일차 현재 지출 $3,129입니다. 과거 지출 시점을 반영하면 월말 $5,387로 최근 기준 $5,879 대비 -$493 차이로 마감될 수 있어요.",
+      "title": "12월 예상 지출 $5,406",
+      "body": "15일차 현재 지출 $3,148입니다. 과거 지출 시점을 반영하면 월말 $5,406로 최근 기준 $5,879 대비 -$474 차이로 마감될 수 있어요.",
       "severity": "good",
       "score": 74,
       "forecast": {
-        "expense": 5386.66,
-        "daily_limit": 173.1,
+        "expense": 5405.73,
+        "daily_limit": 171.91,
         "historical_progress": 0.616,
         "sample_months": 18,
         "method": "historical_remaining_spend"
       },
       "evidence": [
         "분석일수: 15/31일",
-        "현재 지출: $3,129",
+        "현재 지출: $3,148",
         "과거 지출 중앙값: $5,879",
         "과거 패턴상 현재 시점 누적 비중: 62% (18개월)",
-        "남은 기간 변동지출 일일 한도: $173"
+        "남은 기간 변동지출 일일 한도: $172"
       ],
       "top": false
     },
@@ -28638,7 +28647,7 @@ window.APP_DATA = {
       "주거비 급증분 점검 (과거比 +$1,084)"
     ],
     "keep": [
-      "현재 지출 속도 유지 — 예상 월말 지출 $5,387"
+      "현재 지출 속도 유지 — 예상 월말 지출 $5,406"
     ],
     "reduce": [
       "확인된 구독 3종 중 ai 구독 이용 여부 점검",
