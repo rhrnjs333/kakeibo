@@ -2,20 +2,20 @@
 // 직접 편집 금지
 window.APP_DATA = {
   "meta": {
-    "generated_at": "2026-12-02T18:32:11",
+    "generated_at": "2026-12-02T22:42:00",
     "source_file": "2026 가계부.xlsx",
     "current_month": "12월"
   },
   "summary": {
-    "total_wealth": 7990.35,
-    "cash_total": 3534.11,
+    "total_wealth": 7893.28,
+    "cash_total": 3469.52,
     "saving": 5113.15,
     "prev_balance": 2539.41,
-    "card_balance": -656.91,
-    "net": 2877.2,
-    "total_positive": 8647.26,
-    "total_negative": -3597.27,
-    "net_worth": 5049.99
+    "card_balance": -689.39,
+    "net": 2780.13,
+    "total_positive": 8582.67,
+    "total_negative": -3641.29,
+    "net_worth": 4941.38
   },
   "accounts": [
     {
@@ -26,10 +26,10 @@ window.APP_DATA = {
       "logo": "CH",
       "logo_bg": "#1d4f8b",
       "logo_fg": "#fff",
-      "balance": 3534.11,
+      "balance": 3469.52,
       "prev_balance": 3245.28,
       "income": 3214.65,
-      "expense": 2925.82
+      "expense": 2990.41
     },
     {
       "key": "Chase Sphire",
@@ -39,10 +39,10 @@ window.APP_DATA = {
       "logo": "CS",
       "logo_bg": "#1d4f8b",
       "logo_fg": "#fff",
-      "balance": -556.57,
+      "balance": -589.05,
       "prev_balance": -556.57,
       "income": 0.0,
-      "expense": 0.0
+      "expense": 32.48
     },
     {
       "key": "Chase Marriott",
@@ -78,10 +78,10 @@ window.APP_DATA = {
       "logo": "RB",
       "logo_bg": "#0a572b",
       "logo_fg": "#00C896",
-      "balance": -2940.36,
+      "balance": -2951.9,
       "prev_balance": -2669.01,
       "income": 0.0,
-      "expense": 271.35
+      "expense": 282.89
     },
     {
       "key": "Robinhood",
@@ -111,21 +111,29 @@ window.APP_DATA = {
     }
   ],
   "group_totals": {
-    "현금성 자산": 593.75,
-    "신용카드 (부채)": -656.91,
+    "현금성 자산": 517.62,
+    "신용카드 (부채)": -689.39,
     "투자 자산": 5113.15
   },
   "categories": {
     "fixed": [
       {
         "name": "주거비",
-        "amount": 2876.86
+        "amount": 2941.45
       }
     ],
     "variable": [
       {
+        "name": "식비",
+        "amount": 32.48
+      },
+      {
         "name": "생활용품",
         "amount": 271.35
+      },
+      {
+        "name": "여행",
+        "amount": 11.54
       }
     ]
   },
@@ -230,7 +238,7 @@ window.APP_DATA = {
       ]
     }
   },
-  "category_total": 3148.21,
+  "category_total": 3256.82,
   "monthly": {
     "2026-01": {
       "expense": 5879.41,
@@ -900,22 +908,30 @@ window.APP_DATA = {
       }
     },
     "2026-12": {
-      "expense": 3148.21,
+      "expense": 3256.82,
       "income": 3214.65,
-      "fixed": 2876.86,
-      "variable": 271.35,
+      "fixed": 2941.45,
+      "variable": 315.37,
       "invest_deposit": 0.0,
       "categories": {
         "fixed": [
           {
             "name": "주거비",
-            "amount": 2876.86
+            "amount": 2941.45
           }
         ],
         "variable": [
           {
+            "name": "식비",
+            "amount": 32.48
+          },
+          {
             "name": "생활용품",
             "amount": 271.35
+          },
+          {
+            "name": "여행",
+            "amount": 11.54
           }
         ]
       }
@@ -3232,6 +3248,42 @@ window.APP_DATA = {
       "type": "income"
     },
     {
+      "date": "2026-12-02",
+      "category": "주거비",
+      "subcategory": "유틸리티",
+      "memo": "DTE",
+      "account": "Chase",
+      "amount": 64.59,
+      "type": "fixed"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "식비",
+      "subcategory": "외식",
+      "memo": "점심 - Ford",
+      "account": "Chase Sphire",
+      "amount": 8.16,
+      "type": "variable"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "식비",
+      "subcategory": "외식",
+      "memo": "저녁 - Pandaexpress",
+      "account": "Chase Sphire",
+      "amount": 16.85,
+      "type": "variable"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "여행",
+      "subcategory": "여행경비",
+      "memo": "연말여행 - Windmill Island Gardens Ticket",
+      "account": "Robinhood Bank",
+      "amount": 11.54,
+      "type": "variable"
+    },
+    {
       "date": "2026-12-01",
       "category": "주거비",
       "subcategory": "Mortgage",
@@ -3256,6 +3308,15 @@ window.APP_DATA = {
       "memo": "amazon - Cabinet light",
       "account": "Robinhood Bank",
       "amount": 19.07,
+      "type": "variable"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "식비",
+      "subcategory": "외식",
+      "memo": "점심 - Ford",
+      "account": "Chase Sphire",
+      "amount": 7.47,
       "type": "variable"
     },
     {
@@ -12594,13 +12655,13 @@ window.APP_DATA = {
   ],
   "portfolio": {
     "as_of": "2026-12-01",
-    "value": 45772.79,
+    "value": 45784.34,
     "cost": 42240.89,
-    "unreal": 3531.91,
+    "unreal": 3543.46,
     "trade_pl": 37314.91,
     "income_total": 2173.26,
     "realized_total": 39488.17,
-    "total_pl": 43020.08,
+    "total_pl": 43031.63,
     "ytd_income": 1060.62,
     "ytd_realized": 38153.78,
     "holdings": [
@@ -13383,9 +13444,9 @@ window.APP_DATA = {
         "cost": 2685.68,
         "trade_pl": 0,
         "income": 0,
-        "price": 1644.56,
-        "value": 1151.19,
-        "unreal": -1534.49,
+        "price": 1661.055,
+        "value": 1162.74,
+        "unreal": -1522.94,
         "priced": true
       },
       {
@@ -13591,8 +13652,8 @@ window.APP_DATA = {
         "cost": 27756.22,
         "trade_pl": 21109.68,
         "income": 1392.8,
-        "unreal": -320.83,
-        "total": 22181.65
+        "unreal": -309.28,
+        "total": 22193.2
       },
       {
         "account": "Roth IRA",
@@ -13660,7 +13721,7 @@ window.APP_DATA = {
         "manual": false
       },
       "ETH": {
-        "price": 1644.56,
+        "price": 1661.055,
         "src": "Coinbase",
         "manual": false
       }
@@ -29307,7 +29368,7 @@ window.APP_DATA = {
         "m": "RH 명세서 2020-05 주식 리워드"
       }
     ],
-    "price_file_mtime": "2026-12-02T18:31"
+    "price_file_mtime": "2026-12-02T22:41"
   },
   "insights": [
     {
@@ -29407,23 +29468,23 @@ window.APP_DATA = {
     {
       "tier": "insight",
       "icon": "🧭",
-      "title": "12월 예상 지출 $5,406",
-      "body": "15일차 현재 지출 $3,148입니다. 과거 지출 시점을 반영하면 월말 $5,406로 최근 기준 $5,879 대비 -$474 차이로 마감될 수 있어요.",
+      "title": "12월 예상 지출 $5,514",
+      "body": "15일차 현재 지출 $3,257입니다. 과거 지출 시점을 반영하면 월말 $5,514로 최근 기준 $5,879 대비 -$365 차이로 마감될 수 있어요.",
       "severity": "good",
       "score": 74,
       "forecast": {
-        "expense": 5405.73,
-        "daily_limit": 171.91,
+        "expense": 5514.34,
+        "daily_limit": 169.16,
         "historical_progress": 0.616,
         "sample_months": 18,
         "method": "historical_remaining_spend"
       },
       "evidence": [
         "분석일수: 15/31일",
-        "현재 지출: $3,148",
+        "현재 지출: $3,257",
         "과거 지출 중앙값: $5,879",
         "과거 패턴상 현재 시점 누적 비중: 62% (18개월)",
-        "남은 기간 변동지출 일일 한도: $172"
+        "남은 기간 변동지출 일일 한도: $169"
       ],
       "top": false
     },
@@ -29476,18 +29537,18 @@ window.APP_DATA = {
     {
       "tier": "insight",
       "icon": "🔮",
-      "title": "90일 후 현금 예상 범위 $1,913~$9,010",
-      "body": "최근 11개월 순현금흐름의 25~75백분위를 적용한 범위입니다. 중앙 시나리오는 $5,694이며, 최근 범위에서는 현금이 유지됩니다.",
+      "title": "90일 후 현금 예상 범위 $1,848~$8,945",
+      "body": "최근 11개월 순현금흐름의 25~75백분위를 적용한 범위입니다. 중앙 시나리오는 $5,629이며, 최근 범위에서는 현금이 유지됩니다.",
       "severity": "good",
       "score": 58,
       "cash_forecast": {
-        "low": 1912.79,
-        "mid": 5693.75,
-        "high": 9009.94,
+        "low": 1848.2,
+        "mid": 5629.16,
+        "high": 8945.35,
         "sample_months": 11
       },
       "evidence": [
-        "현재 현금: $3,534",
+        "현재 현금: $3,470",
         "월 순현금흐름 25백분위: -$540",
         "월 순현금흐름 중앙값: $720",
         "월 순현금흐름 75백분위: $1,825"
@@ -29628,7 +29689,7 @@ window.APP_DATA = {
       "주거비 급증분 점검 (과거比 +$1,084)"
     ],
     "keep": [
-      "현재 지출 속도 유지 — 예상 월말 지출 $5,406"
+      "현재 지출 속도 유지 — 예상 월말 지출 $5,514"
     ],
     "reduce": [
       "확인된 구독 3종 중 ai 구독 이용 여부 점검",
