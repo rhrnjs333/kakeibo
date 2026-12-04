@@ -1382,6 +1382,8 @@
   .pf-tgroup .pf-td b { font-size: 14px; }
   .pf-tgroup .pf-td span { color: var(--text-dim); }
   .pf-tgroup:active { background: var(--surface-3); }
+  .pf-chartwrap .base { stroke: var(--text-mute); stroke-width: 1; stroke-dasharray: 2 4; vector-effect: non-scaling-stroke; opacity: .8; }
+  .pf-chart-cap i.dot { border-top-style: dotted; }
 </style>
 </head>
 <body>
@@ -4526,6 +4528,7 @@
       const old = pfQuotes();
       if (old) Object.keys(old.quotes).forEach(k => { if (!quotes[k]) quotes[k] = old.quotes[k]; });
       pfLS(PF_QUOTE_LS, JSON.stringify({ ts: Date.now(), quotes }));
+      try { pfRecordIntraday(); } catch (e) { console.error('pfRecordIntraday', e); }
     }
     pfState.loading = false;
     pfState.err = authFail ? 'API 키를 확인해 주세요' : (fail ? `${fail}개 종목은 엑셀 시세 사용` : '');
@@ -4539,7 +4542,7 @@
   // 그래프 = 계좌 총액(보유+현금) → 팔아도 돈이 현금으로 옮겨갈 뿐이라 떨어지지 않음
   // 기간 수익 = (계좌 총액 − 누적 입금) 변화 → 새로 넣은 돈은 수익으로 안 셈
   // ============================================================
-  const PF_RANGES = [['1W', '1W'], ['1M', '1M'], ['3M', '3M'], ['YTD', 'YTD'], ['1Y', '1Y'], ['ALL', 'ALL']];
+  const PF_RANGES = [['1D', '1D'], ['1W', '1W'], ['1M', '1M'], ['3M', '3M'], ['YTD', 'YTD'], ['1Y', '1Y'], ['ALL', 'ALL']];
   const PF_RANGE_LABEL = { '1W': '지난 1주', '1M': '지난 1개월', '3M': '지난 3개월', 'YTD': '올해', '1Y': '지난 1년', 'ALL': '전체 기간' };
   let pfChartData = null;
 
@@ -4586,7 +4589,96 @@
     return { gain, pct: base > 0 ? gain / base : null };
   }
 
+  // ----- 1D: 하루 그래프 -----
+  // 오늘 장중에 실시간 시세를 받았으면 그 점들(이 기기 localStorage), 아니면 PC가 밤에 받은 직전 거래일 5분 시세
+  const PF_INTRA_LS = 'pf_intraday_v1';
+  function pfNY(ms) {
+    const p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', weekday: 'short' })
+      .formatToParts(new Date(ms)).forEach(x => { p[x.type] = x.value; });
+    return { date: `${p.year}-${p.month}-${p.day}`, min: (+p.hour % 24) * 60 + (+p.minute), wd: p.weekday };
+  }
+  function pfMarketOpen(ms) { const n = pfNY(ms); return !['Sat', 'Sun'].includes(n.wd) && n.min >= 570 && n.min <= 965; }
+  function pfOpenMs(dateISO) {        // 그날 뉴욕 9:30의 시각(ms)
+    const [y, m, d] = dateISO.split('-').map(Number);
+    let ms = Date.UTC(y, m - 1, d, 14, 30);
+    const n = pfNY(ms);
+    return ms - (n.min - 570) * 60000;
+  }
+  function pfHoldingsBy(acc) {        // 계좌별 지금 보유 평가금액과 전일 종가 기준값
+    const v = {}, prev = {};
+    window.APP_DATA.portfolio.by_account.forEach(({ account }) => {
+      if (acc !== 'all' && account !== acc) return;
+      const ps = pfPositions(account);
+      v[account] = ps.reduce((t, p) => t + p.value, 0);
+      prev[account] = ps.reduce((t, p) => t + (p.prevValue != null ? p.prevValue : p.value), 0);
+    });
+    return { v, prev };
+  }
+  function pfRecordIntraday() {
+    const now = Date.now();
+    if (!pfMarketOpen(now)) return;
+    const today = pfNY(now).date;
+    let L = null;
+    try { L = JSON.parse(pfLS(PF_INTRA_LS) || 'null'); } catch (e) { L = null; }
+    const hb = pfHoldingsBy('all');
+    if (!L || L.date !== today) L = { date: today, prev: hb.prev, pts: [] };
+    L.pts.push({ t: now, v: hb.v });
+    if (L.pts.length > 200) L.pts = L.pts.slice(-200);
+    pfLS(PF_INTRA_LS, JSON.stringify(L));
+  }
+  function pf1DHTML(acc, s) {
+    const h = window.APP_DATA.portfolio.history || {};
+    const accts = window.APP_DATA.portfolio.by_account.map(x => x.account).filter(a => acc === 'all' || a === acc);
+    const sum = obj => accts.reduce((t, a) => t + (obj && obj[a] || 0), 0);
+    const cash = pfCashNow(acc) || 0;
+    let L = null;
+    try { L = JSON.parse(pfLS(PF_INTRA_LS) || 'null'); } catch (e) { L = null; }
+    const today = pfNY(Date.now()).date;
+    let date, ts, vals, base, live = false;
+    if (L && L.date === today && L.pts.length) {
+      live = true; date = today;
+      ts = L.pts.map(p => p.t); vals = L.pts.map(p => sum(p.v) + cash);
+      base = sum(L.prev) + cash;
+    } else if (h.intraday && h.intraday.t && h.intraday.t.length) {
+      const I = h.intraday;
+      date = I.date; ts = I.t.slice();
+      vals = I.t.map((_, i) => accts.reduce((t, a) => t + (I.series[a] ? I.series[a][i] : 0), 0) + cash);
+      base = sum(I.prev) + cash;
+    } else {
+      pfChartData = null;
+      return `<div class="pf-note" style="margin:18px 0 0">1D 그래프는 PC가 밤에 장중 시세를 받은 뒤, 또는 장중에 실시간 시세를 켜면 보여요.</div>
+        <div class="pf-ranges">${PF_RANGES.map(([k, l]) => `<button class="pf-range${k === '1D' ? ' active' : ''}" data-pf-range="${k}">${l}</button>`).join('')}</div>`;
+    }
+    const open = pfOpenMs(date), span = 390 * 60000;
+    const fx = ts.map(t => Math.min(1, Math.max(0, (t - open) / span)));
+    let lo = Math.min(...vals, base), hi = Math.max(...vals, base);
+    if (hi - lo < 1) { hi += 1; lo -= 1; }
+    const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
+    const W = 340, Hh = 150, Y = val => Hh - (val - lo) / (hi - lo) * Hh;
+    const pts = vals.map((v, i) => `${(fx[i] * W).toFixed(1)},${Y(v).toFixed(1)}`).join(' ');
+    const end = vals[vals.length - 1] - base;
+    const up = end >= 0, col = up ? 'var(--positive)' : 'var(--negative)';
+    const labels = ts.map(t => new Date(t).toLocaleTimeString('ko-KR', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }));
+    pfChartData = { mode: '1D', idx: vals.map((_, i) => i), v: vals, fx, labels, base, lo, hi, Hh, key: '1D', up };
+    const dLabel = date === today ? '오늘' : pfDateKR(date, false);
+    return `
+      <div class="pf-chg ${pfCls(end)}" id="pfChg">${pfUSD(end, true)} (${pfPct(base ? end / base : null) || '0%'}) <span>${dLabel}${live ? '' : ' 장중'}</span></div>
+      <div class="pf-chartwrap" id="pfChart" style="--line:${col}">
+        <div class="pf-scrub-date" id="pfScrubDate"></div>
+        <svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-label="하루 평가금액 ${dLabel}">
+          <line class="base" x1="0" x2="${W}" y1="${Y(base).toFixed(1)}" y2="${Y(base).toFixed(1)}"/>
+          <polyline class="val" points="${pts}"/>
+        </svg>
+        <div class="pf-scrub-line" id="pfScrubLine"></div>
+        <div class="pf-scrub-dot" id="pfScrubDot"></div>
+      </div>
+      <div class="pf-ranges" style="--line:${col}">${PF_RANGES.map(([k, l]) => `<button class="pf-range${k === '1D' ? ' active' : ''}" data-pf-range="${k}">${l}</button>`).join('')}</div>
+      <div class="pf-chart-cap"><i class="dot"></i>전일 종가 · ${live ? `실시간 시세로 쌓은 ${vals.length}개 시점 (앱을 켜둔 동안 5분마다)` : `${dLabel} 정규장 5분 간격`}</div>`;
+  }
+
   function pfChartHTML(acc, s) {
+    if (pfState.range === '1D') return pf1DHTML(acc, s);
     const H = pfHist(acc, s);
     if (!H) { pfChartData = null; return ''; }
     const key = pfState.range || '3M';
@@ -4597,8 +4689,12 @@
     for (let i = i0; i <= i1; i += step) idx.push(i);
     if (idx[idx.length - 1] !== i1) idx.push(i1);
     const vs = idx.map(i => H.v[i]), cs = idx.map(i => H.c[i]);
-    let lo = Math.min(...vs), hi = Math.max(...vs);   // 축은 계좌 총액 선 기준(점선은 범위 밖이면 잘림)
+    // 축: 계좌 총액 선 기준. 점선(누적 입금)은 축을 너무 넓히지 않을 때만 함께 그림 — 잘린 채로 그리지 않음
+    let lo = Math.min(...vs), hi = Math.max(...vs);
     if (hi - lo < 1) { hi += 1; lo -= 1; }
+    const span0 = hi - lo, cLo = Math.min(...cs), cHi = Math.max(...cs);
+    const showCost = cLo >= lo - span0 * 0.6 && cHi <= hi + span0 * 0.6;
+    if (showCost) { lo = Math.min(lo, cLo); hi = Math.max(hi, cHi); }
     const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
     const W = 340, Hh = 150;
     const X = k => (idx.length === 1 ? 0 : k / (idx.length - 1) * W);
@@ -4615,14 +4711,14 @@
       <div class="pf-chartwrap" id="pfChart" style="--line:${col}">
         <div class="pf-scrub-date" id="pfScrubDate"></div>
         <svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-label="평가금액 추이 ${PF_RANGE_LABEL[key]}">
-          <polyline class="cost" points="${ptsC}"/>
+          ${showCost ? `<polyline class="cost" points="${ptsC}"/>` : ''}
           <polyline class="val" points="${ptsV}"/>
         </svg>
         <div class="pf-scrub-line" id="pfScrubLine"></div>
         <div class="pf-scrub-dot" id="pfScrubDot"></div>
       </div>
       <div class="pf-ranges" style="--line:${col}">${PF_RANGES.map(([k, l]) => `<button class="pf-range${k === key ? ' active' : ''}" data-pf-range="${k}">${l}</button>`).join('')}</div>
-      <div class="pf-chart-cap"><i></i>넣은 돈(누적 입금)${D.warn ? ' · <b>현금 확인 필요</b>' : ''}</div>`;
+      <div class="pf-chart-cap">${showCost ? '<i></i>넣은 돈(누적 입금)' : `넣은 돈(누적 입금) ${pfUSD(H.c[i1], false, 0)} · 이 기간엔 그래프 범위 밖이라 선 생략`}${D.warn ? ' · <b>현금 확인 필요</b>' : ''}</div>`;
   }
 
   function pfCashNow(acc) {
@@ -4650,20 +4746,27 @@
     function show(clientX) {
       const r = wrap.getBoundingClientRect();
       const f = Math.min(1, Math.max(0, (clientX - r.left) / r.width));
-      const k = Math.round(f * (D.idx.length - 1));
+      let k = Math.round(f * (D.idx.length - 1));
+      if (D.fx) { k = 0; for (let j = 1; j < D.fx.length; j++) if (Math.abs(D.fx[j] - f) < Math.abs(D.fx[k] - f)) k = j; }
       const i = D.idx[k];
-      const fx = D.idx.length === 1 ? 0 : k / (D.idx.length - 1);
+      const fx = D.fx ? D.fx[k] : (D.idx.length === 1 ? 0 : k / (D.idx.length - 1));
       const fy = (D.Hh - (D.v[i] - D.lo) / (D.hi - D.lo) * D.Hh) / D.Hh;
       wrap.classList.add('scrubbing');
       line.style.left = dot.style.left = (fx * 100) + '%';
       dot.style.top = (fy * 100) + '%';
-      dlab.textContent = pfDateKR(D.dates[i], longRange);
+      dlab.textContent = D.labels ? D.labels[i] : pfDateKR(D.dates[i], longRange);
       const half = dlab.offsetWidth / 2, px = fx * r.width;
       dlab.style.left = Math.min(r.width - half, Math.max(half, px)) + 'px';
       total.innerHTML = `<span class="currency">$</span>${Math.round(D.v[i]).toLocaleString('en-US')}`;
+      if (D.mode === '1D') {
+        const g = D.v[i] - D.base;
+        chg.className = 'pf-chg ' + pfCls(g);
+        chg.innerHTML = `${pfUSD(g, true)} (${pfPct(D.base ? g / D.base : null) || '0%'}) <span>전일 종가 대비</span>`;
+        return;
+      }
       const gp = pfGainAt(D, i);
       chg.className = 'pf-chg ' + pfCls(gp.gain);
-      chg.innerHTML = `${pfUSD(gp.gain, true)} (${pfPct(gp.pct) || '0%'}) <span>현금 ${pfUSD(D.k[i], false, 0)} 포함</span>`;
+      chg.innerHTML = `${pfUSD(gp.gain, true)} (${pfPct(gp.pct) || '0%'}) <span>넣은 돈 ${pfUSD(D.c[i], false, 0)} · 현금 ${pfUSD(D.k[i], false, 0)}</span>`;
     }
     function hide() {
       wrap.classList.remove('scrubbing');
@@ -4704,6 +4807,13 @@
     const q = pfQuotes();
     if (pfLS(PF_KEY_LS) && (!q || Date.now() - q.ts > PF_STALE_MS)) pfRefresh();
   }
+
+  setInterval(() => {
+    const pg = document.getElementById('page-invest');
+    const q = pfQuotes();
+    if (pg && pg.classList.contains('active') && !document.hidden && pfLS(PF_KEY_LS) && pfMarketOpen(Date.now())
+        && (!q || Date.now() - q.ts > 4.5 * 60000)) pfRefresh();
+  }, 60000);
 
   (function bindPortfolio() {
     const body = document.getElementById('pfBody');
