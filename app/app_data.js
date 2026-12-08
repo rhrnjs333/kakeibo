@@ -2,20 +2,20 @@
 // 직접 편집 금지
 window.APP_DATA = {
   "meta": {
-    "generated_at": "2026-12-03T21:59:27",
+    "generated_at": "2026-12-07T23:15:08",
     "source_file": "2026 가계부.xlsx",
     "current_month": "12월"
   },
   "summary": {
-    "total_wealth": 5499.35,
-    "cash_total": 3469.52,
-    "saving": 2746.85,
-    "prev_balance": 2539.41,
-    "card_balance": -717.02,
-    "net": 2752.5,
-    "total_positive": 6216.37,
-    "total_negative": -1168.92,
-    "net_worth": 5047.45
+    "total_wealth": 2245.14,
+    "cash_total": 236.37,
+    "saving": 2746.51,
+    "prev_balance": 2542.41,
+    "card_balance": -737.74,
+    "net": -501.37,
+    "total_positive": 2982.88,
+    "total_negative": -737.74,
+    "net_worth": 2245.14
   },
   "accounts": [
     {
@@ -26,10 +26,10 @@ window.APP_DATA = {
       "logo": "CH",
       "logo_bg": "#1d4f8b",
       "logo_fg": "#fff",
-      "balance": 3469.52,
+      "balance": 236.37,
       "prev_balance": 3245.28,
-      "income": 3214.65,
-      "expense": 2990.41
+      "income": 0.0,
+      "expense": 3008.91
     },
     {
       "key": "Chase Sphire",
@@ -39,10 +39,10 @@ window.APP_DATA = {
       "logo": "CS",
       "logo_bg": "#1d4f8b",
       "logo_fg": "#fff",
-      "balance": -590.69,
-      "prev_balance": -556.57,
+      "balance": -611.41,
+      "prev_balance": -553.57,
       "income": 0.0,
-      "expense": 34.12
+      "expense": 57.84
     },
     {
       "key": "Chase Marriott",
@@ -71,19 +71,6 @@ window.APP_DATA = {
       "expense": 25.99
     },
     {
-      "key": "Robinhood Bank",
-      "name": "Robinhood Bank",
-      "group": "현금성 자산",
-      "meta": "뱅킹",
-      "logo": "RB",
-      "logo_bg": "#0a572b",
-      "logo_fg": "#00C896",
-      "balance": -451.9,
-      "prev_balance": -169.01,
-      "income": 0.0,
-      "expense": 282.89
-    },
-    {
       "key": "Robinhood",
       "name": "Robinhood",
       "group": "투자 자산",
@@ -91,29 +78,16 @@ window.APP_DATA = {
       "logo": "RH",
       "logo_bg": "#0a572b",
       "logo_fg": "#00C896",
-      "balance": 2746.85,
-      "prev_balance": 2746.85,
-      "income": 0.0,
-      "expense": 0.0
-    },
-    {
-      "key": "Roth IRA",
-      "name": "Roth IRA",
-      "group": "투자 자산",
-      "meta": "은퇴 연금",
-      "logo": "IRA",
-      "logo_bg": "#3a1e3a",
-      "logo_fg": "#e879f9",
-      "balance": 0.0,
-      "prev_balance": 0.0,
+      "balance": 2746.51,
+      "prev_balance": 2746.51,
       "income": 0.0,
       "expense": 0.0
     }
   ],
   "group_totals": {
-    "현금성 자산": 3017.62,
-    "신용카드 (부채)": -717.02,
-    "투자 자산": 2746.85
+    "현금성 자산": 236.37,
+    "신용카드 (부채)": -737.74,
+    "투자 자산": 2746.51
   },
   "categories": {
     "fixed": [
@@ -129,15 +103,19 @@ window.APP_DATA = {
     "variable": [
       {
         "name": "식비",
-        "amount": 34.12
+        "amount": 209.61
       },
       {
         "name": "생활용품",
-        "amount": 271.35
+        "amount": 274.94
       },
       {
         "name": "여행",
-        "amount": 11.54
+        "amount": 434.9
+      },
+      {
+        "name": "차량유지비",
+        "amount": 26.8
       }
     ]
   },
@@ -242,7 +220,7 @@ window.APP_DATA = {
       ]
     }
   },
-  "category_total": 3284.45,
+  "category_total": 3913.69,
   "monthly": {
     "2026-01": {
       "expense": 5879.41,
@@ -436,10 +414,10 @@ window.APP_DATA = {
       }
     },
     "2026-04": {
-      "expense": 5338.36,
+      "expense": 5363.36,
       "income": 6429.31,
       "fixed": 2221.34,
-      "variable": 3117.02,
+      "variable": 3142.02,
       "invest_deposit": 8000.0,
       "categories": {
         "fixed": [
@@ -487,7 +465,7 @@ window.APP_DATA = {
           },
           {
             "name": "기타",
-            "amount": 1321.97
+            "amount": 1346.97
           }
         ]
       }
@@ -741,9 +719,9 @@ window.APP_DATA = {
       }
     },
     "2026-09": {
-      "expense": 5471.77,
+      "expense": 7921.77,
       "income": 8140.65,
-      "fixed": 4111.62,
+      "fixed": 6561.62,
       "variable": 1559.75,
       "invest_deposit": 0.0,
       "categories": {
@@ -766,7 +744,7 @@ window.APP_DATA = {
           },
           {
             "name": "가족지원",
-            "amount": 500.0
+            "amount": 2950.0
           }
         ],
         "variable": [
@@ -802,10 +780,10 @@ window.APP_DATA = {
       }
     },
     "2026-10": {
-      "expense": 6927.15,
+      "expense": 6952.74,
       "income": 5885.59,
       "fixed": 3658.59,
-      "variable": 3293.56,
+      "variable": 3319.15,
       "invest_deposit": 110.0,
       "categories": {
         "fixed": [
@@ -833,7 +811,7 @@ window.APP_DATA = {
           },
           {
             "name": "생활용품",
-            "amount": 753.19
+            "amount": 753.22
           },
           {
             "name": "의복/미용",
@@ -845,7 +823,7 @@ window.APP_DATA = {
           },
           {
             "name": "여행",
-            "amount": 1773.62
+            "amount": 1799.18
           },
           {
             "name": "차량유지비",
@@ -855,11 +833,11 @@ window.APP_DATA = {
       }
     },
     "2026-11": {
-      "expense": 7971.54,
-      "income": 6079.94,
+      "expense": 7990.88,
+      "income": 6029.6,
       "fixed": 4432.06,
-      "variable": 3539.48,
-      "invest_deposit": 50.34,
+      "variable": 3558.82,
+      "invest_deposit": 50.0,
       "categories": {
         "fixed": [
           {
@@ -890,7 +868,7 @@ window.APP_DATA = {
         "variable": [
           {
             "name": "식비",
-            "amount": 1592.25
+            "amount": 1542.52
           },
           {
             "name": "생활용품",
@@ -906,16 +884,16 @@ window.APP_DATA = {
           },
           {
             "name": "차량유지비",
-            "amount": 226.55
+            "amount": 295.62
           }
         ]
       }
     },
     "2026-12": {
-      "expense": 3284.45,
-      "income": 3214.65,
+      "expense": 3913.69,
+      "income": 0.0,
       "fixed": 2967.44,
-      "variable": 317.01,
+      "variable": 946.25,
       "invest_deposit": 0.0,
       "categories": {
         "fixed": [
@@ -931,15 +909,19 @@ window.APP_DATA = {
         "variable": [
           {
             "name": "식비",
-            "amount": 34.12
+            "amount": 209.61
           },
           {
             "name": "생활용품",
-            "amount": 271.35
+            "amount": 274.94
           },
           {
             "name": "여행",
-            "amount": 11.54
+            "amount": 434.9
+          },
+          {
+            "name": "차량유지비",
+            "amount": 26.8
           }
         ]
       }
@@ -947,8 +929,8 @@ window.APP_DATA = {
   },
   "history": {
     "source_sheet": "연말정산 RAW DATA",
-    "records_count": 2945,
-    "expense_records_count": 2737,
+    "records_count": 2950,
+    "expense_records_count": 2742,
     "range": {
       "start": "2024-01",
       "end": "2026-11",
@@ -2685,8 +2667,8 @@ window.APP_DATA = {
       "2026-04": {
         "income": 6429.31,
         "fixed": 2436.34,
-        "variable": 3023.02,
-        "expense": 5459.36,
+        "variable": 3048.02,
+        "expense": 5484.36,
         "savings": -8025.0,
         "carryover": 0.0,
         "categories": {
@@ -2695,7 +2677,7 @@ window.APP_DATA = {
           "구독": 65.97,
           "대출": 475.34,
           "보험": 25.97,
-          "기타": 1442.65,
+          "기타": 1467.65,
           "식비": 1089.91,
           "건강/문화": 206.02,
           "생활용품": 48.22
@@ -2708,7 +2690,7 @@ window.APP_DATA = {
           "보험": 25.97
         },
         "variable_categories": {
-          "기타": 1442.65,
+          "기타": 1467.65,
           "식비": 1089.91,
           "차량유지비": 236.22,
           "건강/문화": 206.02,
@@ -2723,7 +2705,7 @@ window.APP_DATA = {
           "15": 475.34,
           "24": 49.8,
           "26": 7.99,
-          "27": 55.92,
+          "27": 80.92,
           "30": 240.46,
           "4": 184.82,
           "7": 22.74,
@@ -3017,9 +2999,9 @@ window.APP_DATA = {
       },
       "2026-09": {
         "income": 8140.65,
-        "fixed": 4068.63,
+        "fixed": 6518.63,
         "variable": 1360.15,
-        "expense": 5428.78,
+        "expense": 7878.78,
         "savings": -2500.0,
         "carryover": 0.0,
         "categories": {
@@ -3027,7 +3009,7 @@ window.APP_DATA = {
           "구독": 49.0,
           "대출": 475.34,
           "통신비": 59.53,
-          "가족지원": 500.0,
+          "가족지원": 2950.0,
           "식비": 797.91,
           "생활용품": 60.41,
           "차량유지비": 257.29,
@@ -3042,7 +3024,7 @@ window.APP_DATA = {
           "구독": 49.0,
           "대출": 475.34,
           "통신비": 59.53,
-          "가족지원": 500.0
+          "가족지원": 2950.0
         },
         "variable_categories": {
           "식비": 797.91,
@@ -3075,7 +3057,7 @@ window.APP_DATA = {
           "15": 119.32,
           "16": 30.35,
           "19": 91.06,
-          "21": 93.27,
+          "21": 2543.27,
           "24": -164.57,
           "27": 37.35,
           "25": 30.12,
@@ -3087,8 +3069,8 @@ window.APP_DATA = {
       "2026-10": {
         "income": 5885.59,
         "fixed": 3629.61,
-        "variable": 3268.56,
-        "expense": 6898.17,
+        "variable": 3294.15,
+        "expense": 6923.76,
         "savings": 0.0,
         "carryover": 0.0,
         "categories": {
@@ -3097,8 +3079,8 @@ window.APP_DATA = {
           "대출": 475.34,
           "통신비": 92.41,
           "기타": -25.0,
-          "여행": 1773.62,
-          "생활용품": 753.19,
+          "여행": 1799.18,
+          "생활용품": 753.22,
           "건강/의료": 123.09,
           "차량유지비": 196.33,
           "식비": 384.33,
@@ -3112,8 +3094,8 @@ window.APP_DATA = {
         },
         "variable_categories": {
           "기타": -25.0,
-          "여행": 1773.62,
-          "생활용품": 753.19,
+          "여행": 1799.18,
+          "생활용품": 753.22,
           "건강/의료": 123.09,
           "차량유지비": 196.33,
           "식비": 384.33,
@@ -3122,7 +3104,7 @@ window.APP_DATA = {
         "daily_expense": {
           "1": 2994.24,
           "10": 52.84,
-          "13": 258.16,
+          "13": 283.72,
           "16": 517.3,
           "20": 76.1,
           "28": 210.6,
@@ -3131,7 +3113,7 @@ window.APP_DATA = {
           "4": 115.18,
           "5": 142.78,
           "6": 173.21,
-          "7": 638.95,
+          "7": 638.98,
           "8": 84.39,
           "9": 48.02,
           "11": 43.2,
@@ -3152,8 +3134,8 @@ window.APP_DATA = {
       "2026-11": {
         "income": 6079.94,
         "fixed": 4429.07,
-        "variable": 3522.23,
-        "expense": 7951.3,
+        "variable": 3541.57,
+        "expense": 7970.64,
         "savings": 0.0,
         "carryover": 0.0,
         "categories": {
@@ -3164,9 +3146,9 @@ window.APP_DATA = {
           "통신비": 92.26,
           "기타": 29.0,
           "생활용품": 791.33,
-          "식비": 1555.0,
+          "식비": 1505.27,
+          "차량유지비": 295.62,
           "건강/의료": 123.69,
-          "차량유지비": 226.55,
           "문화/여가": 20.0,
           "여행": 805.66
         },
@@ -3180,9 +3162,9 @@ window.APP_DATA = {
         },
         "variable_categories": {
           "생활용품": 791.33,
-          "식비": 1555.0,
+          "식비": 1505.27,
+          "차량유지비": 295.62,
           "건강/의료": 123.69,
-          "차량유지비": 226.55,
           "문화/여가": 20.0,
           "여행": 805.66
         },
@@ -3205,11 +3187,11 @@ window.APP_DATA = {
           "12": 54.05,
           "13": 48.12,
           "14": 32.85,
-          "15": 11.24,
+          "15": 18.61,
           "16": 51.52,
           "19": 64.59,
           "21": 244.01,
-          "22": 628.52,
+          "22": 640.49,
           "26": 226.53,
           "27": 638.66,
           "28": 65.68,
@@ -3237,9 +3219,9 @@ window.APP_DATA = {
       },
       "2026": {
         "income": 83487.56,
-        "fixed": 35486.74,
-        "variable": 31460.12,
-        "expense": 66946.86,
+        "fixed": 37936.74,
+        "variable": 31530.05,
+        "expense": 69466.79,
         "savings": -28505.0,
         "carryover": 0.0
       }
@@ -3249,11 +3231,29 @@ window.APP_DATA = {
     {
       "date": "2026-12-15",
       "account": "Chase",
-      "amount": 3214.65,
+      "amount": 0.0,
       "category": "수입",
       "subcategory": "입금",
       "memo": "입금 내역",
       "type": "income"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "식비",
+      "subcategory": "외식",
+      "memo": "저녁 - 서울면",
+      "account": "Chase Sphire",
+      "amount": 23.72,
+      "type": "variable"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "식비",
+      "subcategory": "외식",
+      "memo": "저녁 - bb.q",
+      "account": "Chase",
+      "amount": 18.5,
+      "type": "variable"
     },
     {
       "date": "2026-12-03",
@@ -3292,15 +3292,6 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-12-02",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "연말여행 - Windmill Island Gardens Ticket",
-      "account": "Robinhood Bank",
-      "amount": 11.54,
-      "type": "variable"
-    },
-    {
       "date": "2026-12-01",
       "category": "주거비",
       "subcategory": "Mortgage",
@@ -3317,24 +3308,6 @@ window.APP_DATA = {
       "account": "Discover",
       "amount": 25.99,
       "type": "fixed"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "amazon - LP player",
-      "account": "Robinhood Bank",
-      "amount": 252.28,
-      "type": "variable"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "amazon - Cabinet light",
-      "account": "Robinhood Bank",
-      "amount": 19.07,
-      "type": "variable"
     },
     {
       "date": "2026-12-01",
@@ -3365,42 +3338,6 @@ window.APP_DATA = {
     },
     {
       "date": "2026-11-30",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 11.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-30",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 37.1,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-30",
-      "category": "차량유지비",
-      "subcategory": "주차비",
-      "memo": "주차",
-      "account": "Robinhood Bank",
-      "amount": 2.6,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-30",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "커피",
-      "account": "Robinhood Bank",
-      "amount": 4.77,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-30",
       "category": "식비",
       "subcategory": "술/유흥",
       "memo": "술",
@@ -3427,60 +3364,6 @@ window.APP_DATA = {
       "type": "income"
     },
     {
-      "date": "2026-11-30",
-      "account": "Robinhood",
-      "amount": 50.34,
-      "category": "수입",
-      "subcategory": "입금",
-      "memo": "입금 내역",
-      "type": "income"
-    },
-    {
-      "date": "2026-11-29",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "커피",
-      "account": "Robinhood Bank",
-      "amount": 4.09,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-29",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 32.01,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-29",
-      "category": "여행",
-      "subcategory": "숙박",
-      "memo": "airbnb",
-      "account": "Robinhood Bank",
-      "amount": 378.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 14.95,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 50.73,
-      "type": "variable"
-    },
-    {
       "date": "2026-11-27",
       "category": "구독",
       "subcategory": "클라우드",
@@ -3500,24 +3383,6 @@ window.APP_DATA = {
     },
     {
       "date": "2026-11-27",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon -  dish cloth",
-      "account": "Robinhood Bank",
-      "amount": 7.2,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "건강/의료",
-      "subcategory": "운동/스포츠",
-      "memo": "Planet Rock",
-      "account": "Robinhood Bank",
-      "amount": 100.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-27",
       "category": "식비",
       "subcategory": "외식",
       "memo": "저녁 - minami sushi",
@@ -3527,65 +3392,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-11-26",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Woodwick",
-      "account": "Robinhood Bank",
-      "amount": 21.19,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "생활용품",
-      "subcategory": "인테리어/청소",
-      "memo": "Rugs",
-      "account": "Robinhood Bank",
-      "amount": 68.89,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "생활용품",
-      "subcategory": "인테리어/청소",
-      "memo": "Rugs gripper",
-      "account": "Robinhood Bank",
-      "amount": 9.39,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Glue",
-      "account": "Robinhood Bank",
-      "amount": 7.2,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-26",
       "category": "식비",
       "subcategory": "외식",
       "memo": "저녁 - 피자",
       "account": "Chase Sphire",
       "amount": 24.36,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 20.03,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - heat pad",
-      "account": "Robinhood Bank",
-      "amount": 75.47,
       "type": "variable"
     },
     {
@@ -3625,93 +3436,12 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-11-24",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - robot vacuum",
-      "account": "Robinhood Bank",
-      "amount": 528.94,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
-      "category": "여행",
-      "subcategory": "대중교통",
-      "memo": "Lyft",
-      "account": "Robinhood Bank",
-      "amount": 58.92,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
-      "category": "식비",
-      "subcategory": "술/유흥",
-      "memo": "Brewery",
-      "account": "Robinhood Bank",
-      "amount": 38.66,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
-      "category": "여행",
-      "subcategory": "대중교통",
-      "memo": "Lyft",
-      "account": "Robinhood Bank",
-      "amount": 17.95,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
-      "category": "여행",
-      "subcategory": "대중교통",
-      "memo": "Lyft",
-      "account": "Robinhood Bank",
-      "amount": 59.92,
-      "type": "variable"
-    },
-    {
       "date": "2026-11-22",
       "category": "식비",
       "subcategory": "외식",
       "memo": "저녁 - Jukai",
       "account": "Chase Sphire",
       "amount": 110.4,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
-      "category": "여행",
-      "subcategory": "항공권",
-      "memo": "United Airline",
-      "account": "Robinhood Bank",
-      "amount": 378.4,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - Airport Express",
-      "account": "Robinhood Bank",
-      "amount": 27.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
-      "category": "차량유지비",
-      "subcategory": "주차비",
-      "memo": "parking",
-      "account": "Robinhood Bank",
-      "amount": 42.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - MTA",
-      "account": "Chase Sphire",
-      "amount": 3.0,
       "type": "variable"
     },
     {
@@ -3725,110 +3455,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-11-22",
-      "category": "여행",
-      "subcategory": "항공권",
-      "memo": "frontier (Deduction)",
-      "account": "Robinhood Bank",
-      "amount": -125.98,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-22",
       "category": "식비",
       "subcategory": "외식",
       "memo": "저녁 - wendy's",
       "account": "Discover",
       "amount": 12.82,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "저녁 - Charlie Palmer",
-      "account": "Robinhood Bank",
-      "amount": 544.01,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "저녁 - Charlie Palmer (Deduction)",
-      "account": "Robinhood Bank",
-      "amount": -300.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "구독",
-      "subcategory": "AI 구독",
-      "memo": "Claude",
-      "account": "Robinhood Bank",
-      "amount": 20.0,
-      "type": "fixed"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "식비",
-      "subcategory": "패스트푸드",
-      "memo": "Mcdonald",
-      "account": "Robinhood Bank",
-      "amount": 11.81,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - MTA",
-      "account": "Robinhood Bank",
-      "amount": 3.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - MTA",
-      "account": "Robinhood Bank",
-      "amount": 5.45,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-19",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 12.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-19",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 39.12,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-19",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 11.88,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-19",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 1.59,
       "type": "variable"
     },
     {
@@ -3869,47 +3500,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-11-16",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "amazon - mold cleaner",
-      "account": "Robinhood Bank",
-      "amount": 12.46,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-16",
       "category": "식비",
       "subcategory": "외식",
       "memo": "점심 - Ford",
       "account": "Discover",
       "amount": 7.37,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-15",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 11.24,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-14",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Kroger",
-      "account": "Robinhood Bank",
-      "amount": 32.85,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-13",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 48.12,
       "type": "variable"
     },
     {
@@ -3924,37 +3519,10 @@ window.APP_DATA = {
     {
       "date": "2026-11-12",
       "category": "식비",
-      "subcategory": "패스트푸드",
-      "memo": "mcdonald",
-      "account": "Robinhood Bank",
-      "amount": 5.29,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-12",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 20.01,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-12",
-      "category": "식비",
       "subcategory": "외식",
       "memo": "점심 - Taco",
       "account": "Discover",
       "amount": 28.75,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-11",
-      "category": "건강/의료",
-      "subcategory": "운동/스포츠",
-      "memo": "climbing",
-      "account": "Robinhood Bank",
-      "amount": 23.69,
       "type": "variable"
     },
     {
@@ -3965,60 +3533,6 @@ window.APP_DATA = {
       "account": "Chase Marriott",
       "amount": 29.0,
       "type": "fixed"
-    },
-    {
-      "date": "2026-11-10",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심",
-      "account": "Robinhood Bank",
-      "amount": 15.28,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-09",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 49.04,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-09",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 21.77,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-09",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 18.17,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-09",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 7.99,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-08",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "커피",
-      "account": "Robinhood Bank",
-      "amount": 5.57,
-      "type": "variable"
     },
     {
       "date": "2026-11-07",
@@ -4033,45 +3547,9 @@ window.APP_DATA = {
       "date": "2026-11-07",
       "category": "식비",
       "subcategory": "패스트푸드",
-      "memo": "점심 - Panda Express",
-      "account": "Robinhood Bank",
-      "amount": 13.57,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-07",
-      "category": "식비",
-      "subcategory": "패스트푸드",
       "memo": "Mcdonald",
       "account": "Discover",
       "amount": 10.8,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-06",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 200.29,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-06",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart (Deduction)",
-      "account": "Robinhood Bank",
-      "amount": -120.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-06",
-      "category": "식비",
-      "subcategory": "술/유흥",
-      "memo": "술",
-      "account": "Robinhood Bank",
-      "amount": 22.23,
       "type": "variable"
     },
     {
@@ -4120,24 +3598,6 @@ window.APP_DATA = {
       "type": "fixed"
     },
     {
-      "date": "2026-11-03",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "Tous Les Jours",
-      "account": "Robinhood Bank",
-      "amount": 13.62,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-03",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Whole Foods",
-      "account": "Robinhood Bank",
-      "amount": 10.68,
-      "type": "variable"
-    },
-    {
       "date": "2026-11-02",
       "category": "가족지원",
       "subcategory": "부모님 지원",
@@ -4145,24 +3605,6 @@ window.APP_DATA = {
       "account": "Chase",
       "amount": 500.0,
       "type": "fixed"
-    },
-    {
-      "date": "2026-11-02",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - 네일",
-      "account": "Robinhood Bank",
-      "amount": 10.59,
-      "type": "variable"
-    },
-    {
-      "date": "2026-11-02",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "kroger",
-      "account": "Robinhood Bank",
-      "amount": 10.52,
-      "type": "variable"
     },
     {
       "date": "2026-11-02",
@@ -4192,42 +3634,6 @@ window.APP_DATA = {
       "type": "fixed"
     },
     {
-      "date": "2026-10-31",
-      "category": "건강/의료",
-      "subcategory": "운동/스포츠",
-      "memo": "Climbing",
-      "account": "Robinhood Bank",
-      "amount": 23.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-31",
-      "category": "식비",
-      "subcategory": "술/유흥",
-      "memo": "술",
-      "account": "Robinhood Bank",
-      "amount": 105.99,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-31",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "저녁 - 한강포차",
-      "account": "Robinhood Bank",
-      "amount": 144.96,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-31",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "저녁 - 한강포차 (Deduction)",
-      "account": "Robinhood Bank",
-      "amount": -115.04,
-      "type": "variable"
-    },
-    {
       "date": "2026-10-30",
       "account": "Chase",
       "amount": 2560.92,
@@ -4244,24 +3650,6 @@ window.APP_DATA = {
       "account": "Discover",
       "amount": 2.99,
       "type": "fixed"
-    },
-    {
-      "date": "2026-10-29",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 55.43,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-29",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Kroger",
-      "account": "Robinhood Bank",
-      "amount": 17.11,
-      "type": "variable"
     },
     {
       "date": "2026-10-28",
@@ -4291,15 +3679,6 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-10-28",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 55.19,
-      "type": "variable"
-    },
-    {
       "date": "2026-10-27",
       "category": "식비",
       "subcategory": "패스트푸드",
@@ -4310,48 +3689,12 @@ window.APP_DATA = {
     },
     {
       "date": "2026-10-27",
-      "category": "여행",
-      "subcategory": "항공권",
-      "memo": "frontier",
-      "account": "Robinhood Bank",
-      "amount": 256.96,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-27",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Bed Sheet",
-      "account": "Robinhood Bank",
-      "amount": 38.15,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-27",
       "account": "Robinhood",
       "amount": 110.0,
       "category": "수입",
       "subcategory": "입금",
       "memo": "입금 내역",
       "type": "income"
-    },
-    {
-      "date": "2026-10-26",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Jason Mraz LP",
-      "account": "Robinhood Bank",
-      "amount": 27.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-25",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "커피",
-      "account": "Robinhood Bank",
-      "amount": 5.83,
-      "type": "variable"
     },
     {
       "date": "2026-10-24",
@@ -4381,120 +3724,12 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-10-24",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "커피",
-      "account": "Robinhood Bank",
-      "amount": 5.3,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-24",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Meijer",
-      "account": "Robinhood Bank",
-      "amount": 21.88,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-22",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - landscaping light",
-      "account": "Robinhood Bank",
-      "amount": 31.79,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-22",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon -  Flies trap",
-      "account": "Robinhood Bank",
-      "amount": 15.87,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-22",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - Ford",
-      "account": "Robinhood Bank",
-      "amount": 8.06,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-22",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Target",
-      "account": "Robinhood Bank",
-      "amount": 28.81,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-21",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Car Engine Airfilter",
-      "account": "Robinhood Bank",
-      "amount": 7.41,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-20",
-      "category": "구독",
-      "subcategory": "AI 구독",
-      "memo": "claude",
-      "account": "Robinhood Bank",
-      "amount": 20.0,
-      "type": "fixed"
-    },
-    {
-      "date": "2026-10-20",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "costco",
-      "account": "Robinhood Bank",
-      "amount": 41.26,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-20",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "costco",
-      "account": "Robinhood Bank",
-      "amount": 1.59,
-      "type": "variable"
-    },
-    {
       "date": "2026-10-20",
       "category": "식비",
       "subcategory": "외식",
       "memo": "점심 - Ford",
       "account": "Chase Sphire",
       "amount": 13.25,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-19",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 54.06,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-19",
-      "category": "차량유지비",
-      "subcategory": "차량수리/부품",
-      "memo": "oil change",
-      "account": "Robinhood Bank",
-      "amount": 82.89,
       "type": "variable"
     },
     {
@@ -4525,87 +3760,6 @@ window.APP_DATA = {
       "type": "fixed"
     },
     {
-      "date": "2026-10-16",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 5.93,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-16",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 23.1,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-16",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 7.7,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-16",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 5.23,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-15",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 정주",
-      "account": "Robinhood Bank",
-      "amount": 9.49,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-15",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 정주",
-      "account": "Robinhood Bank",
-      "amount": 67.17,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-15",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 정주",
-      "account": "Robinhood Bank",
-      "amount": 23.93,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-15",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-15",
-      "category": "건강/의료",
-      "subcategory": "병원/의약",
-      "memo": "건강검진",
-      "account": "Robinhood Bank",
-      "amount": 100.09,
-      "type": "variable"
-    },
-    {
       "date": "2026-10-15",
       "account": "Chase",
       "amount": 3214.67,
@@ -4613,24 +3767,6 @@ window.APP_DATA = {
       "subcategory": "입금",
       "memo": "입금 내역",
       "type": "income"
-    },
-    {
-      "date": "2026-10-14",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 1.62,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-14",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 16.22,
-      "type": "variable"
     },
     {
       "date": "2026-10-13",
@@ -4651,213 +3787,6 @@ window.APP_DATA = {
       "type": "fixed"
     },
     {
-      "date": "2026-10-13",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 25.56,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-13",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 4.18,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-13",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 23.23,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-13",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 8.44,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-13",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 25.94,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-13",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 8.6,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-13",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 10.76,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-13",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 15.45,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 7.76,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 49.99,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 54.61,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 20.76,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 12.3,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 2.99,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 12.3,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 6.92,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 0.77,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-12",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 첸",
-      "account": "Robinhood Bank",
-      "amount": 8.9,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-11",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 13.84,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-11",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 17.61,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-11",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 4.23,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-11",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.07,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-11",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 4.45,
-      "type": "variable"
-    },
-    {
       "date": "2026-10-10",
       "category": "구독",
       "subcategory": "헬스장",
@@ -4865,258 +3794,6 @@ window.APP_DATA = {
       "account": "Chase Marriott",
       "amount": 29.0,
       "type": "fixed"
-    },
-    {
-      "date": "2026-10-10",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 5.08,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-10",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-10",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 0.77,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-10",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.46,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-10",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 사우나",
-      "account": "Robinhood Bank",
-      "amount": 11.53,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-09",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 기훈",
-      "account": "Robinhood Bank",
-      "amount": 48.02,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-08",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.47,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-08",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 80.92,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 병원",
-      "account": "Robinhood Bank",
-      "amount": 4.31,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.38,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 7.85,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 19.25,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-07",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Bed frame",
-      "account": "Robinhood Bank",
-      "amount": 604.16,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-06",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "일본여행",
-      "account": "Robinhood Bank",
-      "amount": 143.23,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-06",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "일본여행",
-      "account": "Robinhood Bank",
-      "amount": 29.98,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-05",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.85,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-05",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 8.99,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-05",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "일본여행",
-      "account": "Robinhood Bank",
-      "amount": 129.94,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-04",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 동네",
-      "account": "Robinhood Bank",
-      "amount": 3.83,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-04",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 동네",
-      "account": "Robinhood Bank",
-      "amount": 15.33,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-04",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 동네",
-      "account": "Robinhood Bank",
-      "amount": 96.02,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-03",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 철원",
-      "account": "Robinhood Bank",
-      "amount": 32.59,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-02",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 철원",
-      "account": "Robinhood Bank",
-      "amount": 11.69,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-02",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 철원",
-      "account": "Robinhood Bank",
-      "amount": 96.48,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-02",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 철원",
-      "account": "Robinhood Bank",
-      "amount": 37.22,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-02",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 철원",
-      "account": "Robinhood Bank",
-      "amount": 23.03,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-02",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 철원",
-      "account": "Robinhood Bank",
-      "amount": 28.91,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-02",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 철원",
-      "account": "Robinhood Bank",
-      "amount": 16.1,
-      "type": "variable"
     },
     {
       "date": "2026-10-01",
@@ -5146,69 +3823,6 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-10-01",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 9.91,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-01",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 13.72,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-01",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 16.46,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-01",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 4.57,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-01",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행 - 민지",
-      "account": "Robinhood Bank",
-      "amount": 89.22,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-01",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 2.27,
-      "type": "variable"
-    },
-    {
-      "date": "2026-10-01",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 6.23,
-      "type": "variable"
-    },
-    {
       "date": "2026-09-30",
       "category": "가족지원",
       "subcategory": "부모님 지원",
@@ -5216,51 +3830,6 @@ window.APP_DATA = {
       "account": "Chase",
       "amount": 500.0,
       "type": "fixed"
-    },
-    {
-      "date": "2026-09-30",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.73,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-30",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 76.27,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-30",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 1.98,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-30",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 15.25,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-30",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 76.27,
-      "type": "variable"
     },
     {
       "date": "2026-09-30",
@@ -5281,183 +3850,12 @@ window.APP_DATA = {
       "type": "fixed"
     },
     {
-      "date": "2026-09-29",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 4.18,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-29",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 9.89,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-29",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 5.32,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-29",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 2.28,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-29",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 2.96,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-29",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 26.18,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-28",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 2.97,
-      "type": "variable"
-    },
-    {
       "date": "2026-09-27",
       "category": "여행",
       "subcategory": "여행경비",
       "memo": "한국여행",
       "account": "Chase Sphire",
       "amount": 1.92,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-27",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 23.62,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-27",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 8.61,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-27",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.2,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-26",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 1.36,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-26",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 1.52,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-26",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.58,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-26",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.04,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-25",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 11.33,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-25",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 5.28,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-25",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 4.75,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-25",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 3.81,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-25",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "한국여행",
-      "account": "Robinhood Bank",
-      "amount": 4.95,
       "type": "variable"
     },
     {
@@ -5498,24 +3896,6 @@ window.APP_DATA = {
     },
     {
       "date": "2026-09-24",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "starbucks",
-      "account": "Robinhood Bank",
-      "amount": 20.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-24",
-      "category": "식비",
-      "subcategory": "패스트푸드",
-      "memo": "mcdonald",
-      "account": "Robinhood Bank",
-      "amount": 9.95,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-24",
       "account": "Chase",
       "amount": 629.5,
       "category": "수입",
@@ -5531,60 +3911,6 @@ window.APP_DATA = {
       "account": "Chase",
       "amount": 59.53,
       "type": "fixed"
-    },
-    {
-      "date": "2026-09-22",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - Ford",
-      "account": "Robinhood Bank",
-      "amount": 13.3,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-22",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Trader Joes",
-      "account": "Robinhood Bank",
-      "amount": 108.01,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-21",
-      "category": "의복/미용",
-      "subcategory": "의류/신발",
-      "memo": "carhart",
-      "account": "Robinhood Bank",
-      "amount": 93.27,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-20",
-      "category": "구독",
-      "subcategory": "AI 구독",
-      "memo": "Claude",
-      "account": "Robinhood Bank",
-      "amount": 20.0,
-      "type": "fixed"
-    },
-    {
-      "date": "2026-09-19",
-      "category": "문화/여가",
-      "subcategory": "문화생활",
-      "memo": "AMC",
-      "account": "Robinhood Bank",
-      "amount": 19.76,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-19",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "저녁",
-      "account": "Robinhood Bank",
-      "amount": 71.3,
-      "type": "variable"
     },
     {
       "date": "2026-09-17",
@@ -5614,33 +3940,6 @@ window.APP_DATA = {
       "type": "income"
     },
     {
-      "date": "2026-09-16",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Kroger",
-      "account": "Robinhood Bank",
-      "amount": 30.35,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-15",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 86.43,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-15",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 32.89,
-      "type": "variable"
-    },
-    {
       "date": "2026-09-15",
       "account": "Chase",
       "amount": 3214.66,
@@ -5660,83 +3959,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-09-14",
-      "category": "식비",
-      "subcategory": "패스트푸드",
-      "memo": "mcdonald",
-      "account": "Robinhood Bank",
-      "amount": 5.29,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-14",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - Ford",
-      "account": "Robinhood Bank",
-      "amount": 17.17,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-14",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - 출장",
-      "account": "Robinhood Bank",
-      "amount": 14.84,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-14",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - 출장",
-      "account": "Robinhood Bank",
-      "amount": 2.12,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-14",
       "category": "차량유지비",
       "subcategory": "주유",
       "memo": "주유",
       "account": "Discover",
       "amount": 48.98,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-13",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "커피",
-      "account": "Robinhood Bank",
-      "amount": 13.78,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-12",
-      "category": "차량유지비",
-      "subcategory": "주차비",
-      "memo": "Parking",
-      "account": "Robinhood Bank",
-      "amount": 2.2,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-12",
-      "category": "차량유지비",
-      "subcategory": "주차비",
-      "memo": "Parking",
-      "account": "Robinhood Bank",
-      "amount": 6.2,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-12",
-      "category": "경조사/회비",
-      "subcategory": "선물",
-      "memo": "선물",
-      "account": "Robinhood Bank",
-      "amount": 7.37,
       "type": "variable"
     },
     {
@@ -5758,60 +3985,6 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-09-12",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - zingerman",
-      "account": "Robinhood Bank",
-      "amount": 27.02,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-12",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 47.02,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-11",
-      "category": "식비",
-      "subcategory": "패스트푸드",
-      "memo": "mcdonald",
-      "account": "Robinhood Bank",
-      "amount": 3.91,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-11",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 2.6,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-11",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 2.12,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-11",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - 출장",
-      "account": "Robinhood Bank",
-      "amount": 14.84,
-      "type": "variable"
-    },
-    {
       "date": "2026-09-11",
       "category": "차량유지비",
       "subcategory": "주유",
@@ -5830,42 +4003,6 @@ window.APP_DATA = {
       "type": "fixed"
     },
     {
-      "date": "2026-09-10",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 2.12,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-10",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - 출장",
-      "account": "Robinhood Bank",
-      "amount": 14.84,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-09",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "저녁 - 출장",
-      "account": "Robinhood Bank",
-      "amount": 14.63,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-09",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - 출장",
-      "account": "Robinhood Bank",
-      "amount": 14.84,
-      "type": "variable"
-    },
-    {
       "date": "2026-09-08",
       "category": "주거비",
       "subcategory": "유틸리티",
@@ -5873,15 +4010,6 @@ window.APP_DATA = {
       "account": "Chase",
       "amount": 25.65,
       "type": "fixed"
-    },
-    {
-      "date": "2026-09-08",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Router",
-      "account": "Robinhood Bank",
-      "amount": 32.44,
-      "type": "variable"
     },
     {
       "date": "2026-09-08",
@@ -5911,42 +4039,6 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-09-06",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "커피",
-      "account": "Robinhood Bank",
-      "amount": 5.57,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-05",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "aldi",
-      "account": "Robinhood Bank",
-      "amount": 4.45,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-05",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 33.9,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-05",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "아이스크림",
-      "account": "Robinhood Bank",
-      "amount": 6.89,
-      "type": "variable"
-    },
-    {
       "date": "2026-09-05",
       "category": "식비",
       "subcategory": "외식",
@@ -5959,27 +4051,9 @@ window.APP_DATA = {
       "date": "2026-09-04",
       "category": "식비",
       "subcategory": "식재료",
-      "memo": "Kroger - 술",
-      "account": "Robinhood Bank",
-      "amount": 72.62,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-04",
-      "category": "식비",
-      "subcategory": "식재료",
       "memo": "Kroger - 술 (Deduction)",
       "account": "Chase Sphire",
       "amount": -151.98,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-04",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 6.48,
       "type": "variable"
     },
     {
@@ -5993,38 +4067,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-09-03",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - 출장",
-      "account": "Robinhood Bank",
-      "amount": 14.84,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-03",
       "category": "차량유지비",
       "subcategory": "주유",
       "memo": "주유",
       "account": "Discover",
       "amount": 42.8,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-02",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Weed Wacker",
-      "account": "Robinhood Bank",
-      "amount": 42.38,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-02",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "아이스크림",
-      "account": "Robinhood Bank",
-      "amount": 9.24,
       "type": "variable"
     },
     {
@@ -6043,15 +4090,6 @@ window.APP_DATA = {
       "memo": "Costco",
       "account": "Chase Sphire",
       "amount": 65.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-09-01",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - Ford",
-      "account": "Robinhood Bank",
-      "amount": 13.3,
       "type": "variable"
     },
     {
@@ -6092,75 +4130,12 @@ window.APP_DATA = {
     },
     {
       "date": "2026-08-30",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 21.53,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-30",
-      "category": "차량유지비",
-      "subcategory": "차량수리/부품",
-      "memo": "Spark Plug Replacement",
-      "account": "Robinhood Bank",
-      "amount": 32.07,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-30",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Outdoor Plug",
-      "account": "Robinhood Bank",
-      "amount": 20.13,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-30",
       "account": "Chase",
       "amount": 2548.21,
       "category": "수입",
       "subcategory": "입금",
       "memo": "입금 내역",
       "type": "income"
-    },
-    {
-      "date": "2026-08-29",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Hmart",
-      "account": "Robinhood Bank",
-      "amount": 58.93,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-28",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 93.24,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-28",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 4.76,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-28",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - AA battery",
-      "account": "Robinhood Bank",
-      "amount": 12.6,
-      "type": "variable"
     },
     {
       "date": "2026-08-27",
@@ -6173,38 +4148,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-08-27",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - 3A battery",
-      "account": "Robinhood Bank",
-      "amount": 16.95,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-27",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Underwear",
-      "account": "Robinhood Bank",
-      "amount": 31.67,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-27",
       "category": "차량유지비",
       "subcategory": "주유",
       "memo": "주유",
       "account": "Discover",
       "amount": 27.05,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-27",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Deck Lights",
-      "account": "Robinhood Bank",
-      "amount": 23.31,
       "type": "variable"
     },
     {
@@ -6218,38 +4166,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-08-26",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 2.33,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-26",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - giftcard",
-      "account": "Robinhood Bank",
-      "amount": 21.8,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-26",
       "category": "의복/미용",
       "subcategory": "헤어/뷰티",
       "memo": "머리",
       "account": "Chase",
       "amount": 63.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-25",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - Ford",
-      "account": "Robinhood Bank",
-      "amount": 17.17,
       "type": "variable"
     },
     {
@@ -6289,57 +4210,12 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-08-23",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 8.88,
-      "type": "variable"
-    },
-    {
       "date": "2026-08-22",
       "category": "문화/여가",
       "subcategory": "도박/경기",
       "memo": "Draftking",
       "account": "Chase",
       "amount": 10.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-22",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Hmart",
-      "account": "Robinhood Bank",
-      "amount": 144.56,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-21",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Drawer",
-      "account": "Robinhood Bank",
-      "amount": 42.33,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-21",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 18.99,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-21",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Meijer",
-      "account": "Robinhood Bank",
-      "amount": 10.19,
       "type": "variable"
     },
     {
@@ -6361,51 +4237,6 @@ window.APP_DATA = {
       "type": "income"
     },
     {
-      "date": "2026-08-20",
-      "category": "구독",
-      "subcategory": "AI 구독",
-      "memo": "Claude",
-      "account": "Robinhood Bank",
-      "amount": 20.0,
-      "type": "fixed"
-    },
-    {
-      "date": "2026-08-18",
-      "category": "식비",
-      "subcategory": "외식",
-      "memo": "점심 - Ford",
-      "account": "Robinhood Bank",
-      "amount": 8.06,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-18",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "costco",
-      "account": "Robinhood Bank",
-      "amount": 24.28,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-18",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 52.76,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-18",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Pendant Cable",
-      "account": "Robinhood Bank",
-      "amount": 9.53,
-      "type": "variable"
-    },
-    {
       "date": "2026-08-17",
       "category": "구독",
       "subcategory": "헬스장",
@@ -6422,15 +4253,6 @@ window.APP_DATA = {
       "account": "Chase",
       "amount": 475.34,
       "type": "fixed"
-    },
-    {
-      "date": "2026-08-17",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 (Deduction)",
-      "account": "Robinhood Bank",
-      "amount": -741.19,
-      "type": "variable"
     },
     {
       "date": "2026-08-17",
@@ -6455,35 +4277,8 @@ window.APP_DATA = {
       "category": "문화/여가",
       "subcategory": "문화생활",
       "memo": "Bowling",
-      "account": "Robinhood Bank",
-      "amount": 16.78,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-16",
-      "category": "문화/여가",
-      "subcategory": "문화생활",
-      "memo": "Bowling",
       "account": "Chase",
       "amount": 24.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-15",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Weed puller",
-      "account": "Robinhood Bank",
-      "amount": 21.19,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-15",
-      "category": "경조사/회비",
-      "subcategory": "선물",
-      "memo": "수환이 선물 - Alo",
-      "account": "Robinhood Bank",
-      "amount": 82.68,
       "type": "variable"
     },
     {
@@ -6497,47 +4292,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-08-12",
-      "category": "생활용품",
-      "subcategory": "가구/가전",
-      "memo": "IKEA",
-      "account": "Robinhood Bank",
-      "amount": 22.75,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-12",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - 전구",
-      "account": "Robinhood Bank",
-      "amount": 30.73,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-12",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Kroger",
-      "account": "Robinhood Bank",
-      "amount": 72.31,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-12",
       "category": "식비",
       "subcategory": "외식",
       "memo": "점심 - canes",
       "account": "Chase Sphire",
       "amount": 12.82,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-12",
-      "category": "생활용품",
-      "subcategory": "가구/가전",
-      "memo": "IKEA",
-      "account": "Robinhood Bank",
-      "amount": 34.94,
       "type": "variable"
     },
     {
@@ -6565,42 +4324,6 @@ window.APP_DATA = {
       "memo": "점심 - Ford",
       "account": "Chase Sphire",
       "amount": 15.05,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-11",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - 선반",
-      "account": "Robinhood Bank",
-      "amount": 24.37,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-11",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - 반품예정",
-      "account": "Robinhood Bank",
-      "amount": 14.41,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-11",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "간식",
-      "account": "Robinhood Bank",
-      "amount": 15.4,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-11",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Tiger Market",
-      "account": "Robinhood Bank",
-      "amount": 33.45,
       "type": "variable"
     },
     {
@@ -6640,51 +4363,6 @@ window.APP_DATA = {
       "type": "fixed"
     },
     {
-      "date": "2026-08-09",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Aldi",
-      "account": "Robinhood Bank",
-      "amount": 14.81,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-09",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 29.51,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-09",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Aldi",
-      "account": "Robinhood Bank",
-      "amount": 3.29,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-09",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Costco",
-      "account": "Robinhood Bank",
-      "amount": 54.04,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-09",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 43.44,
-      "type": "variable"
-    },
-    {
       "date": "2026-08-08",
       "category": "여행",
       "subcategory": "여행경비",
@@ -6700,69 +4378,6 @@ window.APP_DATA = {
       "memo": "뉴욕여행 - Manhatto",
       "account": "Chase Sphire",
       "amount": 91.44,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-08",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "뉴욕여행 - 스타벅스",
-      "account": "Robinhood Bank",
-      "amount": 10.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-08",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - MTA",
-      "account": "Robinhood Bank",
-      "amount": 6.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-08",
-      "category": "경조사/회비",
-      "subcategory": "선물",
-      "memo": "시연이 생일선물",
-      "account": "Robinhood Bank",
-      "amount": 293.96,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-08",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "Tea",
-      "account": "Robinhood Bank",
-      "amount": 10.03,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-08",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - anita icecream",
-      "account": "Robinhood Bank",
-      "amount": 13.63,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-08",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 4.55,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-08",
-      "category": "차량유지비",
-      "subcategory": "주차비",
-      "memo": "Parking",
-      "account": "Robinhood Bank",
-      "amount": 39.0,
       "type": "variable"
     },
     {
@@ -6811,60 +4426,6 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-08-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - 커피",
-      "account": "Robinhood Bank",
-      "amount": 7.62,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - MTA",
-      "account": "Robinhood Bank",
-      "amount": 18.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - 수박주스",
-      "account": "Robinhood Bank",
-      "amount": 5.44,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - Japanese Grocery Store",
-      "account": "Robinhood Bank",
-      "amount": 12.91,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - ?",
-      "account": "Robinhood Bank",
-      "amount": 2.99,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-07",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - Toptoy",
-      "account": "Robinhood Bank",
-      "amount": 55.5,
-      "type": "variable"
-    },
-    {
       "date": "2026-08-06",
       "category": "여행",
       "subcategory": "대중교통",
@@ -6880,60 +4441,6 @@ window.APP_DATA = {
       "memo": "뉴욕여행 - 옥동식",
       "account": "Chase Sphire",
       "amount": 47.29,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-06",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - 커피",
-      "account": "Robinhood Bank",
-      "amount": 12.52,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-06",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - MTA",
-      "account": "Robinhood Bank",
-      "amount": 9.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-06",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "뉴욕여행 - 아이스크림",
-      "account": "Robinhood Bank",
-      "amount": 4.8,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-06",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - 물",
-      "account": "Robinhood Bank",
-      "amount": 1.17,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-06",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - 음료",
-      "account": "Robinhood Bank",
-      "amount": 15.75,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-05",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "뉴욕여행 - Sojo SPA",
-      "account": "Robinhood Bank",
-      "amount": 200.0,
       "type": "variable"
     },
     {
@@ -6965,15 +4472,6 @@ window.APP_DATA = {
     },
     {
       "date": "2026-08-04",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "amazon - 3M Strip",
-      "account": "Robinhood Bank",
-      "amount": 23.31,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-04",
       "category": "식비",
       "subcategory": "외식",
       "memo": "점심 - 포드",
@@ -6989,24 +4487,6 @@ window.APP_DATA = {
       "account": "Chase Marriott",
       "amount": 95.0,
       "type": "fixed"
-    },
-    {
-      "date": "2026-08-03",
-      "category": "구독",
-      "subcategory": "연회비",
-      "memo": "Annual Fee",
-      "account": "Robinhood Bank",
-      "amount": 50.0,
-      "type": "fixed"
-    },
-    {
-      "date": "2026-08-03",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "amazon - cake",
-      "account": "Robinhood Bank",
-      "amount": 5.71,
-      "type": "variable"
     },
     {
       "date": "2026-08-03",
@@ -7027,15 +4507,6 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-08-02",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "아이스크림",
-      "account": "Robinhood Bank",
-      "amount": 41.11,
-      "type": "variable"
-    },
-    {
       "date": "2026-08-01",
       "category": "주거비",
       "subcategory": "Mortgage",
@@ -7046,74 +4517,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-08-01",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Homedepot",
-      "account": "Robinhood Bank",
-      "amount": 44.37,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-01",
       "category": "기타",
       "subcategory": "기타",
       "memo": "Point redemption",
       "account": "Chase Sphire",
       "amount": -249.47,
-      "type": "variable"
-    },
-    {
-      "date": "2026-08-01",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Hmart",
-      "account": "Robinhood Bank",
-      "amount": 76.33,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-31",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "amazon - sofa",
-      "account": "Robinhood Bank",
-      "amount": 432.18,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-31",
-      "category": "건강/의료",
-      "subcategory": "운동/스포츠",
-      "memo": "Golf",
-      "account": "Robinhood Bank",
-      "amount": 16.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-31",
-      "category": "건강/의료",
-      "subcategory": "운동/스포츠",
-      "memo": "Golf",
-      "account": "Robinhood Bank",
-      "amount": 10.48,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-31",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "costco",
-      "account": "Robinhood Bank",
-      "amount": 28.66,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-31",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Asian mart",
-      "account": "Robinhood Bank",
-      "amount": 22.97,
       "type": "variable"
     },
     {
@@ -7168,15 +4576,6 @@ window.APP_DATA = {
       "memo": "점심",
       "account": "Chase Sphire",
       "amount": 18.14,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-30",
-      "category": "건강/의료",
-      "subcategory": "운동/스포츠",
-      "memo": "Planet Rock",
-      "account": "Robinhood Bank",
-      "amount": 23.0,
       "type": "variable"
     },
     {
@@ -7270,51 +4669,6 @@ window.APP_DATA = {
       "type": "variable"
     },
     {
-      "date": "2026-07-25",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 5.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-25",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "starbucks",
-      "account": "Robinhood Bank",
-      "amount": 5.6,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-25",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "hmart",
-      "account": "Robinhood Bank",
-      "amount": 76.75,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-25",
-      "category": "여행",
-      "subcategory": "여행경비",
-      "memo": "spa",
-      "account": "Robinhood Bank",
-      "amount": 45.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-24",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Cabinet",
-      "account": "Robinhood Bank",
-      "amount": 85.85,
-      "type": "variable"
-    },
-    {
       "date": "2026-07-24",
       "category": "식비",
       "subcategory": "패스트푸드",
@@ -7340,24 +4694,6 @@ window.APP_DATA = {
       "subcategory": "입금",
       "memo": "입금 내역",
       "type": "income"
-    },
-    {
-      "date": "2026-07-23",
-      "category": "건강/의료",
-      "subcategory": "운동/스포츠",
-      "memo": "Planet Rock",
-      "account": "Robinhood Bank",
-      "amount": 10.0,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-23",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - cord hider",
-      "account": "Robinhood Bank",
-      "amount": 8.46,
-      "type": "variable"
     },
     {
       "date": "2026-07-23",
@@ -7398,33 +4734,6 @@ window.APP_DATA = {
     {
       "date": "2026-07-22",
       "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Wholefoods",
-      "account": "Robinhood Bank",
-      "amount": 15.64,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-22",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Rug Mat",
-      "account": "Robinhood Bank",
-      "amount": 36.24,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-22",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - Plug Extension",
-      "account": "Robinhood Bank",
-      "amount": 15.25,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-22",
-      "category": "식비",
       "subcategory": "패스트푸드",
       "memo": "Mcdonald",
       "account": "Chase Sphire",
@@ -7442,29 +4751,11 @@ window.APP_DATA = {
     },
     {
       "date": "2026-07-20",
-      "category": "구독",
-      "subcategory": "AI 구독",
-      "memo": "Claude",
-      "account": "Robinhood Bank",
-      "amount": 20.0,
-      "type": "fixed"
-    },
-    {
-      "date": "2026-07-20",
       "category": "차량유지비",
       "subcategory": "주유",
       "memo": "주유",
       "account": "Chase Sphire",
       "amount": 12.03,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-20",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 42.32,
       "type": "variable"
     },
     {
@@ -7475,78 +4766,6 @@ window.APP_DATA = {
       "subcategory": "입금",
       "memo": "입금 내역",
       "type": "income"
-    },
-    {
-      "date": "2026-07-19",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Hmart",
-      "account": "Robinhood Bank",
-      "amount": 56.01,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-19",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - organizer",
-      "account": "Robinhood Bank",
-      "amount": 16.23,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-18",
-      "category": "문화/여가",
-      "subcategory": "문화생활",
-      "memo": "Emagine",
-      "account": "Robinhood Bank",
-      "amount": 18.66,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-18",
-      "category": "식비",
-      "subcategory": "간식/카페",
-      "memo": "간식",
-      "account": "Robinhood Bank",
-      "amount": 24.85,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-18",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Tiger Market",
-      "account": "Robinhood Bank",
-      "amount": 21.98,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-18",
-      "category": "식비",
-      "subcategory": "식재료",
-      "memo": "Aldi",
-      "account": "Robinhood Bank",
-      "amount": 11.52,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-17",
-      "category": "생활용품",
-      "subcategory": "인테리어/청소",
-      "memo": "Rug",
-      "account": "Robinhood Bank",
-      "amount": 113.53,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-17",
-      "category": "생활용품",
-      "subcategory": "소모품",
-      "memo": "Amazon - hook",
-      "account": "Robinhood Bank",
-      "amount": 9.53,
-      "type": "variable"
     },
     {
       "date": "2026-07-16",
@@ -7565,15 +4784,6 @@ window.APP_DATA = {
       "account": "Chase",
       "amount": 17.0,
       "type": "fixed"
-    },
-    {
-      "date": "2026-07-16",
-      "category": "생활용품",
-      "subcategory": "가구/가전",
-      "memo": "Ikea",
-      "account": "Robinhood Bank",
-      "amount": 174.29,
-      "type": "variable"
     },
     {
       "date": "2026-07-15",
@@ -7609,24 +4819,6 @@ window.APP_DATA = {
       "memo": "Mcdonald",
       "account": "Chase Sphire",
       "amount": 3.81,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-14",
-      "category": "차량유지비",
-      "subcategory": "주유",
-      "memo": "주유",
-      "account": "Robinhood Bank",
-      "amount": 47.07,
-      "type": "variable"
-    },
-    {
-      "date": "2026-07-14",
-      "category": "식비",
-      "subcategory": "음료",
-      "memo": "음료",
-      "account": "Robinhood Bank",
-      "amount": 6.7,
       "type": "variable"
     },
     {
@@ -12717,13 +9909,13 @@ window.APP_DATA = {
   ],
   "portfolio": {
     "as_of": "2026-12-01",
-    "value": 46479.4,
+    "value": 42803.91,
     "cost": 42240.89,
-    "unreal": 4238.51,
+    "unreal": 563.03,
     "trade_pl": 37314.91,
     "income_total": 2173.26,
     "realized_total": 39488.17,
-    "total_pl": 43726.68,
+    "total_pl": 40051.2,
     "ytd_income": 1060.62,
     "ytd_realized": 38153.78,
     "holdings": [
@@ -12736,9 +9928,9 @@ window.APP_DATA = {
         "cost": 0,
         "trade_pl": 21.03,
         "income": 1.09,
-        "price": 467.11,
-        "value": 5.45,
-        "unreal": 5.45,
+        "price": 458.57,
+        "value": 5.35,
+        "unreal": 5.35,
         "priced": true
       },
       {
@@ -12750,9 +9942,9 @@ window.APP_DATA = {
         "cost": 831.03,
         "trade_pl": 0,
         "income": 589.67,
-        "price": 8.1,
-        "value": 364.5,
-        "unreal": -466.53,
+        "price": 7.17,
+        "value": 322.65,
+        "unreal": -508.38,
         "priced": true
       },
       {
@@ -12764,9 +9956,9 @@ window.APP_DATA = {
         "cost": 2463.69,
         "trade_pl": 495.32,
         "income": 5.4,
-        "price": 76.45,
-        "value": 3058.0,
-        "unreal": 594.31,
+        "price": 70.08,
+        "value": 2803.2,
+        "unreal": 339.51,
         "priced": true
       },
       {
@@ -12778,9 +9970,9 @@ window.APP_DATA = {
         "cost": 955.0,
         "trade_pl": 0,
         "income": 65.15,
-        "price": 35.59,
-        "value": 1245.65,
-        "unreal": 290.65,
+        "price": 35.47,
+        "value": 1241.45,
+        "unreal": 286.45,
         "priced": true
       },
       {
@@ -12792,9 +9984,9 @@ window.APP_DATA = {
         "cost": 6934.5,
         "trade_pl": 0,
         "income": 64.6,
-        "price": 100.44,
-        "value": 6930.36,
-        "unreal": -4.14,
+        "price": 100.47,
+        "value": 6932.43,
+        "unreal": -2.07,
         "priced": true
       },
       {
@@ -12806,9 +9998,9 @@ window.APP_DATA = {
         "cost": 1600.08,
         "trade_pl": 5213.26,
         "income": 17.61,
-        "price": 47.62,
-        "value": 2381.0,
-        "unreal": 780.92,
+        "price": 33.36,
+        "value": 1668.0,
+        "unreal": 67.92,
         "priced": true
       },
       {
@@ -12820,9 +10012,9 @@ window.APP_DATA = {
         "cost": 206.36,
         "trade_pl": -15.11,
         "income": 0,
-        "price": 424.76,
-        "value": 430.06,
-        "unreal": 223.7,
+        "price": 368.12,
+        "value": 372.71,
+        "unreal": 166.35,
         "priced": true
       },
       {
@@ -12834,9 +10026,9 @@ window.APP_DATA = {
         "cost": 1049.76,
         "trade_pl": 142.21,
         "income": 0,
-        "price": 16.65,
-        "value": 1165.5,
-        "unreal": 115.74,
+        "price": 12.33,
+        "value": 863.1,
+        "unreal": -186.66,
         "priced": true
       },
       {
@@ -13506,9 +10698,9 @@ window.APP_DATA = {
         "cost": 2685.68,
         "trade_pl": 0,
         "income": 0,
-        "price": 1589.395,
-        "value": 1112.58,
-        "unreal": -1573.1,
+        "price": 1438.58,
+        "value": 1007.01,
+        "unreal": -1678.67,
         "priced": true
       },
       {
@@ -13590,9 +10782,9 @@ window.APP_DATA = {
         "cost": 1286.65,
         "trade_pl": 0,
         "income": 19.92,
-        "price": 346.85,
-        "value": 2427.95,
-        "unreal": 1141.3,
+        "price": 349.46,
+        "value": 2446.22,
+        "unreal": 1159.57,
         "priced": true
       },
       {
@@ -13604,9 +10796,9 @@ window.APP_DATA = {
         "cost": 3470.43,
         "trade_pl": 0,
         "income": 9.06,
-        "price": 76.45,
-        "value": 4587.0,
-        "unreal": 1116.57,
+        "price": 70.08,
+        "value": 4204.8,
+        "unreal": 734.37,
         "priced": true
       },
       {
@@ -13618,9 +10810,9 @@ window.APP_DATA = {
         "cost": 4623.0,
         "trade_pl": -0.36,
         "income": 140.09,
-        "price": 100.44,
-        "value": 4620.24,
-        "unreal": -2.76,
+        "price": 100.47,
+        "value": 4621.62,
+        "unreal": -1.38,
         "priced": true
       },
       {
@@ -13632,9 +10824,9 @@ window.APP_DATA = {
         "cost": 1616.1,
         "trade_pl": 11903.9,
         "income": 70.32,
-        "price": 47.62,
-        "value": 2381.0,
-        "unreal": 764.9,
+        "price": 33.36,
+        "value": 1668.0,
+        "unreal": 51.9,
         "priced": true
       },
       {
@@ -13646,9 +10838,9 @@ window.APP_DATA = {
         "cost": 1805.85,
         "trade_pl": 757.25,
         "income": 0,
-        "price": 16.65,
-        "value": 2331.0,
-        "unreal": 525.15,
+        "price": 12.33,
+        "value": 1726.2,
+        "unreal": -79.65,
         "priced": true
       },
       {
@@ -13660,9 +10852,9 @@ window.APP_DATA = {
         "cost": 255.55,
         "trade_pl": -1.02,
         "income": 152.31,
-        "price": 22.0,
-        "value": 142.43,
-        "unreal": -113.12,
+        "price": 19.18,
+        "value": 124.17,
+        "unreal": -131.38,
         "priced": true
       },
       {
@@ -13674,9 +10866,9 @@ window.APP_DATA = {
         "cost": 1427.09,
         "trade_pl": 0,
         "income": 27.12,
-        "price": 47.22,
-        "value": 2266.56,
-        "unreal": 839.47,
+        "price": 36.81,
+        "value": 1766.88,
+        "unreal": 339.79,
         "priced": true
       },
       {
@@ -13714,76 +10906,76 @@ window.APP_DATA = {
         "cost": 27756.22,
         "trade_pl": 21109.68,
         "income": 1392.8,
-        "unreal": -33.0,
-        "total": 22469.48
+        "unreal": -1510.2,
+        "total": 20992.28
       },
       {
         "account": "Roth IRA",
         "cost": 14484.66,
         "trade_pl": 16205.23,
         "income": 780.46,
-        "unreal": 4271.51,
-        "total": 21257.2
+        "unreal": 2073.23,
+        "total": 19058.92
       }
     ],
     "prices": {
       "AAPL": {
-        "price": 346.85,
+        "price": 349.46,
         "src": "Finnhub",
         "manual": false
       },
       "MSFT": {
-        "price": 467.11,
+        "price": 458.57,
         "src": "Finnhub",
         "manual": false
       },
       "NVDY": {
-        "price": 8.1,
+        "price": 7.17,
         "src": "Finnhub",
         "manual": false
       },
       "QLD": {
-        "price": 76.45,
+        "price": 70.08,
         "src": "Finnhub",
         "manual": false
       },
       "SCHD": {
-        "price": 35.59,
+        "price": 35.47,
         "src": "Finnhub",
         "manual": false
       },
       "SGOV": {
-        "price": 100.44,
+        "price": 100.47,
         "src": "Finnhub",
         "manual": false
       },
       "SOXL": {
-        "price": 47.62,
+        "price": 33.36,
         "src": "Finnhub",
         "manual": false
       },
       "TSLA": {
-        "price": 424.76,
+        "price": 368.12,
         "src": "Finnhub",
         "manual": false
       },
       "TSLT": {
-        "price": 16.65,
+        "price": 12.33,
         "src": "Finnhub",
         "manual": false
       },
       "TSLY": {
-        "price": 22.0,
+        "price": 19.18,
         "src": "Finnhub",
         "manual": false
       },
       "USD": {
-        "price": 47.22,
+        "price": 36.81,
         "src": "Finnhub",
         "manual": false
       },
       "ETH": {
-        "price": 1589.395,
+        "price": 1438.58,
         "src": "Coinbase",
         "manual": false
       }
@@ -29430,15 +26622,15 @@ window.APP_DATA = {
         "m": "RH 명세서 2020-05 주식 리워드"
       }
     ],
-    "price_file_mtime": "2026-12-03T21:59",
-    "history": {"intraday":{"date":"2026-12-03","t":[1796308200000,1796308500000,1796308800000,1796309100000,1796309400000,1796309700000,1796310000000,1796310300000,1796310600000,1796310900000,1796311200000,1796311500000,1796311800000,1796312100000,1796312400000,1796312700000,1796313000000,1796313300000,1796313600000,1796313900000,1796314200000,1796314500000,1796314800000,1796315100000,1796315400000,1796315700000,1796316000000,1796316300000,1796316600000,1796316900000,1796317200000,1796317500000,1796317800000,1796318100000,1796318400000,1796318700000,1796319000000,1796319300000,1796319600000,1796319900000,1796320200000,1796320500000,1796320800000,1796321100000,1796321400000,1796321700000,1796322000000,1796322300000,1796322600000,1796322900000,1796323200000,1796323500000,1796323800000,1796324100000,1796324400000,1796324700000,1796325000000,1796325300000,1796325600000,1796325900000,1796326200000,1796326500000,1796326800000,1796327100000,1796327400000,1796327700000,1796328000000,1796328300000,1796328600000,1796328900000,1796329200000,1796329500000,1796329800000,1796330100000,1796330400000,1796330700000,1796331000000,1796331300000,1796331600000],"series":{"Robinhood":[27448.56,27488.71,27486.88,27461.6,27517.14,27542.12,27542.96,27534.53,27511.36,27604.94,27559.95,27601.68,27613.13,27572.11,27608.93,27606.1,27653.36,27696.69,27792.17,27793.02,27726.41,27722.15,27754.55,27739.78,27741.17,27753.59,27782.8,27822.64,27799.99,27779.4,27788.25,27793.34,27763.42,27718.76,27751.33,27756.09,27783.27,27774.13,27789.94,27805.51,27798.51,27768.36,27772.76,27740.84,27744.14,27693.21,27719.75,27705.48,27700.04,27677.38,27673.74,27699.49,27690.6,27656.71,27667.55,27672.01,27662.87,27692.82,27702.93,27643.62,27650.41,27664.57,27662.0,27630.28,27652.33,27633.73,27667.24,27688.13,27727.52,27724.06,27727.97,27703.13,27712.56,27712.75,27698.21,27665.9,27667.4,27739.79,27739.74],"Roth IRA":[18331.14,18413.21,18391.18,18346.79,18425.13,18475.48,18464.89,18459.66,18421.28,18568.09,18481.23,18548.12,18567.23,18492.27,18553.45,18547.9,18626.93,18699.0,18845.11,18844.99,18734.04,18730.71,18785.31,18761.92,18758.57,18778.86,18818.1,18884.43,18848.67,18821.57,18835.57,18854.12,18803.08,18734.74,18786.55,18791.83,18829.09,18814.12,18844.71,18868.24,18856.15,18813.47,18814.47,18761.21,18769.7,18691.45,18728.68,18701.79,18692.61,18655.29,18650.52,18690.45,18679.02,18627.75,18647.4,18654.25,18638.75,18681.82,18697.77,18611.01,18619.92,18640.68,18635.19,18580.11,18621.91,18585.22,18640.87,18669.53,18732.38,18729.63,18730.97,18697.05,18712.67,18712.19,18687.75,18637.78,18643.55,18755.13,18756.18]},"prev":{"Robinhood":27409.65,"Roth IRA":18336.01}},"dates":["2020-05-12","2020-05-13","2020-05-14","2020-05-15","2020-05-18","2020-05-19","2020-05-20","2020-05-21","2020-05-22","2020-05-25","2020-05-26","2020-05-27","2020-05-28","2020-05-29","2020-06-01","2020-06-02","2020-06-03","2020-06-04","2020-06-05","2020-06-08","2020-06-09","2020-06-10","2020-06-11","2020-06-12","2020-06-15","2020-06-16","2020-06-17","2020-06-18","2020-06-19","2020-06-22","2020-06-23","2020-06-24","2020-06-25","2020-06-26","2020-06-29","2020-06-30","2020-07-01","2020-07-02","2020-07-03","2020-07-06","2020-07-07","2020-07-08","2020-07-09","2020-07-10","2020-07-13","2020-07-14","2020-07-15","2020-07-16","2020-07-17","2020-07-20","2020-07-21","2020-07-22","2020-07-23","2020-07-24","2020-07-27","2020-07-28","2020-07-29","2020-07-30","2020-07-31","2020-08-03","2020-08-04","2020-08-05","2020-08-06","2020-08-07","2020-08-10","2020-08-11","2020-08-12","2020-08-13","2020-08-14","2020-08-17","2020-08-18","2020-08-19","2020-08-20","2020-08-21","2020-08-24","2020-08-25","2020-08-26","2020-08-27","2020-08-28","2020-08-31","2020-09-01","2020-09-02","2020-09-03","2020-09-04","2020-09-07","2020-09-08","2020-09-09","2020-09-10","2020-09-11","2020-09-14","2020-09-15","2020-09-16","2020-09-17","2020-09-18","2020-09-21","2020-09-22","2020-09-23","2020-09-24","2020-09-25","2020-09-28","2020-09-29","2020-09-30","2020-10-01","2020-10-02","2020-10-05","2020-10-06","2020-10-07","2020-10-08","2020-10-09","2020-10-12","2020-10-13","2020-10-14","2020-10-15","2020-10-16","2020-10-19","2020-10-20","2020-10-21","2020-10-22","2020-10-23","2020-10-26","2020-10-27","2020-10-28","2020-10-29","2020-10-30","2020-11-02","2020-11-03","2020-11-04","2020-11-05","2020-11-06","2020-11-09","2020-11-10","2020-11-11","2020-11-12","2020-11-13","2020-11-16","2020-11-17","2020-11-18","2020-11-19","2020-11-20","2020-11-23","2020-11-24","2020-11-25","2020-11-26","2020-11-27","2020-11-30","2020-12-01","2020-12-02","2020-12-03","2020-12-04","2020-12-07","2020-12-08","2020-12-09","2020-12-10","2020-12-11","2020-12-14","2020-12-15","2020-12-16","2020-12-17","2020-12-18","2020-12-21","2020-12-22","2020-12-23","2020-12-24","2020-12-25","2020-12-28","2020-12-29","2020-12-30","2020-12-31","2021-01-01","2021-01-04","2021-01-05","2021-01-06","2021-01-07","2021-01-08","2021-01-11","2021-01-12","2021-01-13","2021-01-14","2021-01-15","2021-01-18","2021-01-19","2021-01-20","2021-01-21","2021-01-22","2021-01-25","2021-01-26","2021-01-27","2021-01-28","2021-01-29","2021-02-01","2021-02-02","2021-02-03","2021-02-04","2021-02-05","2021-02-08","2021-02-09","2021-02-10","2021-02-11","2021-02-12","2021-02-15","2021-02-16","2021-02-17","2021-02-18","2021-02-19","2021-02-22","2021-02-23","2021-02-24","2021-02-25","2021-02-26","2021-03-01","2021-03-02","2021-03-03","2021-03-04","2021-03-05","2021-03-08","2021-03-09","2021-03-10","2021-03-11","2021-03-12","2021-03-15","2021-03-16","2021-03-17","2021-03-18","2021-03-19","2021-03-22","2021-03-23","2021-03-24","2021-03-25","2021-03-26","2021-03-29","2021-03-30","2021-03-31","2021-04-01","2021-04-02","2021-04-05","2021-04-06","2021-04-07","2021-04-08","2021-04-09","2021-04-12","2021-04-13","2021-04-14","2021-04-15","2021-04-16","2021-04-19","2021-04-20","2021-04-21","2021-04-22","2021-04-23","2021-04-26","2021-04-27","2021-04-28","2021-04-29","2021-04-30","2021-05-03","2021-05-04","2021-05-05","2021-05-06","2021-05-07","2021-05-10","2021-05-11","2021-05-12","2021-05-13","2021-05-14","2021-05-17","2021-05-18","2021-05-19","2021-05-20","2021-05-21","2021-05-24","2021-05-25","2021-05-26","2021-05-27","2021-05-28","2021-05-31","2021-06-01","2021-06-02","2021-06-03","2021-06-04","2021-06-07","2021-06-08","2021-06-09","2021-06-10","2021-06-11","2021-06-14","2021-06-15","2021-06-16","2021-06-17","2021-06-18","2021-06-21","2021-06-22","2021-06-23","2021-06-24","2021-06-25","2021-06-28","2021-06-29","2021-06-30","2021-07-01","2021-07-02","2021-07-05","2021-07-06","2021-07-07","2021-07-08","2021-07-09","2021-07-12","2021-07-13","2021-07-14","2021-07-15","2021-07-16","2021-07-19","2021-07-20","2021-07-21","2021-07-22","2021-07-23","2021-07-26","2021-07-27","2021-07-28","2021-07-29","2021-07-30","2021-08-02","2021-08-03","2021-08-04","2021-08-05","2021-08-06","2021-08-09","2021-08-10","2021-08-11","2021-08-12","2021-08-13","2021-08-16","2021-08-17","2021-08-18","2021-08-19","2021-08-20","2021-08-23","2021-08-24","2021-08-25","2021-08-26","2021-08-27","2021-08-30","2021-08-31","2021-09-01","2021-09-02","2021-09-03","2021-09-06","2021-09-07","2021-09-08","2021-09-09","2021-09-10","2021-09-13","2021-09-14","2021-09-15","2021-09-16","2021-09-17","2021-09-20","2021-09-21","2021-09-22","2021-09-23","2021-09-24","2021-09-27","2021-09-28","2021-09-29","2021-09-30","2021-10-01","2021-10-04","2021-10-05","2021-10-06","2021-10-07","2021-10-08","2021-10-11","2021-10-12","2021-10-13","2021-10-14","2021-10-15","2021-10-18","2021-10-19","2021-10-20","2021-10-21","2021-10-22","2021-10-25","2021-10-26","2021-10-27","2021-10-28","2021-10-29","2021-11-01","2021-11-02","2021-11-03","2021-11-04","2021-11-05","2021-11-08","2021-11-09","2021-11-10","2021-11-11","2021-11-12","2021-11-15","2021-11-16","2021-11-17","2021-11-18","2021-11-19","2021-11-22","2021-11-23","2021-11-24","2021-11-25","2021-11-26","2021-11-29","2021-11-30","2021-12-01","2021-12-02","2021-12-03","2021-12-06","2021-12-07","2021-12-08","2021-12-09","2021-12-10","2021-12-13","2021-12-14","2021-12-15","2021-12-16","2021-12-17","2021-12-20","2021-12-21","2021-12-22","2021-12-23","2021-12-24","2021-12-27","2021-12-28","2021-12-29","2021-12-30","2021-12-31","2022-01-03","2022-01-04","2022-01-05","2022-01-06","2022-01-07","2022-01-10","2022-01-11","2022-01-12","2022-01-13","2022-01-14","2022-01-17","2022-01-18","2022-01-19","2022-01-20","2022-01-21","2022-01-24","2022-01-25","2022-01-26","2022-01-27","2022-01-28","2022-01-31","2022-02-01","2022-02-02","2022-02-03","2022-02-04","2022-02-07","2022-02-08","2022-02-09","2022-02-10","2022-02-11","2022-02-14","2022-02-15","2022-02-16","2022-02-17","2022-02-18","2022-02-21","2022-02-22","2022-02-23","2022-02-24","2022-02-25","2022-02-28","2022-03-01","2022-03-02","2022-03-03","2022-03-04","2022-03-07","2022-03-08","2022-03-09","2022-03-10","2022-03-11","2022-03-14","2022-03-15","2022-03-16","2022-03-17","2022-03-18","2022-03-21","2022-03-22","2022-03-23","2022-03-24","2022-03-25","2022-03-28","2022-03-29","2022-03-30","2022-03-31","2022-04-01","2022-04-04","2022-04-05","2022-04-06","2022-04-07","2022-04-08","2022-04-11","2022-04-12","2022-04-13","2022-04-14","2022-04-15","2022-04-18","2022-04-19","2022-04-20","2022-04-21","2022-04-22","2022-04-25","2022-04-26","2022-04-27","2022-04-28","2022-04-29","2022-05-02","2022-05-03","2022-05-04","2022-05-05","2022-05-06","2022-05-09","2022-05-10","2022-05-11","2022-05-12","2022-05-13","2022-05-16","2022-05-17","2022-05-18","2022-05-19","2022-05-20","2022-05-23","2022-05-24","2022-05-25","2022-05-26","2022-05-27","2022-05-30","2022-05-31","2022-06-01","2022-06-02","2022-06-03","2022-06-06","2022-06-07","2022-06-08","2022-06-09","2022-06-10","2022-06-13","2022-06-14","2022-06-15","2022-06-16","2022-06-17","2022-06-20","2022-06-21","2022-06-22","2022-06-23","2022-06-24","2022-06-27","2022-06-28","2022-06-29","2022-06-30","2022-07-01","2022-07-04","2022-07-05","2022-07-06","2022-07-07","2022-07-08","2022-07-11","2022-07-12","2022-07-13","2022-07-14","2022-07-15","2022-07-18","2022-07-19","2022-07-20","2022-07-21","2022-07-22","2022-07-25","2022-07-26","2022-07-27","2022-07-28","2022-07-29","2022-08-01","2022-08-02","2022-08-03","2022-08-04","2022-08-05","2022-08-08","2022-08-09","2022-08-10","2022-08-11","2022-08-12","2022-08-15","2022-08-16","2022-08-17","2022-08-18","2022-08-19","2022-08-22","2022-08-23","2022-08-24","2022-08-25","2022-08-26","2022-08-29","2022-08-30","2022-08-31","2022-09-01","2022-09-02","2022-09-05","2022-09-06","2022-09-07","2022-09-08","2022-09-09","2022-09-12","2022-09-13","2022-09-14","2022-09-15","2022-09-16","2022-09-19","2022-09-20","2022-09-21","2022-09-22","2022-09-23","2022-09-26","2022-09-27","2022-09-28","2022-09-29","2022-09-30","2022-10-03","2022-10-04","2022-10-05","2022-10-06","2022-10-07","2022-10-10","2022-10-11","2022-10-12","2022-10-13","2022-10-14","2022-10-17","2022-10-18","2022-10-19","2022-10-20","2022-10-21","2022-10-24","2022-10-25","2022-10-26","2022-10-27","2022-10-28","2022-10-31","2022-11-01","2022-11-02","2022-11-03","2022-11-04","2022-11-07","2022-11-08","2022-11-09","2022-11-10","2022-11-11","2022-11-14","2022-11-15","2022-11-16","2022-11-17","2022-11-18","2022-11-21","2022-11-22","2022-11-23","2022-11-24","2022-11-25","2022-11-28","2022-11-29","2022-11-30","2022-12-01","2022-12-02","2022-12-05","2022-12-06","2022-12-07","2022-12-08","2022-12-09","2022-12-12","2022-12-13","2022-12-14","2022-12-15","2022-12-16","2022-12-19","2022-12-20","2022-12-21","2022-12-22","2022-12-23","2022-12-26","2022-12-27","2022-12-28","2022-12-29","2022-12-30","2023-01-02","2023-01-03","2023-01-04","2023-01-05","2023-01-06","2023-01-09","2023-01-10","2023-01-11","2023-01-12","2023-01-13","2023-01-16","2023-01-17","2023-01-18","2023-01-19","2023-01-20","2023-01-23","2023-01-24","2023-01-25","2023-01-26","2023-01-27","2023-01-30","2023-01-31","2023-02-01","2023-02-02","2023-02-03","2023-02-06","2023-02-07","2023-02-08","2023-02-09","2023-02-10","2023-02-13","2023-02-14","2023-02-15","2023-02-16","2023-02-17","2023-02-20","2023-02-21","2023-02-22","2023-02-23","2023-02-24","2023-02-27","2023-02-28","2023-03-01","2023-03-02","2023-03-03","2023-03-06","2023-03-07","2023-03-08","2023-03-09","2023-03-10","2023-03-13","2023-03-14","2023-03-15","2023-03-16","2023-03-17","2023-03-20","2023-03-21","2023-03-22","2023-03-23","2023-03-24","2023-03-27","2023-03-28","2023-03-29","2023-03-30","2023-03-31","2023-04-03","2023-04-04","2023-04-05","2023-04-06","2023-04-07","2023-04-10","2023-04-11","2023-04-12","2023-04-13","2023-04-14","2023-04-17","2023-04-18","2023-04-19","2023-04-20","2023-04-21","2023-04-24","2023-04-25","2023-04-26","2023-04-27","2023-04-28","2023-05-01","2023-05-02","2023-05-03","2023-05-04","2023-05-05","2023-05-08","2023-05-09","2023-05-10","2023-05-11","2023-05-12","2023-05-15","2023-05-16","2023-05-17","2023-05-18","2023-05-19","2023-05-22","2023-05-23","2023-05-24","2023-05-25","2023-05-26","2023-05-29","2023-05-30","2023-05-31","2023-06-01","2023-06-02","2023-06-05","2023-06-06","2023-06-07","2023-06-08","2023-06-09","2023-06-12","2023-06-13","2023-06-14","2023-06-15","2023-06-16","2023-06-19","2023-06-20","2023-06-21","2023-06-22","2023-06-23","2023-06-26","2023-06-27","2023-06-28","2023-06-29","2023-06-30","2023-07-03","2023-07-04","2023-07-05","2023-07-06","2023-07-07","2023-07-10","2023-07-11","2023-07-12","2023-07-13","2023-07-14","2023-07-17","2023-07-18","2023-07-19","2023-07-20","2023-07-21","2023-07-24","2023-07-25","2023-07-26","2023-07-27","2023-07-28","2023-07-31","2023-08-01","2023-08-02","2023-08-03","2023-08-04","2023-08-07","2023-08-08","2023-08-09","2023-08-10","2023-08-11","2023-08-14","2023-08-15","2023-08-16","2023-08-17","2023-08-18","2023-08-21","2023-08-22","2023-08-23","2023-08-24","2023-08-25","2023-08-28","2023-08-29","2023-08-30","2023-08-31","2023-09-01","2023-09-04","2023-09-05","2023-09-06","2023-09-07","2023-09-08","2023-09-11","2023-09-12","2023-09-13","2023-09-14","2023-09-15","2023-09-18","2023-09-19","2023-09-20","2023-09-21","2023-09-22","2023-09-25","2023-09-26","2023-09-27","2023-09-28","2023-09-29","2023-10-02","2023-10-03","2023-10-04","2023-10-05","2023-10-06","2023-10-09","2023-10-10","2023-10-11","2023-10-12","2023-10-13","2023-10-16","2023-10-17","2023-10-18","2023-10-19","2023-10-20","2023-10-23","2023-10-24","2023-10-25","2023-10-26","2023-10-27","2023-10-30","2023-10-31","2023-11-01","2023-11-02","2023-11-03","2023-11-06","2023-11-07","2023-11-08","2023-11-09","2023-11-10","2023-11-13","2023-11-14","2023-11-15","2023-11-16","2023-11-17","2023-11-20","2023-11-21","2023-11-22","2023-11-23","2023-11-24","2023-11-27","2023-11-28","2023-11-29","2023-11-30","2023-12-01","2023-12-04","2023-12-05","2023-12-06","2023-12-07","2023-12-08","2023-12-11","2023-12-12","2023-12-13","2023-12-14","2023-12-15","2023-12-18","2023-12-19","2023-12-20","2023-12-21","2023-12-22","2023-12-25","2023-12-26","2023-12-27","2023-12-28","2023-12-29","2024-01-01","2024-01-02","2024-01-03","2024-01-04","2024-01-05","2024-01-08","2024-01-09","2024-01-10","2024-01-11","2024-01-12","2024-01-15","2024-01-16","2024-01-17","2024-01-18","2024-01-19","2024-01-22","2024-01-23","2024-01-24","2024-01-25","2024-01-26","2024-01-29","2024-01-30","2024-01-31","2024-02-01","2024-02-02","2024-02-05","2024-02-06","2024-02-07","2024-02-08","2024-02-09","2024-02-12","2024-02-13","2024-02-14","2024-02-15","2024-02-16","2024-02-19","2024-02-20","2024-02-21","2024-02-22","2024-02-23","2024-02-26","2024-02-27","2024-02-28","2024-02-29","2024-03-01","2024-03-04","2024-03-05","2024-03-06","2024-03-07","2024-03-08","2024-03-11","2024-03-12","2024-03-13","2024-03-14","2024-03-15","2024-03-18","2024-03-19","2024-03-20","2024-03-21","2024-03-22","2024-03-25","2024-03-26","2024-03-27","2024-03-28","2024-03-29","2024-04-01","2024-04-02","2024-04-03","2024-04-04","2024-04-05","2024-04-08","2024-04-09","2024-04-10","2024-04-11","2024-04-12","2024-04-15","2024-04-16","2024-04-17","2024-04-18","2024-04-19","2024-04-22","2024-04-23","2024-04-24","2024-04-25","2024-04-26","2024-04-29","2024-04-30","2024-05-01","2024-05-02","2024-05-03","2024-05-06","2024-05-07","2024-05-08","2024-05-09","2024-05-10","2024-05-13","2024-05-14","2024-05-15","2024-05-16","2024-05-17","2024-05-20","2024-05-21","2024-05-22","2024-05-23","2024-05-24","2024-05-27","2024-05-28","2024-05-29","2024-05-30","2024-05-31","2024-06-03","2024-06-04","2024-06-05","2024-06-06","2024-06-07","2024-06-10","2024-06-11","2024-06-12","2024-06-13","2024-06-14","2024-06-17","2024-06-18","2024-06-19","2024-06-20","2024-06-21","2024-06-24","2024-06-25","2024-06-26","2024-06-27","2024-06-28","2024-07-01","2024-07-02","2024-07-03","2024-07-04","2024-07-05","2024-07-08","2024-07-09","2024-07-10","2024-07-11","2024-07-12","2024-07-15","2024-07-16","2024-07-17","2024-07-18","2024-07-19","2024-07-22","2024-07-23","2024-07-24","2024-07-25","2024-07-26","2024-07-29","2024-07-30","2024-07-31","2024-08-01","2024-08-02","2024-08-05","2024-08-06","2024-08-07","2024-08-08","2024-08-09","2024-08-12","2024-08-13","2024-08-14","2024-08-15","2024-08-16","2024-08-19","2024-08-20","2024-08-21","2024-08-22","2024-08-23","2024-08-26","2024-08-27","2024-08-28","2024-08-29","2024-08-30","2024-09-02","2024-09-03","2024-09-04","2024-09-05","2024-09-06","2024-09-09","2024-09-10","2024-09-11","2024-09-12","2024-09-13","2024-09-16","2024-09-17","2024-09-18","2024-09-19","2024-09-20","2024-09-23","2024-09-24","2024-09-25","2024-09-26","2024-09-27","2024-09-30","2024-10-01","2024-10-02","2024-10-03","2024-10-04","2024-10-07","2024-10-08","2024-10-09","2024-10-10","2024-10-11","2024-10-14","2024-10-15","2024-10-16","2024-10-17","2024-10-18","2024-10-21","2024-10-22","2024-10-23","2024-10-24","2024-10-25","2024-10-28","2024-10-29","2024-10-30","2024-10-31","2024-11-01","2024-11-04","2024-11-05","2024-11-06","2024-11-07","2024-11-08","2024-11-11","2024-11-12","2024-11-13","2024-11-14","2024-11-15","2024-11-18","2024-11-19","2024-11-20","2024-11-21","2024-11-22","2024-11-25","2024-11-26","2024-11-27","2024-11-28","2024-11-29","2024-12-02","2024-12-03","2024-12-04","2024-12-05","2024-12-06","2024-12-09","2024-12-10","2024-12-11","2024-12-12","2024-12-13","2024-12-16","2024-12-17","2024-12-18","2024-12-19","2024-12-20","2024-12-23","2024-12-24","2024-12-25","2024-12-26","2024-12-27","2024-12-30","2024-12-31","2025-01-01","2025-01-02","2025-01-03","2025-01-06","2025-01-07","2025-01-08","2025-01-09","2025-01-10","2025-01-13","2025-01-14","2025-01-15","2025-01-16","2025-01-17","2025-01-20","2025-01-21","2025-01-22","2025-01-23","2025-01-24","2025-01-27","2025-01-28","2025-01-29","2025-01-30","2025-01-31","2025-02-03","2025-02-04","2025-02-05","2025-02-06","2025-02-07","2025-02-10","2025-02-11","2025-02-12","2025-02-13","2025-02-14","2025-02-17","2025-02-18","2025-02-19","2025-02-20","2025-02-21","2025-02-24","2025-02-25","2025-02-26","2025-02-27","2025-02-28","2025-03-03","2025-03-04","2025-03-05","2025-03-06","2025-03-07","2025-03-10","2025-03-11","2025-03-12","2025-03-13","2025-03-14","2025-03-17","2025-03-18","2025-03-19","2025-03-20","2025-03-21","2025-03-24","2025-03-25","2025-03-26","2025-03-27","2025-03-28","2025-03-31","2025-04-01","2025-04-02","2025-04-03","2025-04-04","2025-04-07","2025-04-08","2025-04-09","2025-04-10","2025-04-11","2025-04-14","2025-04-15","2025-04-16","2025-04-17","2025-04-18","2025-04-21","2025-04-22","2025-04-23","2025-04-24","2025-04-25","2025-04-28","2025-04-29","2025-04-30","2025-05-01","2025-05-02","2025-05-05","2025-05-06","2025-05-07","2025-05-08","2025-05-09","2025-05-12","2025-05-13","2025-05-14","2025-05-15","2025-05-16","2025-05-19","2025-05-20","2025-05-21","2025-05-22","2025-05-23","2025-05-26","2025-05-27","2025-05-28","2025-05-29","2025-05-30","2025-06-02","2025-06-03","2025-06-04","2025-06-05","2025-06-06","2025-06-09","2025-06-10","2025-06-11","2025-06-12","2025-06-13","2025-06-16","2025-06-17","2025-06-18","2025-06-19","2025-06-20","2025-06-23","2025-06-24","2025-06-25","2025-06-26","2025-06-27","2025-06-30","2025-07-01","2025-07-02","2025-07-03","2025-07-04","2025-07-07","2025-07-08","2025-07-09","2025-07-10","2025-07-11","2025-07-14","2025-07-15","2025-07-16","2025-07-17","2025-07-18","2025-07-21","2025-07-22","2025-07-23","2025-07-24","2025-07-25","2025-07-28","2025-07-29","2025-07-30","2025-07-31","2025-08-01","2025-08-04","2025-08-05","2025-08-06","2025-08-07","2025-08-08","2025-08-11","2025-08-12","2025-08-13","2025-08-14","2025-08-15","2025-08-18","2025-08-19","2025-08-20","2025-08-21","2025-08-22","2025-08-25","2025-08-26","2025-08-27","2025-08-28","2025-08-29","2025-09-01","2025-09-02","2025-09-03","2025-09-04","2025-09-05","2025-09-08","2025-09-09","2025-09-10","2025-09-11","2025-09-12","2025-09-15","2025-09-16","2025-09-17","2025-09-18","2025-09-19","2025-09-22","2025-09-23","2025-09-24","2025-09-25","2025-09-26","2025-09-29","2025-09-30","2025-10-01","2025-10-02","2025-10-03","2025-10-06","2025-10-07","2025-10-08","2025-10-09","2025-10-10","2025-10-13","2025-10-14","2025-10-15","2025-10-16","2025-10-17","2025-10-20","2025-10-21","2025-10-22","2025-10-23","2025-10-24","2025-10-27","2025-10-28","2025-10-29","2025-10-30","2025-10-31","2025-11-03","2025-11-04","2025-11-05","2025-11-06","2025-11-07","2025-11-10","2025-11-11","2025-11-12","2025-11-13","2025-11-14","2025-11-17","2025-11-18","2025-11-19","2025-11-20","2025-11-21","2025-11-24","2025-11-25","2025-11-26","2025-11-27","2025-11-28","2025-12-01","2025-12-02","2025-12-03","2025-12-04","2025-12-05","2025-12-08","2025-12-09","2025-12-10","2025-12-11","2025-12-12","2025-12-15","2025-12-16","2025-12-17","2025-12-18","2025-12-19","2025-12-22","2025-12-23","2025-12-24","2025-12-25","2025-12-26","2025-12-29","2025-12-30","2025-12-31","2026-01-01","2026-01-02","2026-01-05","2026-01-06","2026-01-07","2026-01-08","2026-01-09","2026-01-12","2026-01-13","2026-01-14","2026-01-15","2026-01-16","2026-01-19","2026-01-20","2026-01-21","2026-01-22","2026-01-23","2026-01-26","2026-01-27","2026-01-28","2026-01-29","2026-01-30","2026-02-02","2026-02-03","2026-02-04","2026-02-05","2026-02-06","2026-02-09","2026-02-10","2026-02-11","2026-02-12","2026-02-13","2026-02-16","2026-02-17","2026-02-18","2026-02-19","2026-02-20","2026-02-23","2026-02-24","2026-02-25","2026-02-26","2026-02-27","2026-03-02","2026-03-03","2026-03-04","2026-03-05","2026-03-06","2026-03-09","2026-03-10","2026-03-11","2026-03-12","2026-03-13","2026-03-16","2026-03-17","2026-03-18","2026-03-19","2026-03-20","2026-03-23","2026-03-24","2026-03-25","2026-03-26","2026-03-27","2026-03-30","2026-03-31","2026-04-01","2026-04-02","2026-04-03","2026-04-06","2026-04-07","2026-04-08","2026-04-09","2026-04-10","2026-04-13","2026-04-14","2026-04-15","2026-04-16","2026-04-17","2026-04-20","2026-04-21","2026-04-22","2026-04-23","2026-04-24","2026-04-27","2026-04-28","2026-04-29","2026-04-30","2026-05-01","2026-05-04","2026-05-05","2026-05-06","2026-05-07","2026-05-08","2026-05-11","2026-05-12","2026-05-13","2026-05-14","2026-05-15","2026-05-18","2026-05-19","2026-05-20","2026-05-21","2026-05-22","2026-05-25","2026-05-26","2026-05-27","2026-05-28","2026-05-29","2026-06-01","2026-06-02","2026-06-03","2026-06-04","2026-06-05","2026-06-08","2026-06-09","2026-06-10","2026-06-11","2026-06-12","2026-06-15","2026-06-16","2026-06-17","2026-06-18","2026-06-19","2026-06-22","2026-06-23","2026-06-24","2026-06-25","2026-06-26","2026-06-29","2026-06-30","2026-07-01","2026-07-02","2026-07-03","2026-07-06","2026-07-07","2026-07-08","2026-07-09","2026-07-10","2026-07-13","2026-07-14","2026-07-15","2026-07-16","2026-07-17","2026-07-20","2026-07-21","2026-07-22","2026-07-23","2026-07-24","2026-07-27","2026-07-28","2026-07-29","2026-07-30","2026-07-31","2026-08-03","2026-08-04","2026-08-05","2026-08-06","2026-08-07","2026-08-10","2026-08-11","2026-08-12","2026-08-13","2026-08-14","2026-08-17","2026-08-18","2026-08-19","2026-08-20","2026-08-21","2026-08-24","2026-08-25","2026-08-26","2026-08-27","2026-08-28","2026-08-31","2026-09-01","2026-09-02","2026-09-03","2026-09-04","2026-09-07","2026-09-08","2026-09-09","2026-09-10","2026-09-11","2026-09-14","2026-09-15","2026-09-16","2026-09-17","2026-09-18","2026-09-21","2026-09-22","2026-09-23","2026-09-24","2026-09-25","2026-09-28","2026-09-29","2026-09-30","2026-10-01","2026-10-02","2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-26","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03"],"series":{"Robinhood":{"v":[4,4,14,4,99,507,523,553,546,546,598,617,593,583,602,609,530,579,743,808,758,712,451,695,690,706,696,693,665,653,644,604,620,595,628,619,614,609,609,623,590,590,560,591,581,577,637,609,599,581,587,575,592,583,577,590,579,568,565,569,578,500,508,508,541,537,532,526,529,512,507,511,508,499,535,528,521,539,1551,1570,1611,1597,1758,1767,1767,1683,1716,1680,1662,1706,1712,1694,1673,1623,1618,1639,1582,1588,1643,1689,1097,1454,1468,1446,1477,1436,1468,1474,1491,1545,1143,1366,1713,1568,1548,1567,1556,1570,1573,1538,1539,1469,1516,1464,1460,1483,1522,1583,1573,1622,1604,1617,1599,1626,1657,1642,1632,1638,1614,1601,1656,1668,1668,1670,1166,1198,1200,1198,1192,1204,1211,1186,1902,1835,1845,1933,1987,2051,1154,1314,1727,2469,2563,2563,2450,2259,2431,2317,2317,2148,2272,2416,2612,2798,3003,3429,3420,3280,2984,2984,3290,3268,3365,3491,3591,3397,3961,3932,3782,3831,3911,4091,4172,4348,4629,4815,4630,4580,4692,4692,4554,4304,4072,4294,3889,3655,3886,3551,3220,3486,3496,3230,3101,3003,3005,3429,3490,3811,3766,3746,3471,3589,3374,3396,3394,3208,2967,3066,3030,2889,3023,3188,3149,3149,3116,3135,2998,2231,2377,2611,2756,2793,2601,2608,2472,2445,2601,2562,2673,2845,2781,2832,2743,2670,2569,2505,2444,2348,2378,2216,2290,2205,2095,2280,2323,2417,2398,2417,2425,2380,2347,2244,2275,2258,2258,2312,2385,2322,2470,2662,2968,2969,2921,3037,3093,2998,2988,3060,2971,2879,2944,3008,3023,2957,3062,2977,2928,2813,2748,2748,2718,2609,2686,2682,2602,2489,2352,2376,1768,2200,2423,2434,2302,2256,2321,2257,2354,2301,2276,2249,2380,2156,2092,2146,2212,2146,2194,2250,2170,2432,2425,2402,2292,2161,2268,2017,2019,1958,2032,1824,1923,1905,1953,1997,1997,1905,1832,1893,1876,1852,1645,1648,1627,1647,1544,1535,1541,1570,1521,1549,1489,1418,1461,1454,1534,1553,1613,1488,1472,1257,1284,1306,1324,1306,1313,1325,1232,1209,1153,1177,1371,1350,927,937,381,1165,1228,1143,827,923,901,904,889,883,879,891,1004,2334,2328,2277,2265,2262,2262,2249,2286,2350,2330,2365,2341,2158,2121,2136,2115,2102,2113,2099,2275,2265,2317,2321,2347,2348,2355,2355,2349,2322,2369,2405,2409,2430,2381,2353,2367,2545,2539,2561,2550,2535,2542,2542,2469,2458,2551,1253,1277,1199,1185,1135,1160,1271,1302,1287,1206,1256,1283,1435,1507,1432,1357,1350,1405,1380,1311,1282,1282,1264,1273,1511,1542,1560,1515,1570,1502,1476,1678,1691,1729,1714,1686,1719,1757,1812,1852,1276,2142,2529,2526,2531,2531,2534,2538,2535,2533,2533,2537,2882,3348,3348,3024,1901,1894,2184,1786,1786,1787,1915,2101,2140,169,180,83,21,108,203,79,79,271,514,316,428,428,428,592,341,341,341,645,645,449,275,275,188,188,188,188,188,188,188,188,297,297,297,297,94,14,199,199,199,199,199,199,14,14,14,14,14,14,14,14,14,31,31,31,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,69,116,58,58,58,58,14,14,14,14,14,14,14,14,14,14,14,126,126,14,132,132,91,91,91,91,91,41,35,14,14,36,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,64,327,212,397,391,392,501,415,272,491,436,428,329,605,455,462,469,474,484,934,927,685,703,505,504,496,496,499,489,510,516,533,529,395,444,559,586,594,597,675,671,670,650,740,843,834,902,873,853,919,926,923,931,922,919,883,891,922,906,957,936,944,942,937,882,983,998,1021,1075,1112,1109,1100,1114,1101,1137,1076,1087,1100,1159,1168,1146,1124,1149,1110,1146,1133,1200,1185,1216,1279,1275,1251,1224,1240,1254,1233,1222,1237,1223,1240,1265,1273,1272,1250,1247,1260,1284,1267,1249,1269,1244,1241,1235,1325,1535,1582,1575,1588,1564,1632,1646,1641,1675,1880,1888,1940,1941,1882,1910,2091,2101,2207,2211,2378,2447,2391,2483,2649,2875,2869,2936,3134,3216,3150,3003,3209,3157,3516,3496,3480,3687,3624,3786,3836,3957,3892,3999,3805,4032,3888,3822,3729,3685,3779,3779,3461,3596,3641,3461,3631,3728,3907,3959,4067,3940,3991,3979,4231,4170,4231,4338,4355,4500,4463,4386,4182,4190,4196,4333,4300,4397,4386,4366,4360,4545,3846,3891,3917,3951,3966,4037,3980,4197,4240,4269,4398,4265,4008,4163,4267,4413,4845,5003,4949,5013,4919,4891,4762,4834,4910,5027,5014,5148,5160,5007,4957,4940,4935,5078,5185,5174,5342,5260,5400,5298,5193,5496,5400,5601,5873,5844,5373,5254,5653,5787,6031,6043,5959,5770,5998,5902,5921,5941,6229,6518,6192,6537,6587,6720,6716,6750,7108,7021,7370,7320,8454,8520,8518,8345,7863,7525,7508,8830,8733,8502,8550,8673,8702,8550,8688,8721,8771,9079,9141,9106,9208,9364,11307,11006,10767,11040,11080,10500,10699,10372,10381,10615,10217,10322,9659,9729,9951,9821,10135,10255,10248,10469,11332,11347,11797,11823,11461,11456,11129,11149,11375,11453,10901,10506,10451,10178,11455,11069,11311,11386,11406,10080,10044,10035,9918,10257,10589,10998,11296,11284,11272,11237,10045,9082,8923,8835,8994,9272,9413,10192,10666,10865,10793,10848,10786,10790,10542,10528,10268,10312,10842,10713,10772,10428,10611,10898,10909,10395,10751,11189,11566,11487,11420,11149,11539,11270,11367,11362,11226,11583,11963,12022,12141,12154,12139,11830,12283,12413,12380,11963,12230,12370,12687,12728,12690,12790,12876,12941,12970,12988,12812,12794,12590,12661,12976,12955,13066,12235,11890,12516,12383,12465,12716,12914,12996,12225,12414,12330,11941,12001,12276,12429,12879,12454,12335,12579,12566,12602,12024,12008,11803,11870,11991,12172,12255,12299,12627,12894,13254,13433,13531,13502,13877,12730,12976,12776,12882,12882,13167,13328,13483,14002,14109,13928,14615,13958,14610,14453,12766,13919,13399,13801,13770,14049,14465,14257,13782,14276,14516,15361,15580,15953,15282,15515,15660,14706,15403,14544,14292,15140,14549,14693,13595,13549,13218,12809,13371,12363,12393,13435,13512,14062,14053,14322,14154,14596,15187,15103,15202,15342,15518,15805,15530,14481,14463,14544,13530,14066,14665,14998,15099,15143,15114,15049,14799,14738,14443,14469,15054,15484,15933,15660,15268,15877,16011,16326,16104,16429,16704,16627,15718,16610,16816,16624,16381,16971,17576,17345,16378,16389,15708,14451,14057,15582,16028,15901,16431,15646,15822,15786,17829,18093,17966,18243,19802,20224,20900,19877,19352,19504,18275,18949,18713,17666,18437,18640,18902,18046,17988,18619,20706,20371,20282,21140,21534,21735,22048,21932,21408,20651,21893,22541,22401,22399,22634,22916,24264,15277,15341,15501,15639,15931,15916,16131,15984,15920,16043,15885,15985,16015,15934,15912,16004,16138,16165,16216,16404,16454,16726,16915,16723,16876,16932,16600,16416,16325,16530,16538,16586,16619,16744,16747,16798,16756,16640,15624,15572,15489,14913,15181,15012,14792,15076,15158,15413,15270,15117,15205,15206,15245,14872,14763,14746,14724,15066,15167,15179,14933,14974,15242,15040,14974,15112,15186,14995,15131,15131,15021,14868,14832,14988,14950,14460,14386,14356,14350,14204,14364,14371,14503,14677,14645,5970,6087,12991,13000,13008,13132,13145,13134,13055,13383,13357,13615,13457,13466,13477,13607,13483,13623,13439,13456,13704,13525,13549,13606,13566,13459,13562,13484,13369,13379,13520,13643,13943,13984,13890,13864,13856,13721,13684,13700,13708,13826,13949,13977,13851,13710,13780,13696,13712,13527,13510,13357,13471,13544,13688,13456,13431,13555,13719,13724,18365,20352,20316,20722,20791,20418,20562,20757,20666,20862,20837,20666,20376,22536,22511,22313,24912,25879,26176,26422,26420,26905,27202,27662,27437,27437],"k":[10,10,1,196,108,1,1,1,1,1,1,1,1,1,1,1,118,118,2,2,2,2,176,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,1207,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,303,303,303,303,62,62,62,62,62,62,62,62,62,62,62,62,62,62,62,62,62,62,632,284,284,284,284,284,284,284,284,284,652,432,72,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,152,152,152,152,152,152,152,152,152,152,152,152,674,674,674,674,674,674,674,674,18,49,7,7,7,7,880,726,512,6,4,4,4,4,4,4,4,4,4,4,151,3,3,3,3,3,3,3,3,5,5,25,88,677,5,5,4,49,10,10,133,15,43,85,57,47,53,53,57,81,71,57,57,67,67,55,311,217,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,941,726,324,176,97,97,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,397,397,397,397,397,661,661,661,661,661,661,661,661,661,440,493,493,493,493,493,493,493,493,493,493,493,493,579,579,579,579,579,579,579,579,531,531,531,531,531,531,531,1043,644,649,649,649,649,649,649,649,649,649,649,469,606,793,707,707,707,623,623,623,383,383,437,437,642,642,1080,1080,1080,1080,1270,1270,1270,1270,1173,1173,1264,1264,1264,1264,1264,1481,1481,1481,1481,1481,1481,1536,1536,1536,1536,1536,1536,1536,1536,1385,1385,1303,1482,1482,1723,1723,1723,1723,1723,1723,1723,1831,1831,1831,1831,1631,1631,1876,1876,2458,1647,1647,1667,1966,1874,1874,1874,1874,1874,1874,1874,1732,330,330,330,330,330,330,330,330,330,330,330,330,554,554,554,554,554,554,554,393,73,73,73,73,73,73,73,73,73,23,23,23,23,23,23,23,42,42,42,42,42,42,42,42,42,41,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,39,39,25,25,25,25,25,49,103,103,103,103,62,62,62,62,746,76,105,105,105,105,105,105,105,105,390,390,40,70,70,41,155,28,43,24,24,24,42,47,24,106,57,28,24,33,38,30,30,73,30,106,44,44,211,47,135,135,135,31,31,52,82,82,155,155,155,155,155,155,155,155,46,46,46,46,32,232,47,47,47,47,47,47,47,47,47,47,47,47,47,47,47,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,130,73,26,36,36,36,36,37,37,37,37,37,37,37,37,37,37,37,25,25,143,25,25,35,35,35,35,35,30,26,50,50,28,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,474,206,210,25,25,25,416,430,597,391,515,515,558,277,479,479,479,479,479,28,28,232,232,247,247,247,247,247,247,247,247,247,248,300,244,94,74,74,74,24,24,24,24,224,124,74,74,74,74,74,74,74,74,74,74,54,54,54,54,54,54,54,54,24,24,224,174,174,124,124,124,124,124,124,124,124,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,574,574,574,524,524,524,524,524,524,524,524,424,139,139,139,139,139,639,639,639,539,339,339,339,339,339,339,840,840,672,672,545,545,545,836,674,513,513,847,757,520,369,239,122,34,34,34,34,34,34,534,534,534,534,534,534,534,534,534,534,534,534,534,534,434,375,278,278,278,278,278,1278,1278,1278,1278,1278,1278,1278,1278,1278,1278,1278,1278,1279,1280,2280,2280,2280,2280,2280,2280,2280,2780,3280,3280,3280,3280,3280,3195,3139,3139,3139,3139,3139,3139,4146,4021,3851,3851,3851,3851,3974,4125,4125,4120,4120,4458,4458,4458,4458,4458,4458,4458,4458,4458,4458,4474,4475,4475,4475,4475,4475,4475,4475,4475,4475,4470,4471,4471,4471,4471,4118,4118,4118,4118,4118,4118,3716,3738,3738,3738,3738,3711,3711,3289,3189,2916,2911,2911,2911,2911,2911,2911,1966,1966,1966,1966,1653,3246,3246,2087,2117,2118,2118,2118,2118,2118,2118,1987,1987,1855,2855,2855,2855,2855,940,815,704,69,33,33,81,82,47,47,47,47,47,47,47,42,1042,951,746,746,796,796,796,797,797,677,699,623,540,540,373,639,639,639,639,347,347,342,342,145,145,145,61,61,61,61,81,81,81,82,1509,3769,3769,3769,3769,3769,3769,3764,3764,3764,3764,3764,3764,3764,3764,3764,3813,3813,3813,3813,3813,4825,4826,4826,4826,4826,4678,4678,4678,4673,4673,5673,5673,5673,5673,5673,2673,2693,2693,2693,2693,2693,3716,3682,3682,3682,3682,3682,3682,3682,3682,3682,3682,4682,4682,4682,4713,4713,4713,4713,4713,4713,4713,5713,5713,6003,6003,5748,5748,5748,5748,5748,5748,6961,6961,6961,8986,8986,8280,8117,7512,8693,8693,8693,8693,8693,8718,8718,8719,8719,8719,8719,8719,8719,8719,8719,8745,8745,8745,8745,8745,11255,11255,11255,11255,10888,10888,10898,10934,10934,11050,11080,11080,11080,11080,11080,11112,11112,11080,11080,11080,10894,10894,10894,10894,10894,10899,10899,10899,10899,10899,10945,10945,10611,10611,10611,10624,10624,10624,10624,10624,9701,9701,9701,9407,9432,9432,9438,9395,9395,9395,9424,9432,9432,9432,9432,9439,9439,9439,9439,9439,9446,10456,10456,10456,10456,10461,10461,10461,10461,10461,10461,10386,10386,10420,10420,10420,10427,10427,10427,10427,10431,10431,10431,10431,11431,11436,11436,11436,11436,11436,11440,11440,11440,11440,11440,12474,12475,12475,12475,12475,12479,12479,12479,12479,12479,12484,12484,10384,10384,10384,10388,8478,8478,8478,8478,9512,10513,10513,10513,10513,10518,10518,10518,10518,10518,10523,10523,8588,8588,8588,9064,9064,9064,9064,7894,7899,7908,7938,7939,12939,12939,12944,12944,12944,22402,22407,22407,22407,22407,25407,25412,25412,25412,25412,25412,25418,9418,9393,9393,9451,9461,9461,9461,9461,9461,9467,9467,9467,9467,9467,9473,9473,9473,9474,9474,9480,9480,9480,9480,9480,9515,-964,38,38,38,44,44,44,44,44,49,49,49,49,49,49,55,100,100,100,104,113,115,65,65,65,70,70,70,70,74,123,123,123,123,127,1127,1127,1127,1127,1131,1131,1131,1131,1131,1138,1138,1138,1138,27137,27141,20207,20207,20207,20207,20211,20211,20211,20211,20211,20217,20217,20217,20217,20217,20221,20275,20275,20275,20275,20301,20301,20301,20301,20301,20305,20305,20305,20305,20305,20309,17809,17809,17809,17809,17814,17823,17824,17883,17883,17886,17886,17907,17907,17907,17911,17911,17911,17911,17911,17914,17914,17914,17914,17914,17917,17917,18027,18027,13262,11163,11163,10756,10756,10413,10416,10416,10416,10416,10416,10416,10418,8208,8208,8208,4914,4914,4290,4034,4034,4037,4087,4112,4112,4112],"d":[10,10,10,196,200,511,511,536,536,536,536,536,536,536,536,536,536,536,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1802,1802,1802,1802,1802,1802,1802,1802,1802,1802,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,2122,2122,2122,2122,2122,2122,2122,2122,2122,2122,2122,2322,2322,2347,2347,2347,2347,2347,2347,2347,2347,2547,2547,2547,2597,2597,2597,2597,2597,2597,2597,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2976,2976,2976,2976,2976,2976,2976,2976,2976,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3276,3276,3276,3276,3276,3276,3276,3576,3576,3576,3576,3576,3576,3576,3576,3576,3576,3776,3976,3976,3976,3976,3976,3976,3976,3976,4176,4176,4176,4676,4676,4676,4976,4976,5276,5276,5276,5276,5276,5276,5276,5276,5286,5276,5276,5376,5476,5476,5476,5776,5976,6076,6126,6126,6306,6306,6306,6306,6306,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,7199,7199,7199,7199,7199,7199,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,9299,9299,9299,9299,9299,9299,9299,9299,9299,9299,9799,9799,9799,9799,9799,9799,9799,10299,10299,10299,10299,10799,10799,10799,10799,10799,10799,10799,10799,10799,10799,10799,10799,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,13299,13299,13299,13299,13299,13299,13299,13799,13799,13799,13799,13799,13799,13799,13799,13799,13799,13799,13799,13799,14799,14799,14799,14799,14799,14799,14799,14799,14799,14794,14794,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15279,15279,15279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16274,17274,17274,17274,17274,18274,18274,18274,18274,18274,18274,18274,18274,18274,18274,18274,18774,18774,18774,18774,18774,18774,18769,18769,18769,18769,18769,18769,18769,18769,18769,18769,18769,18769,18769,19269,19269,19269,19269,19269,19269,19269,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,20264,20264,20264,20264,20264,20264,20264,20264,20259,20259,21259,21259,21259,21259,21259,18259,18259,18259,18259,18259,18259,19259,19211,19211,19211,19211,19211,19211,19211,19211,19211,19211,20211,20211,20211,20211,20211,20211,20211,20211,20211,20211,21211,21211,21211,21211,21211,21211,21211,21211,21211,21211,21211,21211,21211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23212,23212,23212,23212,23212,23212,23212,23212,23212,23212,23212,24212,24212,24212,24212,24212,24212,24212,24212,24212,24212,24212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,25212,26212,27212,27212,27212,27212,27212,27212,27212,27212,27212,27212,27212,27212,27212,27212,29212,29212,29212,29212,29212,29212,29212,29212,29212,34212,34212,34212,34212,34212,34212,34212,34212,34212,34212,37212,37212,37212,37212,37212,37212,37212,21212,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,21187,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10707,10657,10657,10657,10657,10657,10657,10657,10657,10706,10706,10706,10706,10706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9366,9366,9366,9366],"c":[0,0,9,0,97,515,515,543,543,543,543,543,543,543,543,543,446,446,595,595,595,595,425,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,431,431,431,431,431,431,431,431,431,431,431,431,431,431,431,431,431,1435,1435,1435,1435,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1053,1402,1402,1402,1402,1402,1402,1402,1402,1402,1038,1258,1618,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1188,1188,1188,1188,1188,1188,1188,1188,1874,1843,1885,1885,1885,1885,1158,1312,1526,2033,2154,2154,2154,2154,2154,2154,2154,2154,2154,2154,1985,2157,2157,2157,2157,2157,2157,2157,2157,2355,2355,2330,2530,2374,3046,3046,3043,2993,3033,3033,3109,3227,3201,3131,3159,3169,3163,3163,3163,3368,3660,3674,3674,3714,3714,3725,3456,3550,3703,3703,3904,3904,3904,3904,3904,3904,3904,3904,3904,3904,3904,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,2957,3172,3574,3722,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3329,3329,3329,3329,3329,3329,3329,3329,3329,3549,3697,3697,3697,3697,3697,3697,3697,3697,3697,3697,3697,3697,3557,3557,3557,3557,3557,3557,3557,3557,3605,3605,3605,3605,3605,3605,3605,2797,3196,3196,3196,3196,3196,3196,3196,3196,3196,3196,3196,3376,3228,2756,2842,2842,2842,2926,2926,2926,3166,3166,3091,3091,2883,2883,2476,2476,2476,2476,2301,2301,2301,2301,2398,2398,2317,2317,2317,2317,2317,2137,2137,2137,2137,2137,2137,2062,2062,2062,2062,2062,2062,2062,2062,2213,2213,2295,1744,1744,1531,1531,1531,1531,1531,1531,1531,1427,1427,1427,1427,1586,1586,988,988,414,1225,1225,1200,905,997,997,997,997,997,997,997,1139,2541,2541,2541,2541,2541,2541,2541,2541,2541,2541,2541,2541,2272,2272,2272,2272,2272,2272,2272,2431,2431,2431,2431,2431,2431,2431,2431,2431,2431,2481,2481,2481,2481,2481,2481,2481,2662,2662,2662,2662,2662,2662,2662,2662,2662,2812,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1690,1690,1704,1704,1704,1704,1704,1980,1807,1807,1807,1807,1848,1848,1848,1848,1254,2124,2514,2514,2514,2514,2514,2514,2514,2514,2514,2514,2864,3334,3334,3013,1895,1892,2177,1786,1786,1786,1908,2099,2145,169,180,83,21,108,203,79,79,271,514,316,428,428,428,592,341,341,341,645,645,449,275,275,188,188,188,188,188,188,188,188,297,297,297,297,94,14,199,199,199,199,199,199,14,14,14,14,14,14,14,14,14,31,31,31,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,70,117,58,58,58,58,14,14,14,14,14,14,14,14,14,14,14,126,126,14,132,132,91,91,91,91,91,41,35,14,14,36,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,64,328,214,399,399,399,508,431,284,490,434,434,332,609,470,470,470,470,470,921,921,668,668,470,470,470,470,470,470,470,470,470,470,332,388,537,557,557,557,607,607,607,608,708,808,858,858,858,858,858,858,858,858,858,858,878,878,878,878,878,878,878,878,907,907,1007,1057,1057,1108,1108,1108,1108,1108,1108,1108,1108,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1208,1208,1208,1208,1208,1208,1208,1208,1308,1592,1592,1592,1592,1592,1592,1592,1592,1692,1892,1892,1892,1892,1892,1892,1892,1892,2060,2060,2187,2187,2187,2396,2557,2719,2719,2885,2974,3211,3363,3492,3609,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3798,3856,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3499,3499,3499,3499,3499,3584,3641,3641,3641,3641,3641,3641,3641,3765,3936,3936,3936,3936,3870,3804,3804,3804,3804,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,4319,4319,4319,4319,4319,4319,4720,4720,4720,4720,4720,4748,4748,5169,5269,5542,5542,5542,5542,5542,5542,5542,6487,6487,6487,6487,6800,6363,6363,7521,7521,7521,7521,7521,7521,7521,7521,7647,7647,7780,7780,7780,7780,7780,9695,9820,9930,10565,10601,10601,10601,10601,10636,10636,10636,10636,10636,10636,10636,10636,10636,10727,10932,10932,11882,11882,11882,11882,11882,12001,12001,12087,12177,12177,12343,12578,12578,12578,12578,12870,12870,12870,12870,11928,11928,11928,12012,12012,12012,12012,12012,12012,12012,12012,10737,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9431,9431,9686,9686,9686,9686,9686,9686,9034,9034,9034,9034,9034,9958,10121,10726,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,8923,8923,8923,8923,9290,9290,9290,9290,9290,9290,9290,9290,9290,9290,9290,9290,9290,9322,9322,9322,9513,9513,9513,9513,9513,9513,9513,9513,9513,9513,9513,9513,9847,9847,9847,9847,9847,9847,9847,9847,9847,9847,9847,10141,10141,10141,10141,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,12284,12284,12284,12284,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,16129,16129,16129,17659,17659,17659,17659,18829,18829,18829,18829,18829,18829,18829,18829,18829,18829,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,6742,6742,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,18442,20597,20597,21003,21003,21369,21369,21369,21369,21369,21369,21369,21369,23579,23579,23579,26876,26876,27500,27756,27756,27756,27756,27756,27756,27756]},"Roth IRA":{"v":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,99,89,90,91,98,178,170,164,210,271,262,262,255,268,277,296,302,250,336,370,367,375,363,346,381,364,353,358,375,343,326,352,391,397,388,333,313,295,291,313,280,303,309,309,308,334,343,364,346,327,360,343,339,306,290,314,329,342,315,396,425,412,438,402,404,406,390,414,427,427,416,390,384,443,439,430,411,384,381,402,394,411,428,413,367,357,488,481,508,459,459,459,438,420,453,453,453,441,459,437,482,501,517,539,552,560,560,564,548,518,562,621,613,612,645,650,605,634,702,762,721,695,748,705,696,673,703,729,742,694,702,702,643,640,676,641,653,654,647,662,697,687,662,693,655,622,628,677,670,735,723,738,755,727,768,752,731,717,769,799,826,813,786,754,756,756,771,759,729,759,755,755,760,748,737,730,723,900,914,960,992,1003,979,953,940,998,1008,976,1005,1003,995,1037,1037,1091,1169,1156,1167,1124,1088,1225,1386,1386,1396,1330,1385,1397,1367,1389,1349,1392,1404,1508,1554,1603,1610,1573,1573,1551,1460,1496,1436,1411,1516,1502,1499,1565,1590,1590,1540,1495,1486,1528,1540,1610,1700,1667,1747,1774,1745,1663,1676,1679,1737,1692,1731,1833,1844,1841,1675,1731,1710,1758,1694,1734,1727,1841,1944,1868,1905,1844,1849,2037,2008,2114,1942,1977,2035,2178,2212,2243,2247,2247,2250,2193,2096,2082,2117,2204,2231,2279,2122,2132,2178,2167,2043,2068,2104,2000,2032,2112,2127,2164,2180,2270,2243,2365,2376,2437,2491,2487,2336,2427,2384,2270,2187,2088,2082,2153,1944,1870,1906,1902,1940,2057,2184,2305,2310,2365,2371,2325,2541,2494,2704,2738,2746,2772,2885,2777,2802,2802,2801,2790,2774,2811,2774,2802,2716,2702,2649,2810,2859,3044,3112,3242,3320,3361,3376,3427,3191,3370,3391,3391,3519,3539,3527,3456,3456,3174,3092,3208,3234,3480,3489,3506,3531,3511,3511,3574,3577,2684,2677,2699,2740,2818,2809,2919,3014,3257,3370,3438,3768,3790,3756,3872,3959,4113,4052,3863,4022,4098,4022,4022,4038,4017,4385,4279,4363,4372,4301,4466,4779,4945,4810,5240,5548,5178,5244,5439,5165,5279,5190,5316,5258,5459,5562,5556,5586,5573,5701,5640,5640,5709,5720,5769,5662,5720,5820,6023,5785,6075,5967,6176,6422,6443,6549,6365,6467,6760,7113,7344,7600,8076,7567,7161,7426,7832,8136,7959,7915,7865,7908,8009,8292,8669,8605,8569,8818,8980,8985,8784,9157,9157,9355,9051,8929,8811,8820,8835,9485,9432,9377,9499,9711,10322,10630,10528,11013,11169,11169,10591,10424,10020,10369,10662,10624,10695,10980,11660,12276,12276,12537,12898,13103,13624,12312,12691,12848,13026,11703,11872,11406,12343,12120,10671,10704,11100,11388,10577,11833,10532,9817,9375,9661,9293,10340,10361,10421,11351,11228,12314,12364,12879,12631,12918,11962,12637,12022,12128,11760,11658,12229,12229,10793,10925,11085,10071,10491,10874,11681,11785,12037,11706,11721,11542,12689,12349,12639,12964,13125,13636,13429,13390,12714,12704,12589,13106,12759,13190,13377,13240,12929,13367,12382,12432,12547,12638,12667,12603,12163,13118,13488,13363,13751,13095,12063,12222,12014,12489,13897,14585,14294,13865,13346,13100,12701,12250,12742,13020,12845,13025,13219,13061,12988,12626,12626,13106,13730,13643,14103,14034,14552,14394,14236,15234,14908,15685,16707,16824,14922,14586,14569,15242,16191,16191,16027,15199,14678,14171,14171,13731,14813,15392,14540,14716,14716,14263,14525,14414,15605,15160,16048,16048,16476,16763,16702,16108,14458,14855,14667,15188,15405,14826,15294,15449,15482,14825,15050,15114,15230,15960,16093,16093,16355,16740,16618,15435,14924,14287,14403,13004,13833,13046,13084,13627,12614,13089,11493,11405,11984,11584,12394,12493,12008,12420,12474,12565,13631,13769,12801,12516,11636,11657,11894,12263,10146,8445,8461,7887,10743,9233,9763,9908,9981,9292,9222,9222,8641,9156,9859,10743,11316,11305,11356,11291,11406,11950,11671,11383,11626,11965,12260,13938,14837,15251,15074,15217,14993,14934,14283,14284,13878,13878,15031,14811,14946,14396,14676,15233,15270,14304,14672,15219,15920,15788,15749,15174,15938,15453,15605,15605,15452,16087,16822,16883,17163,17186,17229,16729,17458,17733,17733,16903,17330,17534,17893,17883,17760,17984,18103,18295,18407,18526,18123,18122,17751,17923,18481,18414,18591,15516,14910,15508,15279,15509,15903,16365,16424,17226,17530,17507,16821,16930,16275,15978,16115,17134,17181,17510,17567,17681,16634,16634,16217,16339,16706,17097,17277,17324,17803,18321,18862,19401,19663,19620,20427,20562,21284,20947,21141,20679,21054,21183,21513,22386,22585,22188,23540,22368,23693,23503,20407,22419,21458,22513,22521,22749,23591,23287,22267,23286,23748,25358,25802,26621,25416,25840,26354,24029,25419,23810,23128,24650,23659,23986,21964,21954,21326,20358,20983,19131,19380,21279,21410,22461,22461,23108,23102,23836,24804,24583,24972,25118,25182,25819,25415,23382,23421,23546,21634,22774,23802,24410,24630,24775,24775,24608,24130,23961,23328,23328,24446,25209,26185,25738,24970,26351,26622,26953,26438,27178,27819,27819,26329,28142,28592,28114,27743,28927,30281,30102,27969,28783,27468,24919,24595,27386,28207,28053,29343,27538,27813,27813,27738,28352,28033,28645,28041,29015,30196,28112,27157,27250,24579,25791,25313,23166,24827,25192,25702,23773,23649,24642,25056,24508,24487,23081,23901,24336,24994,22408,21390,19663,22203,23597,23472,23472,23973,24349,27496,18700,21747,21959,22469,23127,23149,23633,23483,23283,23731,23473,24038,24160,23793,23876,24059,24368,24314,24672,25485,21563,19526,19967,19593,20047,20293,19452,19063,18908,19446,19449,19620,19620,20157,20184,20361,20318,20322,20778,20660,20280,18635,19247,18855,18182,19086,19292,20058,19403,19260,19953,19953,20087,18851,18691,18834,18447,19276,19864,19386,18561,18561,19163,18564,18722,19183,19351,18685,19040,18959,18507,18127,17991,18569,18577,17687,17375,17081,16811,16243,16931,16872,17164,17896,17825,17785,18111,17855,17835,18037,18334,18296,18318,17849,17858,17728,17878,17419,17597,17542,18102,17743,18009,17692,17830,18185,18068,18068,18224,18187,17917,18093,17604,17543,17610,18079,18265,18930,19172,18960,18915,18972,18673,18616,18714,18763,19187,19432,19535,19451,19019,19050,18794,18753,18203,18029,17515,17848,17845,18240,17497,17822,18260,18739,18821,18605,17769,17467,17559,17414,16169,16559,17208,17066,17665,17655,17289,16694,16640,16693,16269,14838,16617,16593,16718,16718,17500,17947,18679,18337,18337],"k":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,0,0,0,0,0,0,0,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,2,6,6,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,60,60,60,60,60,60,60,60,60,67,73,73,73,0,0,0,0,0,0,0,500,500,500,424,1548,1782,1782,1782,1782,1782,1524,1524,1192,934,934,712,712,712,712,712,712,1212,1212,1212,1213,1213,1213,1054,1054,1054,1054,1054,1054,1054,1059,1059,1839,1695,1409,1409,1409,1257,1257,1257,958,958,958,958,958,958,958,894,896,901,907,907,907,659,659,510,1010,1010,951,951,951,709,1178,921,569,206,0,0,0,0,0,0,0,4,504,504,504,504,504,504,504,504,504,1004,1004,1005,1005,1005,1005,1005,1005,1005,1005,1005,1005,1005,1510,1510,1416,1416,1916,1916,1916,1823,1823,1823,1823,2323,2323,2323,2323,2323,2213,2213,2052,2052,2060,2060,2073,2084,2084,2084,2084,2084,2084,2084,2084,2084,2084,1711,1512,1257,1257,1122,801,448,340,255,255,263,520,253,45,0,0,0,0,0,0,0,2,2,2,2,2,2,2,2,2,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,8,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,19,19,19,19,19,19,702,1314,1314,1314,1315,1178,1178,1178,1178,1178,1178,1178,1178,1178,1178,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,988,1015,1015,1015,2015,2015,2015,1718,1718,1580,1359,1359,2359,2359,2359,2359,2138,2138,2138,2138,1758,1758,1758,1758,1520,1295,1295,1295,1295,1295,1295,936,936,937,937,937,937,937,937,943,750,418,418,280,1071,871,640,640,425,425,239,239,239,239,239,239,139,139,0,5,5,5,5,5,5,0,23,23,23,0,0,0,0,500,361,361,361,673,673,673,680,680,680,680,680,680,680,681,681,681,681,681,681,681,681,681,681,681,683,690,690,690,690,690,690,690,690,690,690,1693,1693,1693,1693,1693,1693,1693,1693,1693,1693,1697,1697,1697,1697,1697,1697,1697,1697,1697,1697,1697,1702,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,3892,3892,3892,3892,3892,3892,3892,3892,3892,3892,3894,3894,3894,3894,3894,3531,3531,3531,3531,3531,3531,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3572,3572,3572,3572,3572,3572,3572,3572,3572,3574,3574,3574,3574,3574,3574,3576,3576,3576,3576,3576,3587,3593,3593,3593,3593,3597,3597,3597,3597,3597,3599,3599,3599,3599,3599,3600,3600,3600,3600,3600,3600,3600,3600,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3673,3673,3673,3673,3673,3673,3673,3673,3673,3674,3674,3674,3674,3674,3674,3674,3674,3674,3674,3674,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3700,3700,3700,3700,3700,3700,3700,13640,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11395,11395,11395,11395,11425,15443,3982,3982,3982,3982,3984,3984,3984,3984,3984,3984,3984,3984,3984,3984,3984,4003,4003,4003,4003,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4041,4041,4041,4041,4041,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4070,4070,4070,4070,4089,4089,4089,4089,4089,4091,4091,4091,4091,4091,4091,4091,4090,4090,4090,4090,4090,4102,4102,4102,4102,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4128,4139,4139,4139,4139,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,3812,3812,3812,3812,3812,3824,3824,3824,3824,3403,3403,3403,3403,3403,3403,3403,3405,3405,3405,3405,3395,3395,2775,2519,2519,2520,2520,2520,2520,2520],"d":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,100,100,100,100,100,200,200,200,250,314,314,314,314,314,314,314,314,314,393,443,443,443,443,443,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,976,976,976,976,976,976,976,976,976,976,1040,1040,1040,1040,1157,1157,1352,1352,1352,1475,1475,1475,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1684,1684,1684,1684,1684,1761,1857,1857,1857,1857,1857,1857,1857,1857,1857,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1991,2173,2173,2173,2173,2173,2173,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4673,4673,4673,4673,4673,4673,5673,5673,5673,5673,5774,5774,5774,5774,5774,5774,5774,5774,6274,6274,6274,6274,6274,6274,6274,6274,6274,6774,6774,6774,6774,6774,6774,6774,6774,6774,6774,6774,6774,6774,7274,7274,7274,7274,7774,7774,7774,7774,7774,7774,7774,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8774,8774,8774,8844,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9089,9089,9089,9089,9190,9190,9190,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,10321,10321,10321,10321,10321,10321,10321,10321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12376,12376,12376,12376,12376,12376,12376,12456,12456,12456,12456,12476,12476,12476,12476,12976,12976,12976,12976,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19],"c":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,100,100,100,100,100,200,200,200,250,314,314,314,314,314,314,314,314,314,393,444,444,444,444,444,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,990,990,990,990,990,990,990,990,990,990,1055,1055,1055,1055,1172,1172,1367,1367,1367,1490,1490,1490,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1700,1700,1700,1700,1700,1778,1873,1873,1873,1873,1873,1873,1873,1873,1873,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,2052,2233,2233,2233,2233,2233,2233,2233,2233,2233,2309,1643,1514,1514,1514,1514,1514,1772,1772,2104,2367,2367,2588,2588,2588,2588,2588,2588,2588,2588,2588,2588,2588,2588,2747,2747,2747,2747,2747,2747,2747,2747,2747,2967,3111,3397,3397,3397,3550,3550,3550,3848,3848,3848,3848,3848,3848,3848,3912,3912,3912,3912,3912,3912,4161,4161,4310,4310,4310,4369,4369,4369,4610,5142,5399,5751,6114,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6515,6515,6515,6515,6515,6608,6608,6608,6608,6608,6608,6608,6608,6608,6718,6718,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,7252,7451,7707,7707,7842,8163,8516,8624,8709,8709,8709,8952,9219,9427,9542,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9788,9788,9788,9788,9892,9892,9892,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,9710,9486,9486,9486,9486,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9817,9817,9817,9817,9817,9817,9817,10114,10114,10253,10473,10473,10473,10473,10473,10473,10694,10694,10694,10694,11074,11074,11074,11074,11319,11544,11544,11544,11544,11544,11544,11904,11904,11904,11904,11904,11904,11904,11904,11904,12097,12429,12429,12567,12779,12979,13210,13210,13425,13425,13612,13612,13612,13612,13612,13612,13712,13712,13905,13905,13905,13905,13905,13905,13905,13991,13991,13991,13991,14035,14035,14035,14035,14035,14173,14173,14173,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14401,14401,14401,14401,14401,14401,14401,14401,14401,14406,14406,14406,14406,14406,14406,14406,14406,14406,14406,14406,14406,14406,13339,13339,13339,13339,13339,13339,13339,13344,13344,13344,13344,13344,13344,13344,13344,13707,13707,13707,13707,13707,13707,13707,13707,13707,13707,13707,13707,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13728,13728,13728,13728,13728,13728,13728,13728,13728,13728,13731,13731,13731,13731,13731,13734,13734,13734,13734,13734,13737,13737,13737,13737,13737,13740,13740,13740,13740,13740,13741,13741,13741,13741,13741,13741,13741,13741,13741,13741,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13739,13739,13739,13739,13739,13740,13740,13740,13740,13741,13741,13741,13741,13741,13741,13743,13743,13743,13743,13744,13744,13744,13744,13744,13745,13745,13745,13745,13745,13747,13747,13747,13747,13747,13747,13748,13748,13748,13748,13750,13750,13750,13750,13750,13751,13751,13751,13751,13751,13752,13752,13752,13752,13752,13754,13754,13754,13754,13754,13755,13755,13755,13755,13755,13756,13756,13756,13756,13756,13756,13757,13757,10180,17674,17675,17675,17675,17675,17675,17677,17677,17677,17677,17677,17678,17678,17678,17678,17678,17679,17679,17679,13659,12770,12772,12772,12772,12772,12772,12774,12774,12774,12774,12774,12774,12776,12776,12776,12776,12778,12778,12778,12778,12778,12780,12780,12780,12780,12780,12781,12781,12781,12781,12781,12781,12782,12782,12782,12782,12784,12784,12784,12784,12784,12784,12785,12785,12785,12785,12787,12787,12787,12787,12787,12788,12788,12788,12788,12788,12789,12789,12789,12789,12789,12791,12791,12791,12791,12791,12792,12792,12792,12792,12792,12793,12793,12793,12793,12793,12794,12794,12794,12794,12794,12795,12795,12795,12795,12795,12795,12796,12796,12796,12796,12798,12798,12798,12798,12798,12799,12799,12799,12799,12799,12800,12800,12800,12800,12800,12802,12802,12802,12802,12802,12803,12803,12803,12803,12803,12804,12804,12804,12804,13149,13151,13151,13151,13151,13151,13152,13152,13152,13592,13592,13594,13594,13594,13594,13594,13595,13595,13595,13595,13607,13609,14229,14485,14485,14485,14485,14485,14485,14485]}},"meta":{"cash_now":{"Robinhood":4112,"Roth IRA":2520},"anchors":[{"account":"Robinhood","date":"2026-12-03","cash":4112.15},{"account":"Roth IRA","date":"2026-12-03","cash":2520.39}],"warnings":[],"no_price":["AONE","GMDA","HTZ","MKFG","OEG","RADA","SBRCY","SPPI","SUNW","XONE"],"built":"2026-12-03"}}
+    "price_file_mtime": "2026-12-07T23:14",
+    "history": {"intraday":{"date":"2026-12-07","t":[1796653800000,1796654100000,1796654400000,1796654700000,1796655000000,1796655300000,1796655600000,1796655900000,1796656200000,1796656500000,1796656800000,1796657100000,1796657400000,1796657700000,1796658000000,1796658300000,1796658600000,1796658900000,1796659200000,1796659500000,1796659800000,1796660100000,1796660400000,1796660700000,1796661000000,1796661300000,1796661600000,1796661900000,1796662200000,1796662500000,1796662800000,1796663100000,1796663400000,1796663700000,1796664000000,1796664300000,1796664600000,1796664900000,1796665200000,1796665500000,1796665800000,1796666100000,1796666400000,1796666700000,1796667000000,1796667300000,1796667600000,1796667900000,1796668200000,1796668500000,1796668800000,1796669100000,1796669400000,1796669700000,1796670000000,1796670300000,1796670600000,1796670900000,1796671200000,1796671500000,1796671800000,1796672100000,1796672400000,1796672700000,1796673000000,1796673300000,1796673600000,1796673900000,1796674200000,1796674500000,1796674800000,1796675100000,1796675400000,1796675700000,1796676000000,1796676300000,1796676600000,1796676900000,1796677200000],"series":{"Robinhood":[26171.07,26129.75,26203.32,26221.08,26205.62,26168.07,26210.37,26208.82,26220.98,26253.63,26288.84,26273.93,26278.04,26318.29,26275.96,26236.18,26267.69,26245.36,26223.02,26243.5,26225.74,26236.11,26209.74,26184.17,26210.8,26194.44,26216.92,26230.36,26251.8,26237.41,26212.86,26234.14,26264.5,26247.16,26218.74,26201.17,26174.77,26186.14,26206.51,26191.12,26175.24,26173.64,26191.3,26195.84,26231.5,26233.22,26238.09,26231.83,26249.3,26261.09,26252.79,26237.22,26234.08,26209.82,26226.31,26251.65,26241.74,26241.46,26220.77,26210.74,26207.52,26201.62,26198.3,26187.75,26205.07,26179.89,26208.45,26230.6,26248.48,26244.82,26236.74,26249.52,26225.9,26240.92,26225.13,26248.24,26245.98,26247.46,26249.25],"Roth IRA":[16386.54,16325.58,16447.0,16469.11,16449.37,16391.78,16457.97,16458.23,16469.04,16521.55,16576.1,16559.9,16569.7,16629.45,16570.46,16507.21,16561.63,16535.6,16502.17,16531.74,16499.63,16511.82,16475.1,16432.7,16473.33,16444.97,16480.64,16498.48,16531.37,16514.73,16470.13,16499.44,16547.23,16524.6,16480.13,16452.14,16409.04,16430.23,16460.06,16438.06,16408.53,16407.27,16430.8,16442.72,16495.79,16497.7,16505.01,16497.02,16523.24,16542.28,16536.04,16510.04,16502.52,16469.65,16489.48,16531.48,16517.55,16514.83,16486.42,16472.93,16468.77,16461.92,16452.62,16437.85,16468.67,16429.0,16473.57,16510.19,16541.47,16536.32,16522.31,16542.82,16506.14,16526.06,16503.62,16537.44,16545.67,16554.06,16557.89]},"prev":{"Robinhood":26879.16,"Roth IRA":17557.67}},"dates":["2020-05-12","2020-05-13","2020-05-14","2020-05-15","2020-05-18","2020-05-19","2020-05-20","2020-05-21","2020-05-22","2020-05-25","2020-05-26","2020-05-27","2020-05-28","2020-05-29","2020-06-01","2020-06-02","2020-06-03","2020-06-04","2020-06-05","2020-06-08","2020-06-09","2020-06-10","2020-06-11","2020-06-12","2020-06-15","2020-06-16","2020-06-17","2020-06-18","2020-06-19","2020-06-22","2020-06-23","2020-06-24","2020-06-25","2020-06-26","2020-06-29","2020-06-30","2020-07-01","2020-07-02","2020-07-03","2020-07-06","2020-07-07","2020-07-08","2020-07-09","2020-07-10","2020-07-13","2020-07-14","2020-07-15","2020-07-16","2020-07-17","2020-07-20","2020-07-21","2020-07-22","2020-07-23","2020-07-24","2020-07-27","2020-07-28","2020-07-29","2020-07-30","2020-07-31","2020-08-03","2020-08-04","2020-08-05","2020-08-06","2020-08-07","2020-08-10","2020-08-11","2020-08-12","2020-08-13","2020-08-14","2020-08-17","2020-08-18","2020-08-19","2020-08-20","2020-08-21","2020-08-24","2020-08-25","2020-08-26","2020-08-27","2020-08-28","2020-08-31","2020-09-01","2020-09-02","2020-09-03","2020-09-04","2020-09-07","2020-09-08","2020-09-09","2020-09-10","2020-09-11","2020-09-14","2020-09-15","2020-09-16","2020-09-17","2020-09-18","2020-09-21","2020-09-22","2020-09-23","2020-09-24","2020-09-25","2020-09-28","2020-09-29","2020-09-30","2020-10-01","2020-10-02","2020-10-05","2020-10-06","2020-10-07","2020-10-08","2020-10-09","2020-10-12","2020-10-13","2020-10-14","2020-10-15","2020-10-16","2020-10-19","2020-10-20","2020-10-21","2020-10-22","2020-10-23","2020-10-26","2020-10-27","2020-10-28","2020-10-29","2020-10-30","2020-11-02","2020-11-03","2020-11-04","2020-11-05","2020-11-06","2020-11-09","2020-11-10","2020-11-11","2020-11-12","2020-11-13","2020-11-16","2020-11-17","2020-11-18","2020-11-19","2020-11-20","2020-11-23","2020-11-24","2020-11-25","2020-11-26","2020-11-27","2020-11-30","2020-12-01","2020-12-02","2020-12-03","2020-12-04","2020-12-07","2020-12-08","2020-12-09","2020-12-10","2020-12-11","2020-12-14","2020-12-15","2020-12-16","2020-12-17","2020-12-18","2020-12-21","2020-12-22","2020-12-23","2020-12-24","2020-12-25","2020-12-28","2020-12-29","2020-12-30","2020-12-31","2021-01-01","2021-01-04","2021-01-05","2021-01-06","2021-01-07","2021-01-08","2021-01-11","2021-01-12","2021-01-13","2021-01-14","2021-01-15","2021-01-18","2021-01-19","2021-01-20","2021-01-21","2021-01-22","2021-01-25","2021-01-26","2021-01-27","2021-01-28","2021-01-29","2021-02-01","2021-02-02","2021-02-03","2021-02-04","2021-02-05","2021-02-08","2021-02-09","2021-02-10","2021-02-11","2021-02-12","2021-02-15","2021-02-16","2021-02-17","2021-02-18","2021-02-19","2021-02-22","2021-02-23","2021-02-24","2021-02-25","2021-02-26","2021-03-01","2021-03-02","2021-03-03","2021-03-04","2021-03-05","2021-03-08","2021-03-09","2021-03-10","2021-03-11","2021-03-12","2021-03-15","2021-03-16","2021-03-17","2021-03-18","2021-03-19","2021-03-22","2021-03-23","2021-03-24","2021-03-25","2021-03-26","2021-03-29","2021-03-30","2021-03-31","2021-04-01","2021-04-02","2021-04-05","2021-04-06","2021-04-07","2021-04-08","2021-04-09","2021-04-12","2021-04-13","2021-04-14","2021-04-15","2021-04-16","2021-04-19","2021-04-20","2021-04-21","2021-04-22","2021-04-23","2021-04-26","2021-04-27","2021-04-28","2021-04-29","2021-04-30","2021-05-03","2021-05-04","2021-05-05","2021-05-06","2021-05-07","2021-05-10","2021-05-11","2021-05-12","2021-05-13","2021-05-14","2021-05-17","2021-05-18","2021-05-19","2021-05-20","2021-05-21","2021-05-24","2021-05-25","2021-05-26","2021-05-27","2021-05-28","2021-05-31","2021-06-01","2021-06-02","2021-06-03","2021-06-04","2021-06-07","2021-06-08","2021-06-09","2021-06-10","2021-06-11","2021-06-14","2021-06-15","2021-06-16","2021-06-17","2021-06-18","2021-06-21","2021-06-22","2021-06-23","2021-06-24","2021-06-25","2021-06-28","2021-06-29","2021-06-30","2021-07-01","2021-07-02","2021-07-05","2021-07-06","2021-07-07","2021-07-08","2021-07-09","2021-07-12","2021-07-13","2021-07-14","2021-07-15","2021-07-16","2021-07-19","2021-07-20","2021-07-21","2021-07-22","2021-07-23","2021-07-26","2021-07-27","2021-07-28","2021-07-29","2021-07-30","2021-08-02","2021-08-03","2021-08-04","2021-08-05","2021-08-06","2021-08-09","2021-08-10","2021-08-11","2021-08-12","2021-08-13","2021-08-16","2021-08-17","2021-08-18","2021-08-19","2021-08-20","2021-08-23","2021-08-24","2021-08-25","2021-08-26","2021-08-27","2021-08-30","2021-08-31","2021-09-01","2021-09-02","2021-09-03","2021-09-06","2021-09-07","2021-09-08","2021-09-09","2021-09-10","2021-09-13","2021-09-14","2021-09-15","2021-09-16","2021-09-17","2021-09-20","2021-09-21","2021-09-22","2021-09-23","2021-09-24","2021-09-27","2021-09-28","2021-09-29","2021-09-30","2021-10-01","2021-10-04","2021-10-05","2021-10-06","2021-10-07","2021-10-08","2021-10-11","2021-10-12","2021-10-13","2021-10-14","2021-10-15","2021-10-18","2021-10-19","2021-10-20","2021-10-21","2021-10-22","2021-10-25","2021-10-26","2021-10-27","2021-10-28","2021-10-29","2021-11-01","2021-11-02","2021-11-03","2021-11-04","2021-11-05","2021-11-08","2021-11-09","2021-11-10","2021-11-11","2021-11-12","2021-11-15","2021-11-16","2021-11-17","2021-11-18","2021-11-19","2021-11-22","2021-11-23","2021-11-24","2021-11-25","2021-11-26","2021-11-29","2021-11-30","2021-12-01","2021-12-02","2021-12-03","2021-12-06","2021-12-07","2021-12-08","2021-12-09","2021-12-10","2021-12-13","2021-12-14","2021-12-15","2021-12-16","2021-12-17","2021-12-20","2021-12-21","2021-12-22","2021-12-23","2021-12-24","2021-12-27","2021-12-28","2021-12-29","2021-12-30","2021-12-31","2022-01-03","2022-01-04","2022-01-05","2022-01-06","2022-01-07","2022-01-10","2022-01-11","2022-01-12","2022-01-13","2022-01-14","2022-01-17","2022-01-18","2022-01-19","2022-01-20","2022-01-21","2022-01-24","2022-01-25","2022-01-26","2022-01-27","2022-01-28","2022-01-31","2022-02-01","2022-02-02","2022-02-03","2022-02-04","2022-02-07","2022-02-08","2022-02-09","2022-02-10","2022-02-11","2022-02-14","2022-02-15","2022-02-16","2022-02-17","2022-02-18","2022-02-21","2022-02-22","2022-02-23","2022-02-24","2022-02-25","2022-02-28","2022-03-01","2022-03-02","2022-03-03","2022-03-04","2022-03-07","2022-03-08","2022-03-09","2022-03-10","2022-03-11","2022-03-14","2022-03-15","2022-03-16","2022-03-17","2022-03-18","2022-03-21","2022-03-22","2022-03-23","2022-03-24","2022-03-25","2022-03-28","2022-03-29","2022-03-30","2022-03-31","2022-04-01","2022-04-04","2022-04-05","2022-04-06","2022-04-07","2022-04-08","2022-04-11","2022-04-12","2022-04-13","2022-04-14","2022-04-15","2022-04-18","2022-04-19","2022-04-20","2022-04-21","2022-04-22","2022-04-25","2022-04-26","2022-04-27","2022-04-28","2022-04-29","2022-05-02","2022-05-03","2022-05-04","2022-05-05","2022-05-06","2022-05-09","2022-05-10","2022-05-11","2022-05-12","2022-05-13","2022-05-16","2022-05-17","2022-05-18","2022-05-19","2022-05-20","2022-05-23","2022-05-24","2022-05-25","2022-05-26","2022-05-27","2022-05-30","2022-05-31","2022-06-01","2022-06-02","2022-06-03","2022-06-06","2022-06-07","2022-06-08","2022-06-09","2022-06-10","2022-06-13","2022-06-14","2022-06-15","2022-06-16","2022-06-17","2022-06-20","2022-06-21","2022-06-22","2022-06-23","2022-06-24","2022-06-27","2022-06-28","2022-06-29","2022-06-30","2022-07-01","2022-07-04","2022-07-05","2022-07-06","2022-07-07","2022-07-08","2022-07-11","2022-07-12","2022-07-13","2022-07-14","2022-07-15","2022-07-18","2022-07-19","2022-07-20","2022-07-21","2022-07-22","2022-07-25","2022-07-26","2022-07-27","2022-07-28","2022-07-29","2022-08-01","2022-08-02","2022-08-03","2022-08-04","2022-08-05","2022-08-08","2022-08-09","2022-08-10","2022-08-11","2022-08-12","2022-08-15","2022-08-16","2022-08-17","2022-08-18","2022-08-19","2022-08-22","2022-08-23","2022-08-24","2022-08-25","2022-08-26","2022-08-29","2022-08-30","2022-08-31","2022-09-01","2022-09-02","2022-09-05","2022-09-06","2022-09-07","2022-09-08","2022-09-09","2022-09-12","2022-09-13","2022-09-14","2022-09-15","2022-09-16","2022-09-19","2022-09-20","2022-09-21","2022-09-22","2022-09-23","2022-09-26","2022-09-27","2022-09-28","2022-09-29","2022-09-30","2022-10-03","2022-10-04","2022-10-05","2022-10-06","2022-10-07","2022-10-10","2022-10-11","2022-10-12","2022-10-13","2022-10-14","2022-10-17","2022-10-18","2022-10-19","2022-10-20","2022-10-21","2022-10-24","2022-10-25","2022-10-26","2022-10-27","2022-10-28","2022-10-31","2022-11-01","2022-11-02","2022-11-03","2022-11-04","2022-11-07","2022-11-08","2022-11-09","2022-11-10","2022-11-11","2022-11-14","2022-11-15","2022-11-16","2022-11-17","2022-11-18","2022-11-21","2022-11-22","2022-11-23","2022-11-24","2022-11-25","2022-11-28","2022-11-29","2022-11-30","2022-12-01","2022-12-02","2022-12-05","2022-12-06","2022-12-07","2022-12-08","2022-12-09","2022-12-12","2022-12-13","2022-12-14","2022-12-15","2022-12-16","2022-12-19","2022-12-20","2022-12-21","2022-12-22","2022-12-23","2022-12-26","2022-12-27","2022-12-28","2022-12-29","2022-12-30","2023-01-02","2023-01-03","2023-01-04","2023-01-05","2023-01-06","2023-01-09","2023-01-10","2023-01-11","2023-01-12","2023-01-13","2023-01-16","2023-01-17","2023-01-18","2023-01-19","2023-01-20","2023-01-23","2023-01-24","2023-01-25","2023-01-26","2023-01-27","2023-01-30","2023-01-31","2023-02-01","2023-02-02","2023-02-03","2023-02-06","2023-02-07","2023-02-08","2023-02-09","2023-02-10","2023-02-13","2023-02-14","2023-02-15","2023-02-16","2023-02-17","2023-02-20","2023-02-21","2023-02-22","2023-02-23","2023-02-24","2023-02-27","2023-02-28","2023-03-01","2023-03-02","2023-03-03","2023-03-06","2023-03-07","2023-03-08","2023-03-09","2023-03-10","2023-03-13","2023-03-14","2023-03-15","2023-03-16","2023-03-17","2023-03-20","2023-03-21","2023-03-22","2023-03-23","2023-03-24","2023-03-27","2023-03-28","2023-03-29","2023-03-30","2023-03-31","2023-04-03","2023-04-04","2023-04-05","2023-04-06","2023-04-07","2023-04-10","2023-04-11","2023-04-12","2023-04-13","2023-04-14","2023-04-17","2023-04-18","2023-04-19","2023-04-20","2023-04-21","2023-04-24","2023-04-25","2023-04-26","2023-04-27","2023-04-28","2023-05-01","2023-05-02","2023-05-03","2023-05-04","2023-05-05","2023-05-08","2023-05-09","2023-05-10","2023-05-11","2023-05-12","2023-05-15","2023-05-16","2023-05-17","2023-05-18","2023-05-19","2023-05-22","2023-05-23","2023-05-24","2023-05-25","2023-05-26","2023-05-29","2023-05-30","2023-05-31","2023-06-01","2023-06-02","2023-06-05","2023-06-06","2023-06-07","2023-06-08","2023-06-09","2023-06-12","2023-06-13","2023-06-14","2023-06-15","2023-06-16","2023-06-19","2023-06-20","2023-06-21","2023-06-22","2023-06-23","2023-06-26","2023-06-27","2023-06-28","2023-06-29","2023-06-30","2023-07-03","2023-07-04","2023-07-05","2023-07-06","2023-07-07","2023-07-10","2023-07-11","2023-07-12","2023-07-13","2023-07-14","2023-07-17","2023-07-18","2023-07-19","2023-07-20","2023-07-21","2023-07-24","2023-07-25","2023-07-26","2023-07-27","2023-07-28","2023-07-31","2023-08-01","2023-08-02","2023-08-03","2023-08-04","2023-08-07","2023-08-08","2023-08-09","2023-08-10","2023-08-11","2023-08-14","2023-08-15","2023-08-16","2023-08-17","2023-08-18","2023-08-21","2023-08-22","2023-08-23","2023-08-24","2023-08-25","2023-08-28","2023-08-29","2023-08-30","2023-08-31","2023-09-01","2023-09-04","2023-09-05","2023-09-06","2023-09-07","2023-09-08","2023-09-11","2023-09-12","2023-09-13","2023-09-14","2023-09-15","2023-09-18","2023-09-19","2023-09-20","2023-09-21","2023-09-22","2023-09-25","2023-09-26","2023-09-27","2023-09-28","2023-09-29","2023-10-02","2023-10-03","2023-10-04","2023-10-05","2023-10-06","2023-10-09","2023-10-10","2023-10-11","2023-10-12","2023-10-13","2023-10-16","2023-10-17","2023-10-18","2023-10-19","2023-10-20","2023-10-23","2023-10-24","2023-10-25","2023-10-26","2023-10-27","2023-10-30","2023-10-31","2023-11-01","2023-11-02","2023-11-03","2023-11-06","2023-11-07","2023-11-08","2023-11-09","2023-11-10","2023-11-13","2023-11-14","2023-11-15","2023-11-16","2023-11-17","2023-11-20","2023-11-21","2023-11-22","2023-11-23","2023-11-24","2023-11-27","2023-11-28","2023-11-29","2023-11-30","2023-12-01","2023-12-04","2023-12-05","2023-12-06","2023-12-07","2023-12-08","2023-12-11","2023-12-12","2023-12-13","2023-12-14","2023-12-15","2023-12-18","2023-12-19","2023-12-20","2023-12-21","2023-12-22","2023-12-25","2023-12-26","2023-12-27","2023-12-28","2023-12-29","2024-01-01","2024-01-02","2024-01-03","2024-01-04","2024-01-05","2024-01-08","2024-01-09","2024-01-10","2024-01-11","2024-01-12","2024-01-15","2024-01-16","2024-01-17","2024-01-18","2024-01-19","2024-01-22","2024-01-23","2024-01-24","2024-01-25","2024-01-26","2024-01-29","2024-01-30","2024-01-31","2024-02-01","2024-02-02","2024-02-05","2024-02-06","2024-02-07","2024-02-08","2024-02-09","2024-02-12","2024-02-13","2024-02-14","2024-02-15","2024-02-16","2024-02-19","2024-02-20","2024-02-21","2024-02-22","2024-02-23","2024-02-26","2024-02-27","2024-02-28","2024-02-29","2024-03-01","2024-03-04","2024-03-05","2024-03-06","2024-03-07","2024-03-08","2024-03-11","2024-03-12","2024-03-13","2024-03-14","2024-03-15","2024-03-18","2024-03-19","2024-03-20","2024-03-21","2024-03-22","2024-03-25","2024-03-26","2024-03-27","2024-03-28","2024-03-29","2024-04-01","2024-04-02","2024-04-03","2024-04-04","2024-04-05","2024-04-08","2024-04-09","2024-04-10","2024-04-11","2024-04-12","2024-04-15","2024-04-16","2024-04-17","2024-04-18","2024-04-19","2024-04-22","2024-04-23","2024-04-24","2024-04-25","2024-04-26","2024-04-29","2024-04-30","2024-05-01","2024-05-02","2024-05-03","2024-05-06","2024-05-07","2024-05-08","2024-05-09","2024-05-10","2024-05-13","2024-05-14","2024-05-15","2024-05-16","2024-05-17","2024-05-20","2024-05-21","2024-05-22","2024-05-23","2024-05-24","2024-05-27","2024-05-28","2024-05-29","2024-05-30","2024-05-31","2024-06-03","2024-06-04","2024-06-05","2024-06-06","2024-06-07","2024-06-10","2024-06-11","2024-06-12","2024-06-13","2024-06-14","2024-06-17","2024-06-18","2024-06-19","2024-06-20","2024-06-21","2024-06-24","2024-06-25","2024-06-26","2024-06-27","2024-06-28","2024-07-01","2024-07-02","2024-07-03","2024-07-04","2024-07-05","2024-07-08","2024-07-09","2024-07-10","2024-07-11","2024-07-12","2024-07-15","2024-07-16","2024-07-17","2024-07-18","2024-07-19","2024-07-22","2024-07-23","2024-07-24","2024-07-25","2024-07-26","2024-07-29","2024-07-30","2024-07-31","2024-08-01","2024-08-02","2024-08-05","2024-08-06","2024-08-07","2024-08-08","2024-08-09","2024-08-12","2024-08-13","2024-08-14","2024-08-15","2024-08-16","2024-08-19","2024-08-20","2024-08-21","2024-08-22","2024-08-23","2024-08-26","2024-08-27","2024-08-28","2024-08-29","2024-08-30","2024-09-02","2024-09-03","2024-09-04","2024-09-05","2024-09-06","2024-09-09","2024-09-10","2024-09-11","2024-09-12","2024-09-13","2024-09-16","2024-09-17","2024-09-18","2024-09-19","2024-09-20","2024-09-23","2024-09-24","2024-09-25","2024-09-26","2024-09-27","2024-09-30","2024-10-01","2024-10-02","2024-10-03","2024-10-04","2024-10-07","2024-10-08","2024-10-09","2024-10-10","2024-10-11","2024-10-14","2024-10-15","2024-10-16","2024-10-17","2024-10-18","2024-10-21","2024-10-22","2024-10-23","2024-10-24","2024-10-25","2024-10-28","2024-10-29","2024-10-30","2024-10-31","2024-11-01","2024-11-04","2024-11-05","2024-11-06","2024-11-07","2024-11-08","2024-11-11","2024-11-12","2024-11-13","2024-11-14","2024-11-15","2024-11-18","2024-11-19","2024-11-20","2024-11-21","2024-11-22","2024-11-25","2024-11-26","2024-11-27","2024-11-28","2024-11-29","2024-12-02","2024-12-03","2024-12-04","2024-12-05","2024-12-06","2024-12-09","2024-12-10","2024-12-11","2024-12-12","2024-12-13","2024-12-16","2024-12-17","2024-12-18","2024-12-19","2024-12-20","2024-12-23","2024-12-24","2024-12-25","2024-12-26","2024-12-27","2024-12-30","2024-12-31","2025-01-01","2025-01-02","2025-01-03","2025-01-06","2025-01-07","2025-01-08","2025-01-09","2025-01-10","2025-01-13","2025-01-14","2025-01-15","2025-01-16","2025-01-17","2025-01-20","2025-01-21","2025-01-22","2025-01-23","2025-01-24","2025-01-27","2025-01-28","2025-01-29","2025-01-30","2025-01-31","2025-02-03","2025-02-04","2025-02-05","2025-02-06","2025-02-07","2025-02-10","2025-02-11","2025-02-12","2025-02-13","2025-02-14","2025-02-17","2025-02-18","2025-02-19","2025-02-20","2025-02-21","2025-02-24","2025-02-25","2025-02-26","2025-02-27","2025-02-28","2025-03-03","2025-03-04","2025-03-05","2025-03-06","2025-03-07","2025-03-10","2025-03-11","2025-03-12","2025-03-13","2025-03-14","2025-03-17","2025-03-18","2025-03-19","2025-03-20","2025-03-21","2025-03-24","2025-03-25","2025-03-26","2025-03-27","2025-03-28","2025-03-31","2025-04-01","2025-04-02","2025-04-03","2025-04-04","2025-04-07","2025-04-08","2025-04-09","2025-04-10","2025-04-11","2025-04-14","2025-04-15","2025-04-16","2025-04-17","2025-04-18","2025-04-21","2025-04-22","2025-04-23","2025-04-24","2025-04-25","2025-04-28","2025-04-29","2025-04-30","2025-05-01","2025-05-02","2025-05-05","2025-05-06","2025-05-07","2025-05-08","2025-05-09","2025-05-12","2025-05-13","2025-05-14","2025-05-15","2025-05-16","2025-05-19","2025-05-20","2025-05-21","2025-05-22","2025-05-23","2025-05-26","2025-05-27","2025-05-28","2025-05-29","2025-05-30","2025-06-02","2025-06-03","2025-06-04","2025-06-05","2025-06-06","2025-06-09","2025-06-10","2025-06-11","2025-06-12","2025-06-13","2025-06-16","2025-06-17","2025-06-18","2025-06-19","2025-06-20","2025-06-23","2025-06-24","2025-06-25","2025-06-26","2025-06-27","2025-06-30","2025-07-01","2025-07-02","2025-07-03","2025-07-04","2025-07-07","2025-07-08","2025-07-09","2025-07-10","2025-07-11","2025-07-14","2025-07-15","2025-07-16","2025-07-17","2025-07-18","2025-07-21","2025-07-22","2025-07-23","2025-07-24","2025-07-25","2025-07-28","2025-07-29","2025-07-30","2025-07-31","2025-08-01","2025-08-04","2025-08-05","2025-08-06","2025-08-07","2025-08-08","2025-08-11","2025-08-12","2025-08-13","2025-08-14","2025-08-15","2025-08-18","2025-08-19","2025-08-20","2025-08-21","2025-08-22","2025-08-25","2025-08-26","2025-08-27","2025-08-28","2025-08-29","2025-09-01","2025-09-02","2025-09-03","2025-09-04","2025-09-05","2025-09-08","2025-09-09","2025-09-10","2025-09-11","2025-09-12","2025-09-15","2025-09-16","2025-09-17","2025-09-18","2025-09-19","2025-09-22","2025-09-23","2025-09-24","2025-09-25","2025-09-26","2025-09-29","2025-09-30","2025-10-01","2025-10-02","2025-10-03","2025-10-06","2025-10-07","2025-10-08","2025-10-09","2025-10-10","2025-10-13","2025-10-14","2025-10-15","2025-10-16","2025-10-17","2025-10-20","2025-10-21","2025-10-22","2025-10-23","2025-10-24","2025-10-27","2025-10-28","2025-10-29","2025-10-30","2025-10-31","2025-11-03","2025-11-04","2025-11-05","2025-11-06","2025-11-07","2025-11-10","2025-11-11","2025-11-12","2025-11-13","2025-11-14","2025-11-17","2025-11-18","2025-11-19","2025-11-20","2025-11-21","2025-11-24","2025-11-25","2025-11-26","2025-11-27","2025-11-28","2025-12-01","2025-12-02","2025-12-03","2025-12-04","2025-12-05","2025-12-08","2025-12-09","2025-12-10","2025-12-11","2025-12-12","2025-12-15","2025-12-16","2025-12-17","2025-12-18","2025-12-19","2025-12-22","2025-12-23","2025-12-24","2025-12-25","2025-12-26","2025-12-29","2025-12-30","2025-12-31","2026-01-01","2026-01-02","2026-01-05","2026-01-06","2026-01-07","2026-01-08","2026-01-09","2026-01-12","2026-01-13","2026-01-14","2026-01-15","2026-01-16","2026-01-19","2026-01-20","2026-01-21","2026-01-22","2026-01-23","2026-01-26","2026-01-27","2026-01-28","2026-01-29","2026-01-30","2026-02-02","2026-02-03","2026-02-04","2026-02-05","2026-02-06","2026-02-09","2026-02-10","2026-02-11","2026-02-12","2026-02-13","2026-02-16","2026-02-17","2026-02-18","2026-02-19","2026-02-20","2026-02-23","2026-02-24","2026-02-25","2026-02-26","2026-02-27","2026-03-02","2026-03-03","2026-03-04","2026-03-05","2026-03-06","2026-03-09","2026-03-10","2026-03-11","2026-03-12","2026-03-13","2026-03-16","2026-03-17","2026-03-18","2026-03-19","2026-03-20","2026-03-23","2026-03-24","2026-03-25","2026-03-26","2026-03-27","2026-03-30","2026-03-31","2026-04-01","2026-04-02","2026-04-03","2026-04-06","2026-04-07","2026-04-08","2026-04-09","2026-04-10","2026-04-13","2026-04-14","2026-04-15","2026-04-16","2026-04-17","2026-04-20","2026-04-21","2026-04-22","2026-04-23","2026-04-24","2026-04-27","2026-04-28","2026-04-29","2026-04-30","2026-05-01","2026-05-04","2026-05-05","2026-05-06","2026-05-07","2026-05-08","2026-05-11","2026-05-12","2026-05-13","2026-05-14","2026-05-15","2026-05-18","2026-05-19","2026-05-20","2026-05-21","2026-05-22","2026-05-25","2026-05-26","2026-05-27","2026-05-28","2026-05-29","2026-06-01","2026-06-02","2026-06-03","2026-06-04","2026-06-05","2026-06-08","2026-06-09","2026-06-10","2026-06-11","2026-06-12","2026-06-15","2026-06-16","2026-06-17","2026-06-18","2026-06-19","2026-06-22","2026-06-23","2026-06-24","2026-06-25","2026-06-26","2026-06-29","2026-06-30","2026-07-01","2026-07-02","2026-07-03","2026-07-06","2026-07-07","2026-07-08","2026-07-09","2026-07-10","2026-07-13","2026-07-14","2026-07-15","2026-07-16","2026-07-17","2026-07-20","2026-07-21","2026-07-22","2026-07-23","2026-07-24","2026-07-27","2026-07-28","2026-07-29","2026-07-30","2026-07-31","2026-08-03","2026-08-04","2026-08-05","2026-08-06","2026-08-07","2026-08-10","2026-08-11","2026-08-12","2026-08-13","2026-08-14","2026-08-17","2026-08-18","2026-08-19","2026-08-20","2026-08-21","2026-08-24","2026-08-25","2026-08-26","2026-08-27","2026-08-28","2026-08-31","2026-09-01","2026-09-02","2026-09-03","2026-09-04","2026-09-07","2026-09-08","2026-09-09","2026-09-10","2026-09-11","2026-09-14","2026-09-15","2026-09-16","2026-09-17","2026-09-18","2026-09-21","2026-09-22","2026-09-23","2026-09-24","2026-09-25","2026-09-28","2026-09-29","2026-09-30","2026-10-01","2026-10-02","2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-26","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07"],"series":{"Robinhood":{"v":[4,4,14,4,99,507,523,553,546,546,598,617,593,583,602,609,530,579,743,808,758,712,451,695,690,706,696,693,665,653,644,604,620,595,628,619,614,609,609,623,590,590,560,591,581,577,637,609,599,581,587,575,592,583,577,590,579,568,565,569,578,500,508,508,541,537,532,526,529,512,507,511,508,499,535,528,521,539,1551,1570,1611,1597,1758,1767,1767,1683,1716,1680,1662,1706,1712,1694,1673,1623,1618,1639,1582,1588,1643,1689,1097,1454,1468,1446,1477,1436,1468,1474,1491,1545,1143,1366,1713,1568,1548,1567,1556,1570,1573,1538,1539,1469,1516,1464,1460,1483,1522,1583,1573,1622,1604,1617,1599,1626,1657,1642,1632,1638,1614,1601,1656,1668,1668,1670,1166,1198,1200,1198,1192,1204,1211,1186,1902,1835,1845,1933,1987,2051,1154,1314,1727,2469,2563,2563,2450,2259,2431,2317,2317,2148,2272,2416,2612,2798,3003,3429,3420,3280,2984,2984,3290,3268,3365,3491,3591,3397,3961,3932,3782,3831,3911,4091,4172,4348,4629,4815,4630,4580,4692,4692,4554,4304,4072,4294,3889,3655,3886,3551,3220,3486,3496,3230,3101,3003,3005,3429,3490,3811,3766,3746,3471,3589,3374,3396,3394,3208,2967,3066,3030,2889,3023,3188,3149,3149,3116,3135,2998,2231,2377,2611,2756,2793,2601,2608,2472,2445,2601,2562,2673,2845,2781,2832,2743,2670,2569,2505,2444,2348,2378,2216,2290,2205,2095,2280,2323,2417,2398,2417,2425,2380,2347,2244,2275,2258,2258,2312,2385,2322,2470,2662,2968,2969,2921,3037,3093,2998,2988,3060,2971,2879,2944,3008,3023,2957,3062,2977,2928,2813,2748,2748,2718,2609,2686,2682,2602,2489,2352,2376,1768,2200,2423,2434,2302,2256,2321,2257,2354,2301,2276,2249,2380,2156,2092,2146,2212,2146,2194,2250,2170,2432,2425,2402,2292,2161,2268,2017,2019,1958,2032,1824,1923,1905,1953,1997,1997,1905,1832,1893,1876,1852,1645,1648,1627,1647,1544,1535,1541,1570,1521,1549,1489,1418,1461,1454,1534,1553,1613,1488,1472,1257,1284,1306,1324,1306,1313,1325,1232,1209,1153,1177,1371,1350,927,937,381,1165,1228,1143,827,923,901,904,889,883,879,891,1004,2334,2328,2277,2265,2262,2262,2249,2286,2350,2330,2365,2341,2158,2121,2136,2115,2102,2113,2099,2275,2265,2317,2321,2347,2348,2355,2355,2349,2322,2369,2405,2409,2430,2381,2353,2367,2545,2539,2561,2550,2535,2542,2542,2469,2458,2551,1253,1277,1199,1185,1135,1160,1271,1302,1287,1206,1256,1283,1435,1507,1432,1357,1350,1405,1380,1311,1282,1282,1264,1273,1511,1542,1560,1515,1570,1502,1476,1678,1691,1729,1714,1686,1719,1757,1812,1852,1276,2142,2529,2526,2531,2531,2534,2538,2535,2533,2533,2537,2882,3348,3348,3024,1901,1894,2184,1786,1786,1787,1915,2101,2140,169,180,83,21,108,203,79,79,271,514,316,428,428,428,592,341,341,341,645,645,449,275,275,188,188,188,188,188,188,188,188,297,297,297,297,94,14,199,199,199,199,199,199,14,14,14,14,14,14,14,14,14,31,31,31,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,69,116,58,58,58,58,14,14,14,14,14,14,14,14,14,14,14,126,126,14,132,132,91,91,91,91,91,41,35,14,14,36,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,64,327,212,397,391,392,501,415,272,491,436,428,329,605,455,462,469,474,484,934,927,685,703,505,504,496,496,499,489,510,516,533,529,395,444,559,586,594,597,675,671,670,650,740,843,834,902,873,853,919,926,923,931,922,919,883,891,922,906,957,936,944,942,937,882,983,998,1021,1075,1112,1109,1100,1114,1101,1137,1076,1087,1100,1159,1168,1146,1124,1149,1110,1146,1133,1200,1185,1216,1279,1275,1251,1224,1240,1254,1233,1222,1237,1223,1240,1265,1273,1272,1250,1247,1260,1284,1267,1249,1269,1244,1241,1235,1325,1535,1582,1575,1588,1564,1632,1646,1641,1675,1880,1888,1940,1941,1882,1910,2091,2101,2207,2211,2378,2447,2391,2483,2649,2875,2869,2936,3134,3216,3150,3003,3209,3157,3516,3496,3480,3687,3624,3786,3836,3957,3892,3999,3805,4032,3888,3822,3729,3685,3779,3779,3461,3596,3641,3461,3631,3728,3907,3959,4067,3940,3991,3979,4231,4170,4231,4338,4355,4500,4463,4386,4182,4190,4196,4333,4300,4397,4386,4366,4360,4545,3846,3891,3917,3951,3966,4037,3980,4197,4240,4269,4398,4265,4008,4163,4267,4413,4845,5003,4949,5013,4919,4891,4762,4834,4910,5027,5014,5148,5160,5007,4957,4940,4935,5078,5185,5174,5342,5260,5400,5298,5193,5496,5400,5601,5873,5844,5373,5254,5653,5787,6031,6043,5959,5770,5998,5902,5921,5941,6229,6518,6192,6537,6587,6720,6716,6750,7108,7021,7370,7320,8454,8520,8518,8345,7863,7525,7508,8830,8733,8502,8550,8673,8702,8550,8688,8721,8771,9079,9141,9106,9208,9364,11307,11006,10767,11040,11080,10500,10699,10372,10381,10615,10217,10322,9659,9729,9951,9821,10135,10255,10248,10469,11332,11347,11797,11823,11461,11456,11129,11149,11375,11453,10901,10506,10451,10178,11455,11069,11311,11386,11406,10080,10044,10035,9918,10257,10589,10998,11296,11284,11272,11237,10045,9082,8923,8835,8994,9272,9413,10192,10666,10865,10793,10848,10786,10790,10542,10528,10268,10312,10842,10713,10772,10428,10611,10898,10909,10395,10751,11189,11566,11487,11420,11149,11539,11270,11367,11362,11226,11583,11963,12022,12141,12154,12139,11830,12283,12413,12380,11963,12230,12370,12687,12728,12690,12790,12876,12941,12970,12988,12812,12794,12590,12661,12976,12955,13066,12235,11890,12516,12383,12465,12716,12914,12996,12225,12414,12330,11941,12001,12276,12429,12879,12454,12335,12579,12566,12602,12024,12008,11803,11870,11991,12172,12255,12299,12627,12894,13254,13433,13531,13502,13877,12730,12976,12776,12882,12882,13167,13328,13483,14002,14109,13928,14615,13958,14610,14453,12766,13919,13399,13801,13770,14049,14465,14257,13782,14276,14516,15361,15580,15953,15282,15515,15660,14706,15403,14544,14292,15140,14549,14693,13595,13549,13218,12809,13371,12363,12393,13435,13512,14062,14053,14322,14154,14596,15187,15103,15202,15342,15518,15805,15530,14481,14463,14544,13530,14066,14665,14998,15099,15143,15114,15049,14799,14738,14443,14469,15054,15484,15933,15660,15268,15877,16011,16326,16104,16429,16704,16627,15718,16610,16816,16624,16381,16971,17576,17345,16378,16389,15708,14451,14057,15582,16028,15901,16431,15646,15822,15786,17829,18093,17966,18243,19802,20224,20900,19877,19352,19504,18275,18949,18713,17666,18437,18640,18902,18046,17988,18619,20706,20371,20282,21140,21534,21735,22048,21932,21408,20651,21893,22541,22401,22399,22634,22916,24264,15277,15341,15501,15639,15931,15916,16131,15984,15920,16043,15885,15985,16015,15934,15912,16004,16138,16165,16216,16404,16454,16726,16915,16723,16876,16932,16600,16416,16325,16530,16538,16586,16619,16744,16747,16798,16756,16640,15624,15572,15489,14913,15181,15012,14792,15076,15158,15413,15270,15117,15205,15206,15245,14872,14763,14746,14724,15066,15167,15179,14933,14974,15242,15040,14974,15112,15186,14995,15131,15131,15021,14868,14832,14988,14950,14460,14386,14356,14350,14204,14364,14371,14503,14677,14645,5970,6087,12991,13000,13008,13132,13145,13134,13055,13383,13357,13615,13457,13466,13477,13607,13483,13623,13439,13456,13704,13525,13549,13606,13566,13459,13562,13484,13369,13379,13520,13643,13943,13984,13890,13864,13856,13721,13684,13700,13708,13826,13949,13977,13851,13710,13780,13696,13712,13527,13510,13357,13471,13544,13688,13456,13431,13555,13719,13724,18365,20352,20316,20722,20791,20418,20562,20757,20666,20862,20837,20666,20376,22536,22511,22313,24912,25879,26176,26422,26420,26905,27202,27662,27437,27739,26858,26242],"k":[10,10,1,196,108,1,1,1,1,1,1,1,1,1,1,1,118,118,2,2,2,2,176,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,1207,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,1306,303,303,303,303,62,62,62,62,62,62,62,62,62,62,62,62,62,62,62,62,62,62,632,284,284,284,284,284,284,284,284,284,652,432,72,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,151,152,152,152,152,152,152,152,152,152,152,152,152,674,674,674,674,674,674,674,674,18,49,7,7,7,7,880,726,512,6,4,4,4,4,4,4,4,4,4,4,151,3,3,3,3,3,3,3,3,5,5,25,88,677,5,5,4,49,10,10,133,15,43,85,57,47,53,53,57,81,71,57,57,67,67,55,311,217,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,941,726,324,176,97,97,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,197,397,397,397,397,397,661,661,661,661,661,661,661,661,661,440,493,493,493,493,493,493,493,493,493,493,493,493,579,579,579,579,579,579,579,579,531,531,531,531,531,531,531,1043,644,649,649,649,649,649,649,649,649,649,649,469,606,793,707,707,707,623,623,623,383,383,437,437,642,642,1080,1080,1080,1080,1270,1270,1270,1270,1173,1173,1264,1264,1264,1264,1264,1481,1481,1481,1481,1481,1481,1536,1536,1536,1536,1536,1536,1536,1536,1385,1385,1303,1482,1482,1723,1723,1723,1723,1723,1723,1723,1831,1831,1831,1831,1631,1631,1876,1876,2458,1647,1647,1667,1966,1874,1874,1874,1874,1874,1874,1874,1732,330,330,330,330,330,330,330,330,330,330,330,330,554,554,554,554,554,554,554,393,73,73,73,73,73,73,73,73,73,23,23,23,23,23,23,23,42,42,42,42,42,42,42,42,42,41,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,39,39,25,25,25,25,25,49,103,103,103,103,62,62,62,62,746,76,105,105,105,105,105,105,105,105,390,390,40,70,70,41,155,28,43,24,24,24,42,47,24,106,57,28,24,33,38,30,30,73,30,106,44,44,211,47,135,135,135,31,31,52,82,82,155,155,155,155,155,155,155,155,46,46,46,46,32,232,47,47,47,47,47,47,47,47,47,47,47,47,47,47,47,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,130,73,26,36,36,36,36,37,37,37,37,37,37,37,37,37,37,37,25,25,143,25,25,35,35,35,35,35,30,26,50,50,28,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,474,206,210,25,25,25,416,430,597,391,515,515,558,277,479,479,479,479,479,28,28,232,232,247,247,247,247,247,247,247,247,247,248,300,244,94,74,74,74,24,24,24,24,224,124,74,74,74,74,74,74,74,74,74,74,54,54,54,54,54,54,54,54,24,24,224,174,174,124,124,124,124,124,124,124,124,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,574,574,574,524,524,524,524,524,524,524,524,424,139,139,139,139,139,639,639,639,539,339,339,339,339,339,339,840,840,672,672,545,545,545,836,674,513,513,847,757,520,369,239,122,34,34,34,34,34,34,534,534,534,534,534,534,534,534,534,534,534,534,534,534,434,375,278,278,278,278,278,1278,1278,1278,1278,1278,1278,1278,1278,1278,1278,1278,1278,1279,1280,2280,2280,2280,2280,2280,2280,2280,2780,3280,3280,3280,3280,3280,3195,3139,3139,3139,3139,3139,3139,4146,4021,3851,3851,3851,3851,3974,4125,4125,4120,4120,4458,4458,4458,4458,4458,4458,4458,4458,4458,4458,4474,4475,4475,4475,4475,4475,4475,4475,4475,4475,4470,4471,4471,4471,4471,4118,4118,4118,4118,4118,4118,3716,3738,3738,3738,3738,3711,3711,3289,3189,2916,2911,2911,2911,2911,2911,2911,1966,1966,1966,1966,1653,3246,3246,2087,2117,2118,2118,2118,2118,2118,2118,1987,1987,1855,2855,2855,2855,2855,940,815,704,69,33,33,81,82,47,47,47,47,47,47,47,42,1042,951,746,746,796,796,796,797,797,677,699,623,540,540,373,639,639,639,639,347,347,342,342,145,145,145,61,61,61,61,81,81,81,82,1509,3769,3769,3769,3769,3769,3769,3764,3764,3764,3764,3764,3764,3764,3764,3764,3813,3813,3813,3813,3813,4825,4826,4826,4826,4826,4678,4678,4678,4673,4673,5673,5673,5673,5673,5673,2673,2693,2693,2693,2693,2693,3716,3682,3682,3682,3682,3682,3682,3682,3682,3682,3682,4682,4682,4682,4713,4713,4713,4713,4713,4713,4713,5713,5713,6003,6003,5748,5748,5748,5748,5748,5748,6961,6961,6961,8986,8986,8280,8117,7512,8693,8693,8693,8693,8693,8718,8718,8719,8719,8719,8719,8719,8719,8719,8719,8745,8745,8745,8745,8745,11255,11255,11255,11255,10888,10888,10898,10934,10934,11050,11080,11080,11080,11080,11080,11112,11112,11080,11080,11080,10894,10894,10894,10894,10894,10899,10899,10899,10899,10899,10945,10945,10611,10611,10611,10624,10624,10624,10624,10624,9701,9701,9701,9407,9432,9432,9438,9395,9395,9395,9424,9432,9432,9432,9432,9439,9439,9439,9439,9439,9446,10456,10456,10456,10456,10461,10461,10461,10461,10461,10461,10386,10386,10421,10421,10421,10427,10427,10427,10427,10432,10432,10432,10432,11432,11436,11436,11436,11436,11436,11440,11440,11440,11440,11440,12475,12475,12475,12475,12475,12480,12480,12480,12480,12480,12484,12484,10384,10384,10384,10389,8479,8479,8479,8479,9512,10513,10513,10513,10513,10518,10518,10518,10518,10518,10524,10524,8589,8589,8589,9064,9064,9064,9064,7894,7900,7909,7939,7940,12940,12940,12945,12945,12945,22402,22407,22407,22407,22407,25407,25412,25412,25412,25412,25412,25419,9419,9394,9394,9452,9461,9461,9461,9461,9461,9467,9467,9467,9467,9467,9474,9474,9474,9474,9474,9480,9480,9480,9480,9480,9515,-964,38,38,38,44,44,44,44,44,50,50,50,50,50,50,55,100,100,100,104,113,115,65,65,65,70,70,70,70,75,123,123,123,123,127,1127,1127,1127,1127,1131,1131,1131,1131,1131,1138,1138,1138,1138,27137,27142,20207,20207,20207,20207,20212,20212,20212,20212,20212,20217,20217,20217,20217,20217,20221,20276,20276,20276,20276,20301,20301,20301,20301,20301,20306,20306,20306,20306,20306,20310,17810,17810,17810,17810,17814,17824,17824,17883,17883,17887,17887,17908,17908,17908,17911,17911,17911,17911,17911,17915,17915,17915,17915,17915,17917,17917,18027,18027,13262,11163,11163,10757,10757,10413,10416,10416,10416,10416,10416,10416,10419,8209,8209,8209,4914,4914,4290,4034,4034,4037,4087,4112,4112,4112,4112,4112],"d":[10,10,10,196,200,511,511,536,536,536,536,536,536,536,536,536,536,536,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,572,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1772,1802,1802,1802,1802,1802,1802,1802,1802,1802,1802,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,1922,2122,2122,2122,2122,2122,2122,2122,2122,2122,2122,2122,2322,2322,2347,2347,2347,2347,2347,2347,2347,2347,2547,2547,2547,2597,2597,2597,2597,2597,2597,2597,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2797,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,2897,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3297,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,3097,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2776,2976,2976,2976,2976,2976,2976,2976,2976,2976,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3126,3276,3276,3276,3276,3276,3276,3276,3576,3576,3576,3576,3576,3576,3576,3576,3576,3576,3776,3976,3976,3976,3976,3976,3976,3976,3976,4176,4176,4176,4676,4676,4676,4976,4976,5276,5276,5276,5276,5276,5276,5276,5276,5286,5276,5276,5376,5476,5476,5476,5776,5976,6076,6126,6126,6306,6306,6306,6306,6306,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6506,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6606,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,6706,7199,7199,7199,7199,7199,7199,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7699,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,7999,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8299,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,8799,9299,9299,9299,9299,9299,9299,9299,9299,9299,9299,9799,9799,9799,9799,9799,9799,9799,10299,10299,10299,10299,10799,10799,10799,10799,10799,10799,10799,10799,10799,10799,10799,10799,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,11299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,12299,13299,13299,13299,13299,13299,13299,13299,13799,13799,13799,13799,13799,13799,13799,13799,13799,13799,13799,13799,13799,14799,14799,14799,14799,14799,14799,14799,14799,14799,14794,14794,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15294,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15289,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15284,15279,15279,15279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16279,16274,17274,17274,17274,17274,18274,18274,18274,18274,18274,18274,18274,18274,18274,18274,18274,18774,18774,18774,18774,18774,18774,18769,18769,18769,18769,18769,18769,18769,18769,18769,18769,18769,18769,18769,19269,19269,19269,19269,19269,19269,19269,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,19264,20264,20264,20264,20264,20264,20264,20264,20264,20259,20259,21259,21259,21259,21259,21259,18259,18259,18259,18259,18259,18259,19259,19211,19211,19211,19211,19211,19211,19211,19211,19211,19211,20211,20211,20211,20211,20211,20211,20211,20211,20211,20211,21211,21211,21211,21211,21211,21211,21211,21211,21211,21211,21211,21211,21211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,22211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23211,23213,23213,23213,23213,23213,23213,23213,23213,23213,23213,23213,24213,24213,24213,24213,24213,24213,24213,24213,24213,24213,24213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,25213,26213,27213,27213,27213,27213,27213,27213,27213,27213,27213,27213,27213,27213,27213,27213,29213,29213,29213,29213,29213,29213,29213,29213,29213,34213,34213,34213,34213,34213,34213,34213,34213,34213,34213,37213,37213,37213,37213,37213,37213,37213,21213,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,21188,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10708,10658,10658,10658,10658,10658,10658,10658,10658,10706,10706,10706,10706,10706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,11706,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9206,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9316,9366,9366,9366,9366,9366,9366],"c":[0,0,9,0,97,515,515,543,543,543,543,543,543,543,543,543,446,446,595,595,595,595,425,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,594,431,431,431,431,431,431,431,431,431,431,431,431,431,431,431,431,431,1435,1435,1435,1435,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1675,1053,1402,1402,1402,1402,1402,1402,1402,1402,1402,1038,1258,1618,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1487,1188,1188,1188,1188,1188,1188,1188,1188,1874,1843,1885,1885,1885,1885,1158,1312,1526,2033,2154,2154,2154,2154,2154,2154,2154,2154,2154,2154,1985,2157,2157,2157,2157,2157,2157,2157,2157,2355,2355,2330,2530,2374,3046,3046,3043,2993,3033,3033,3109,3227,3201,3131,3159,3169,3163,3163,3163,3368,3660,3674,3674,3714,3714,3725,3456,3550,3703,3703,3904,3904,3904,3904,3904,3904,3904,3904,3904,3904,3904,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,3784,2957,3172,3574,3722,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3801,3329,3329,3329,3329,3329,3329,3329,3329,3329,3549,3697,3697,3697,3697,3697,3697,3697,3697,3697,3697,3697,3697,3557,3557,3557,3557,3557,3557,3557,3557,3605,3605,3605,3605,3605,3605,3605,2797,3196,3196,3196,3196,3196,3196,3196,3196,3196,3196,3196,3376,3228,2756,2842,2842,2842,2926,2926,2926,3166,3166,3091,3091,2883,2883,2476,2476,2476,2476,2301,2301,2301,2301,2398,2398,2317,2317,2317,2317,2317,2137,2137,2137,2137,2137,2137,2062,2062,2062,2062,2062,2062,2062,2062,2213,2213,2295,1744,1744,1531,1531,1531,1531,1531,1531,1531,1427,1427,1427,1427,1586,1586,988,988,414,1225,1225,1200,905,997,997,997,997,997,997,997,1139,2541,2541,2541,2541,2541,2541,2541,2541,2541,2541,2541,2541,2272,2272,2272,2272,2272,2272,2272,2431,2431,2431,2431,2431,2431,2431,2431,2431,2431,2481,2481,2481,2481,2481,2481,2481,2662,2662,2662,2662,2662,2662,2662,2662,2662,2812,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1554,1690,1690,1704,1704,1704,1704,1704,1980,1807,1807,1807,1807,1848,1848,1848,1848,1254,2124,2514,2514,2514,2514,2514,2514,2514,2514,2514,2514,2864,3334,3334,3013,1895,1892,2177,1786,1786,1786,1908,2099,2145,169,180,83,21,108,203,79,79,271,514,316,428,428,428,592,341,341,341,645,645,449,275,275,188,188,188,188,188,188,188,188,297,297,297,297,94,14,199,199,199,199,199,199,14,14,14,14,14,14,14,14,14,31,31,31,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,70,117,58,58,58,58,14,14,14,14,14,14,14,14,14,14,14,126,126,14,132,132,91,91,91,91,91,41,35,14,14,36,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,64,328,214,399,399,399,508,431,284,490,434,434,332,609,470,470,470,470,470,921,921,668,668,470,470,470,470,470,470,470,470,470,470,332,388,537,557,557,557,607,607,607,608,708,808,858,858,858,858,858,858,858,858,858,858,878,878,878,878,878,878,878,878,907,907,1007,1057,1057,1108,1108,1108,1108,1108,1108,1108,1108,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1158,1208,1208,1208,1208,1208,1208,1208,1208,1308,1592,1592,1592,1592,1592,1592,1592,1592,1692,1892,1892,1892,1892,1892,1892,1892,1892,2060,2060,2187,2187,2187,2396,2557,2719,2719,2885,2974,3211,3363,3492,3609,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3698,3798,3856,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3953,3499,3499,3499,3499,3499,3584,3641,3641,3641,3641,3641,3641,3641,3765,3936,3936,3936,3936,3870,3804,3804,3804,3804,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,3966,4319,4319,4319,4319,4319,4319,4720,4720,4720,4720,4720,4748,4748,5169,5269,5542,5542,5542,5542,5542,5542,5542,6487,6487,6487,6487,6800,6363,6363,7521,7521,7521,7521,7521,7521,7521,7521,7647,7647,7780,7780,7780,7780,7780,9695,9820,9930,10565,10601,10601,10601,10601,10636,10636,10636,10636,10636,10636,10636,10636,10636,10727,10932,10932,11882,11882,11882,11882,11882,12001,12001,12087,12177,12177,12343,12578,12578,12578,12578,12870,12870,12870,12870,11928,11928,11928,12012,12012,12012,12012,12012,12012,12012,12012,10737,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9462,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9610,9431,9431,9686,9686,9686,9686,9686,9686,9034,9034,9034,9034,9034,9958,10121,10726,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,10074,8923,8923,8923,8923,9290,9290,9290,9290,9290,9290,9290,9290,9290,9290,9290,9290,9290,9322,9322,9322,9513,9513,9513,9513,9513,9513,9513,9513,9513,9513,9513,9513,9847,9847,9847,9847,9847,9847,9847,9847,9847,9847,9847,10141,10141,10141,10141,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,10184,12284,12284,12284,12284,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,14194,16129,16129,16129,17659,17659,17659,17659,18829,18829,18829,18829,18829,18829,18829,18829,18829,18829,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15908,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15401,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,15387,6742,6742,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,13677,18442,20597,20597,21003,21003,21369,21369,21369,21369,21369,21369,21369,21369,23579,23579,23579,26876,26876,27500,27756,27756,27756,27756,27756,27756,27756,27756,27756]},"Roth IRA":{"v":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,99,89,90,91,98,178,170,164,210,271,262,262,255,268,277,296,302,250,336,370,367,375,363,346,381,364,353,358,375,343,326,352,391,397,388,333,313,295,291,313,280,303,309,309,308,334,343,364,346,327,360,343,339,306,290,314,329,342,315,396,425,412,438,402,404,406,390,414,427,427,416,390,384,443,439,430,411,384,381,402,394,411,428,413,367,357,488,481,508,459,459,459,438,420,453,453,453,441,459,437,482,501,517,539,552,560,560,564,548,518,562,621,613,612,645,650,605,634,702,762,721,695,748,705,696,673,703,729,742,694,702,702,643,640,676,641,653,654,647,662,697,687,662,693,655,622,628,677,670,735,723,738,755,727,768,752,731,717,769,799,826,813,786,754,756,756,771,759,729,759,755,755,760,748,737,730,723,900,914,960,992,1003,979,953,940,998,1008,976,1005,1003,995,1037,1037,1091,1169,1156,1167,1124,1088,1225,1386,1386,1396,1330,1385,1397,1367,1389,1349,1392,1404,1508,1554,1603,1610,1573,1573,1551,1460,1496,1436,1411,1516,1502,1499,1565,1590,1590,1540,1495,1486,1528,1540,1610,1700,1667,1747,1774,1745,1663,1676,1679,1737,1692,1731,1833,1844,1841,1675,1731,1710,1758,1694,1734,1727,1841,1944,1868,1905,1844,1849,2037,2008,2114,1942,1977,2035,2178,2212,2243,2247,2247,2250,2193,2096,2082,2117,2204,2231,2279,2122,2132,2178,2167,2043,2068,2104,2000,2032,2112,2127,2164,2180,2270,2243,2365,2376,2437,2491,2487,2336,2427,2384,2270,2187,2088,2082,2153,1944,1870,1906,1902,1940,2057,2184,2305,2310,2365,2371,2325,2541,2494,2704,2738,2746,2772,2885,2777,2802,2802,2801,2790,2774,2811,2774,2802,2716,2702,2649,2810,2859,3044,3112,3242,3320,3361,3376,3427,3191,3370,3391,3391,3519,3539,3527,3456,3456,3174,3092,3208,3234,3480,3489,3506,3531,3511,3511,3574,3577,2684,2677,2699,2740,2818,2809,2919,3014,3257,3370,3438,3768,3790,3756,3872,3959,4113,4052,3863,4022,4098,4022,4022,4038,4017,4385,4279,4363,4372,4301,4466,4779,4945,4810,5240,5548,5178,5244,5439,5165,5279,5190,5316,5258,5459,5562,5556,5586,5573,5701,5640,5640,5709,5720,5769,5662,5720,5820,6023,5785,6075,5967,6176,6422,6443,6549,6365,6467,6760,7113,7344,7600,8076,7567,7161,7426,7832,8136,7959,7915,7865,7908,8009,8292,8669,8605,8569,8818,8980,8985,8784,9157,9157,9355,9051,8929,8811,8820,8835,9485,9432,9377,9499,9711,10322,10630,10528,11013,11169,11169,10591,10424,10020,10369,10662,10624,10695,10980,11660,12276,12276,12537,12898,13103,13624,12312,12691,12848,13026,11703,11872,11406,12343,12120,10671,10704,11100,11388,10577,11833,10532,9817,9375,9661,9293,10340,10361,10421,11351,11228,12314,12364,12879,12631,12918,11962,12637,12022,12128,11760,11658,12229,12229,10793,10925,11085,10071,10491,10874,11681,11785,12037,11706,11721,11542,12689,12349,12639,12964,13125,13636,13429,13390,12714,12704,12589,13106,12759,13190,13377,13240,12929,13367,12382,12432,12547,12638,12667,12603,12163,13118,13488,13363,13751,13095,12063,12222,12014,12489,13897,14585,14294,13865,13346,13100,12701,12250,12742,13020,12845,13025,13219,13061,12988,12626,12626,13106,13730,13643,14103,14034,14552,14394,14236,15234,14908,15685,16707,16824,14922,14586,14569,15242,16191,16191,16027,15199,14678,14171,14171,13731,14813,15392,14540,14716,14716,14263,14525,14414,15605,15160,16048,16048,16476,16763,16702,16108,14458,14855,14667,15188,15405,14826,15294,15449,15482,14825,15050,15114,15230,15960,16093,16093,16355,16740,16618,15435,14924,14287,14403,13004,13833,13046,13084,13627,12614,13089,11493,11405,11984,11584,12394,12493,12008,12420,12474,12565,13631,13769,12801,12516,11636,11657,11894,12263,10146,8445,8461,7887,10743,9233,9763,9908,9981,9292,9222,9222,8641,9156,9859,10743,11316,11305,11356,11291,11406,11950,11671,11383,11626,11965,12260,13938,14837,15251,15074,15217,14993,14934,14283,14284,13878,13878,15031,14811,14946,14396,14676,15233,15270,14304,14672,15219,15920,15788,15749,15174,15938,15453,15605,15605,15452,16087,16822,16883,17163,17186,17229,16729,17458,17733,17733,16903,17330,17534,17893,17883,17760,17984,18103,18295,18407,18526,18123,18122,17751,17923,18481,18414,18591,15516,14910,15508,15279,15509,15903,16365,16424,17226,17530,17507,16821,16930,16275,15978,16115,17134,17181,17510,17567,17681,16634,16634,16217,16339,16706,17097,17277,17324,17803,18321,18862,19401,19663,19620,20427,20562,21284,20947,21141,20679,21054,21183,21513,22386,22585,22188,23540,22368,23693,23503,20407,22419,21458,22513,22521,22749,23591,23287,22267,23286,23748,25358,25802,26621,25416,25840,26354,24029,25419,23810,23128,24650,23659,23986,21964,21954,21326,20358,20983,19131,19380,21279,21410,22461,22461,23108,23102,23836,24804,24583,24972,25118,25182,25819,25415,23382,23421,23546,21634,22774,23802,24410,24630,24775,24775,24608,24130,23961,23328,23328,24446,25209,26185,25738,24970,26351,26622,26953,26438,27178,27819,27819,26329,28142,28592,28114,27743,28927,30281,30102,27969,28783,27468,24919,24595,27386,28207,28053,29343,27538,27813,27813,27738,28352,28033,28645,28041,29015,30196,28112,27157,27250,24579,25791,25313,23166,24827,25192,25702,23773,23649,24642,25056,24508,24487,23081,23901,24336,24994,22408,21390,19663,22203,23597,23472,23472,23973,24349,27496,18700,21747,21959,22469,23127,23149,23633,23483,23283,23731,23473,24038,24160,23793,23876,24059,24368,24314,24672,25485,21563,19526,19967,19593,20047,20293,19452,19063,18908,19446,19449,19620,19620,20157,20184,20361,20318,20322,20778,20660,20280,18635,19247,18855,18182,19086,19292,20058,19403,19260,19953,19953,20087,18851,18691,18834,18447,19276,19864,19386,18561,18561,19163,18564,18722,19183,19351,18685,19040,18959,18507,18127,17991,18569,18577,17687,17375,17081,16811,16243,16931,16872,17164,17896,17825,17785,18111,17855,17835,18037,18334,18296,18318,17849,17858,17728,17878,17419,17597,17542,18102,17743,18009,17692,17830,18185,18068,18068,18224,18187,17917,18093,17604,17543,17610,18079,18265,18930,19172,18960,18915,18972,18673,18616,18714,18763,19187,19432,19535,19451,19019,19050,18794,18753,18203,18029,17515,17848,17845,18240,17497,17822,18260,18739,18821,18605,17769,17467,17559,17414,16169,16559,17208,17066,17665,17655,17289,16694,16640,16693,16269,14838,16617,16593,16718,16718,17500,17947,18679,18337,18756,17558,16558],"k":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,0,0,0,0,0,0,0,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,2,6,6,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,60,60,60,60,60,60,60,60,60,67,73,73,73,0,0,0,0,0,0,0,500,500,500,424,1548,1782,1782,1782,1782,1782,1524,1524,1192,934,934,712,712,712,712,712,712,1212,1212,1212,1213,1213,1213,1054,1054,1054,1054,1054,1054,1054,1059,1059,1839,1695,1409,1409,1409,1257,1257,1257,958,958,958,958,958,958,958,894,896,901,907,907,907,659,659,510,1010,1010,951,951,951,709,1178,921,569,206,0,0,0,0,0,0,0,4,504,504,504,504,504,504,504,504,504,1004,1004,1005,1005,1005,1005,1005,1005,1005,1005,1005,1005,1005,1510,1510,1416,1416,1916,1916,1916,1823,1823,1823,1823,2323,2323,2323,2323,2323,2213,2213,2052,2052,2060,2060,2073,2084,2084,2084,2084,2084,2084,2084,2084,2084,2084,1711,1512,1257,1257,1122,801,448,340,255,255,263,520,253,45,0,0,0,0,0,0,0,2,2,2,2,2,2,2,2,2,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,8,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,19,19,19,19,19,19,702,1314,1314,1314,1315,1178,1178,1178,1178,1178,1178,1178,1178,1178,1178,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,1182,988,1015,1015,1015,2015,2015,2015,1718,1718,1580,1359,1359,2359,2359,2359,2359,2138,2138,2138,2138,1758,1758,1758,1758,1520,1295,1295,1295,1295,1295,1295,936,936,937,937,937,937,937,937,943,750,418,418,280,1071,871,640,640,425,425,239,239,239,239,239,239,139,139,0,5,5,5,5,5,5,0,23,23,23,0,0,0,0,500,361,361,361,673,673,673,680,680,680,680,680,680,680,681,681,681,681,681,681,681,681,681,681,681,683,690,690,690,690,690,690,690,690,690,690,1693,1693,1693,1693,1693,1693,1693,1693,1693,1693,1697,1697,1697,1697,1697,1697,1697,1697,1697,1697,1697,1702,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,1695,3892,3892,3892,3892,3892,3892,3892,3892,3892,3892,3894,3894,3894,3894,3894,3531,3531,3531,3531,3531,3531,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3543,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3561,3572,3572,3572,3572,3572,3572,3572,3572,3572,3574,3574,3574,3574,3574,3574,3576,3576,3576,3576,3576,3587,3593,3593,3593,3593,3597,3597,3597,3597,3597,3599,3599,3599,3599,3599,3600,3600,3600,3600,3600,3600,3600,3600,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3662,3673,3673,3673,3673,3673,3673,3673,3673,3673,3674,3674,3674,3674,3674,3674,3674,3674,3674,3674,3674,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3684,3700,3700,3700,3700,3700,3700,3700,13640,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11370,11395,11395,11395,11395,11425,15443,3982,3982,3982,3982,3984,3984,3984,3984,3984,3984,3984,3984,3984,3984,3984,4003,4003,4003,4003,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4021,4041,4041,4041,4041,4041,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4059,4070,4070,4070,4070,4089,4089,4089,4089,4089,4091,4091,4091,4091,4091,4091,4091,4090,4090,4090,4090,4090,4102,4102,4102,4102,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4120,4128,4139,4139,4139,4139,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,4157,3812,3812,3812,3812,3812,3824,3824,3824,3824,3403,3403,3403,3403,3403,3403,3403,3405,3405,3405,3405,3395,3395,2775,2519,2519,2520,2520,2520,2520,2520,2520,2520],"d":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,100,100,100,100,100,200,200,200,250,314,314,314,314,314,314,314,314,314,393,443,443,443,443,443,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,495,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,640,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,668,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,905,976,976,976,976,976,976,976,976,976,976,1040,1040,1040,1040,1157,1157,1352,1352,1352,1475,1475,1475,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1538,1684,1684,1684,1684,1684,1761,1857,1857,1857,1857,1857,1857,1857,1857,1857,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1990,1991,2173,2173,2173,2173,2173,2173,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,2673,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,3173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4173,4673,4673,4673,4673,4673,4673,5673,5673,5673,5673,5774,5774,5774,5774,5774,5774,5774,5774,6274,6274,6274,6274,6274,6274,6274,6274,6274,6774,6774,6774,6774,6774,6774,6774,6774,6774,6774,6774,6774,6774,7274,7274,7274,7274,7774,7774,7774,7774,7774,7774,7774,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8274,8774,8774,8774,8844,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9018,9089,9089,9089,9089,9190,9190,9190,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,9321,10321,10321,10321,10321,10321,10321,10321,10321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,11321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12321,12376,12376,12376,12376,12376,12376,12376,12456,12456,12456,12456,12476,12476,12476,12476,12976,12976,12976,12976,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,13476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14476,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,14519,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19],"c":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,100,100,100,100,100,200,200,200,250,314,314,314,314,314,314,314,314,314,393,444,444,444,444,444,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,496,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,641,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,672,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,913,990,990,990,990,990,990,990,990,990,990,1055,1055,1055,1055,1172,1172,1367,1367,1367,1490,1490,1490,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1553,1700,1700,1700,1700,1700,1778,1873,1873,1873,1873,1873,1873,1873,1873,1873,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,2013,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,1978,2052,2233,2233,2233,2233,2233,2233,2233,2233,2233,2309,1643,1514,1514,1514,1514,1514,1772,1772,2104,2367,2367,2588,2588,2588,2588,2588,2588,2588,2588,2588,2588,2588,2588,2747,2747,2747,2747,2747,2747,2747,2747,2747,2967,3111,3397,3397,3397,3550,3550,3550,3848,3848,3848,3848,3848,3848,3848,3912,3912,3912,3912,3912,3912,4161,4161,4310,4310,4310,4369,4369,4369,4610,5142,5399,5751,6114,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6422,6515,6515,6515,6515,6515,6608,6608,6608,6608,6608,6608,6608,6608,6608,6718,6718,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,6880,7252,7451,7707,7707,7842,8163,8516,8624,8709,8709,8709,8952,9219,9427,9542,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9716,9788,9788,9788,9788,9892,9892,9892,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,10023,9710,9486,9486,9486,9486,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9623,9817,9817,9817,9817,9817,9817,9817,10114,10114,10253,10473,10473,10473,10473,10473,10473,10694,10694,10694,10694,11074,11074,11074,11074,11319,11544,11544,11544,11544,11544,11544,11904,11904,11904,11904,11904,11904,11904,11904,11904,12097,12429,12429,12567,12779,12979,13210,13210,13425,13425,13612,13612,13612,13612,13612,13612,13712,13712,13905,13905,13905,13905,13905,13905,13905,13991,13991,13991,13991,14035,14035,14035,14035,14035,14173,14173,14173,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14362,14401,14401,14401,14401,14401,14401,14401,14401,14401,14406,14406,14406,14406,14406,14406,14406,14406,14406,14406,14406,14406,14406,13339,13339,13339,13339,13339,13339,13339,13344,13344,13344,13344,13344,13344,13344,13344,13707,13707,13707,13707,13707,13707,13707,13707,13707,13707,13707,13707,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13714,13728,13728,13728,13728,13728,13728,13728,13728,13728,13728,13731,13731,13731,13731,13731,13734,13734,13734,13734,13734,13737,13737,13737,13737,13737,13740,13740,13740,13740,13740,13741,13741,13741,13741,13741,13741,13741,13741,13741,13741,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13736,13739,13739,13739,13739,13739,13740,13740,13740,13740,13741,13741,13741,13741,13741,13741,13743,13743,13743,13743,13744,13744,13744,13744,13744,13745,13745,13745,13745,13745,13747,13747,13747,13747,13747,13747,13748,13748,13748,13748,13750,13750,13750,13750,13750,13751,13751,13751,13751,13751,13752,13752,13752,13752,13752,13754,13754,13754,13754,13754,13755,13755,13755,13755,13755,13756,13756,13756,13756,13756,13756,13757,13757,10180,17674,17675,17675,17675,17675,17675,17677,17677,17677,17677,17677,17678,17678,17678,17678,17678,17679,17679,17679,13659,12770,12772,12772,12772,12772,12772,12774,12774,12774,12774,12774,12774,12776,12776,12776,12776,12778,12778,12778,12778,12778,12780,12780,12780,12780,12780,12781,12781,12781,12781,12781,12781,12782,12782,12782,12782,12784,12784,12784,12784,12784,12784,12785,12785,12785,12785,12787,12787,12787,12787,12787,12788,12788,12788,12788,12788,12789,12789,12789,12789,12789,12791,12791,12791,12791,12791,12792,12792,12792,12792,12792,12793,12793,12793,12793,12793,12794,12794,12794,12794,12794,12795,12795,12795,12795,12795,12795,12796,12796,12796,12796,12798,12798,12798,12798,12798,12799,12799,12799,12799,12799,12800,12800,12800,12800,12800,12802,12802,12802,12802,12802,12803,12803,12803,12803,12803,12804,12804,12804,12804,13149,13151,13151,13151,13151,13151,13152,13152,13152,13592,13592,13594,13594,13594,13594,13594,13595,13595,13595,13595,13607,13609,14229,14485,14485,14485,14485,14485,14485,14485,14485,14485]}},"meta":{"cash_now":{"Robinhood":4112,"Roth IRA":2520},"anchors":[{"account":"Robinhood","date":"2026-12-03","cash":4112.15},{"account":"Roth IRA","date":"2026-12-03","cash":2520.39}],"warnings":[],"no_price":["AONE","GMDA","HTZ","MKFG","OEG","RADA","SBRCY","SPPI","SUNW","XONE"],"built":"2026-12-07"}}
   },
   "insights": [
     {
       "tier": "alert",
       "icon": "📉",
-      "title": "11월 적자 -$1,892",
-      "body": "11월은 수입 $6,080보다 지출 $7,972이 많아 $1,892 적자입니다. 가장 큰 변동지출부터 줄이면 흑자 전환이 가능합니다.",
+      "title": "11월 적자 -$1,961",
+      "body": "11월은 수입 $6,030보다 지출 $7,991이 많아 $1,961 적자입니다. 가장 큰 변동지출부터 줄이면 흑자 전환이 가능합니다.",
       "severity": "high",
       "score": 95,
       "top": true
@@ -29446,10 +26638,10 @@ window.APP_DATA = {
     {
       "tier": "alert",
       "icon": "🔺",
-      "title": "식비 지출 79% 급증",
-      "body": "11월 식비 지출이 $1,592로 과거 평균 $889보다 79%($704) 많습니다. 일회성인지 반복되는지 확인하세요.",
+      "title": "식비 지출 74% 급증",
+      "body": "11월 식비 지출이 $1,543로 과거 평균 $889보다 74%($654) 많습니다. 일회성인지 반복되는지 확인하세요.",
       "severity": "high",
-      "score": 90.8,
+      "score": 89.7,
       "evidence": [
         "비교 대상: 최근 10개월 평균 $889"
       ],
@@ -29470,33 +26662,21 @@ window.APP_DATA = {
     {
       "tier": "alert",
       "icon": "📆",
-      "title": "2026년 11월까지 지출 +20%",
-      "body": "Raw Data 기준 2026년 1~11월 지출은 $66,947로, 2025년 같은 기간 $55,748보다 $11,199 늘었습니다.",
+      "title": "2026년 11월까지 지출 +25%",
+      "body": "Raw Data 기준 2026년 1~11월 지출은 $69,467로, 2025년 같은 기간 $55,748보다 $13,719 늘었습니다.",
       "severity": "high",
       "score": 86,
       "history": {
         "period": "2026-01~2026-11",
-        "delta": 11199.28,
-        "ratio": 0.2009
+        "delta": 13719.21,
+        "ratio": 0.2461
       },
       "evidence": [
-        "2026년 YTD: $66,947",
+        "2026년 YTD: $69,467",
         "2025년 YTD: $55,748",
         "비교 기간: 1월~11월"
       ],
       "source": "연말정산 RAW DATA",
-      "top": true
-    },
-    {
-      "tier": "alert",
-      "icon": "🔺",
-      "title": "가족지원 지출 46% 급증",
-      "body": "11월 가족지원 지출이 $800로 과거 평균 $547보다 46%($253) 많습니다. 일회성인지 반복되는지 확인하세요.",
-      "severity": "medium",
-      "score": 84.3,
-      "evidence": [
-        "비교 대상: 최근 6개월 평균 $547"
-      ],
       "top": true
     },
     {
@@ -29508,7 +26688,7 @@ window.APP_DATA = {
       "score": 84,
       "history": {
         "category": "생활용품",
-        "delta": 4333.3,
+        "delta": 4333.33,
         "ratio": 2.4664
       },
       "evidence": [
@@ -29517,13 +26697,25 @@ window.APP_DATA = {
         "차이: $4,333"
       ],
       "source": "연말정산 RAW DATA",
+      "top": true
+    },
+    {
+      "tier": "alert",
+      "icon": "🔺",
+      "title": "생활용품 지출 37% 급증",
+      "body": "11월 생활용품 지출이 $791로 과거 평균 $578보다 37%($214) 많습니다. 일회성인지 반복되는지 확인하세요.",
+      "severity": "medium",
+      "score": 82.4,
+      "evidence": [
+        "비교 대상: 최근 9개월 평균 $578"
+      ],
       "top": false
     },
     {
       "tier": "insight",
       "icon": "💰",
       "title": "11월 투자저축 $50 (저축률 1%)",
-      "body": "수입 $6,080 중 $50을 Robinhood·Roth IRA에 납입했습니다. 최근 평균 저축률은 2%입니다.",
+      "body": "수입 $6,030 중 $50을 Robinhood·Roth IRA에 납입했습니다. 최근 평균 저축률은 2%입니다.",
       "severity": "medium",
       "score": 80,
       "top": false
@@ -29531,35 +26723,35 @@ window.APP_DATA = {
     {
       "tier": "insight",
       "icon": "🧭",
-      "title": "12월 예상 지출 $5,542",
-      "body": "15일차 현재 지출 $3,284입니다. 과거 지출 시점을 반영하면 월말 $5,542로 최근 기준 $5,879 대비 -$337 차이로 마감될 수 있어요.",
+      "title": "12월 예상 지출 $6,381",
+      "body": "15일차 현재 지출 $3,914입니다. 과거 지출 시점을 반영하면 월말 $6,381로 최근 기준 $6,196 대비 $185 차이로 마감될 수 있어요.",
       "severity": "good",
       "score": 74,
       "forecast": {
-        "expense": 5541.97,
-        "daily_limit": 169.06,
-        "historical_progress": 0.616,
+        "expense": 6381.05,
+        "daily_limit": 129.73,
+        "historical_progress": 0.6018,
         "sample_months": 18,
         "method": "historical_remaining_spend"
       },
       "evidence": [
         "분석일수: 15/31일",
-        "현재 지출: $3,284",
-        "과거 지출 중앙값: $5,879",
-        "과거 패턴상 현재 시점 누적 비중: 62% (18개월)",
-        "남은 기간 변동지출 일일 한도: $169"
+        "현재 지출: $3,914",
+        "과거 지출 중앙값: $6,196",
+        "과거 패턴상 현재 시점 누적 비중: 60% (18개월)",
+        "남은 기간 변동지출 일일 한도: $130"
       ],
       "top": false
     },
     {
       "tier": "alert",
       "icon": "🧭",
-      "title": "최근 12개월 월평균 지출 $5,910",
-      "body": "최근 12개월 평균은 $5,910이고, 그 이전 12개월 평균 $5,327 대비 +11%입니다. 월 예산 기준선은 최근 12개월 평균을 우선으로 잡는 편이 현실적입니다.",
+      "title": "최근 12개월 월평균 지출 $6,120",
+      "body": "최근 12개월 평균은 $6,120이고, 그 이전 12개월 평균 $5,327 대비 +15%입니다. 월 예산 기준선은 최근 12개월 평균을 우선으로 잡는 편이 현실적입니다.",
       "severity": "medium",
       "score": 74,
       "history": {
-        "recent_12_avg": 5910.43,
+        "recent_12_avg": 6120.43,
         "previous_12_avg": 5326.9
       },
       "evidence": [
@@ -29567,6 +26759,27 @@ window.APP_DATA = {
         "이전 12개월: 2024-12~2025-11"
       ],
       "source": "연말정산 RAW DATA",
+      "top": false
+    },
+    {
+      "tier": "insight",
+      "icon": "🔮",
+      "title": "90일 후 현금 예상 범위 -$1,258~$3,239",
+      "body": "최근 11개월 순현금흐름의 25~75백분위를 적용한 범위입니다. 중앙 시나리오는 $893이며, 월별 편차가 커 보수적 관리가 필요합니다.",
+      "severity": "medium",
+      "score": 68,
+      "cash_forecast": {
+        "low": -1258.33,
+        "mid": 893.01,
+        "high": 3238.83,
+        "sample_months": 11
+      },
+      "evidence": [
+        "현재 현금: $236",
+        "월 순현금흐름 25백분위: -$498",
+        "월 순현금흐름 중앙값: $219",
+        "월 순현금흐름 75백분위: $1,001"
+      ],
       "top": false
     },
     {
@@ -29586,43 +26799,21 @@ window.APP_DATA = {
     {
       "tier": "recommendation",
       "icon": "🔁",
-      "title": "확인된 구독 3종 월 $75 (연 $900)",
-      "body": "헬스장 $29, 세차 구독 $26, ai 구독 $20. 최근 11개월 중 최소 절반 이상 반복되고 금액 변동이 작은 항목만 포함했습니다. 가장 큰 항목은 헬스장($29/월)입니다.",
+      "title": "확인된 구독 2종 월 $55 (연 $660)",
+      "body": "헬스장 $29, 세차 구독 $26. 최근 11개월 중 최소 절반 이상 반복되고 금액 변동이 작은 항목만 포함했습니다. 가장 큰 항목은 헬스장($29/월)입니다.",
       "severity": "medium",
       "score": 60,
       "evidence": [
         "헬스장: 11개월 결제, 출현율 100%, 중앙값 $29",
-        "세차 구독: 9개월 결제, 출현율 82%, 중앙값 $26",
-        "ai 구독: 7개월 결제, 출현율 64%, 중앙값 $20"
-      ],
-      "top": false
-    },
-    {
-      "tier": "insight",
-      "icon": "🔮",
-      "title": "90일 후 현금 예상 범위 $2,013~$8,945",
-      "body": "최근 11개월 순현금흐름의 25~75백분위를 적용한 범위입니다. 중앙 시나리오는 $5,629이며, 최근 범위에서는 현금이 유지됩니다.",
-      "severity": "good",
-      "score": 58,
-      "cash_forecast": {
-        "low": 2013.2,
-        "mid": 5629.16,
-        "high": 8945.35,
-        "sample_months": 11
-      },
-      "evidence": [
-        "현재 현금: $3,470",
-        "월 순현금흐름 25백분위: -$485",
-        "월 순현금흐름 중앙값: $720",
-        "월 순현금흐름 75백분위: $1,825"
+        "세차 구독: 9개월 결제, 출현율 82%, 중앙값 $26"
       ],
       "top": false
     },
     {
       "tier": "insight",
       "icon": "🏠",
-      "title": "고정비가 지출의 56%",
-      "body": "11월 고정비 $4,432로 전체 지출의 56%를 차지합니다. 고정비는 한 번 줄이면 매달 절약되므로 보험·통신·구독 재협상 효과가 큽니다.",
+      "title": "고정비가 지출의 55%",
+      "body": "11월 고정비 $4,432로 전체 지출의 55%를 차지합니다. 고정비는 한 번 줄이면 매달 절약되므로 보험·통신·구독 재협상 효과가 큽니다.",
       "severity": "medium",
       "score": 58,
       "top": false
@@ -29659,20 +26850,20 @@ window.APP_DATA = {
     {
       "tier": "insight",
       "icon": "🌱",
-      "title": "차량유지비 지출 $202 감소",
-      "body": "차량유지비 지출이 과거 평균보다 $202 줄었습니다. 무리 없이 줄어든 항목이라면 다음 달에도 같은 패턴을 유지해보세요.",
+      "title": "기타 지출 $204 감소",
+      "body": "기타 지출이 과거 평균보다 $204 줄었습니다. 무리 없이 줄어든 항목이라면 다음 달에도 같은 패턴을 유지해보세요.",
       "severity": "good",
       "score": 54,
       "evidence": [
-        "차량유지비 과거 평균 대비 변화: -$202"
+        "기타 과거 평균 대비 변화: -$204"
       ],
       "top": false
     },
     {
       "tier": "insight",
       "icon": "🧩",
-      "title": "2024년 이후 상위 3개 항목이 지출의 51%",
-      "body": "2024-01~2026-11 누적 지출 $189,008 중 상위 3개 항목은 주거/통신 $43,635, 식비 $34,845, 대출 $17,132입니다. 필수비와 선택비를 나눈 뒤 조정 가능한 항목부터 보는 것이 좋습니다.",
+      "title": "2024년 이후 상위 3개 항목이 지출의 50%",
+      "body": "2024-01~2026-11 누적 지출 $191,528 중 상위 3개 항목은 주거/통신 $43,635, 식비 $34,795, 대출 $17,132입니다. 필수비와 선택비를 나눈 뒤 조정 가능한 항목부터 보는 것이 좋습니다.",
       "severity": "low",
       "score": 52,
       "history": {
@@ -29683,18 +26874,18 @@ window.APP_DATA = {
           },
           {
             "name": "식비",
-            "amount": 34844.99
+            "amount": 34795.26
           },
           {
             "name": "대출",
             "amount": 17131.9
           }
         ],
-        "share": 0.5059
+        "share": 0.4989
       },
       "evidence": [
         "주거/통신: $43,635",
-        "식비: $34,845",
+        "식비: $34,795",
         "대출: $17,132"
       ],
       "source": "연말정산 RAW DATA",
@@ -29713,31 +26904,31 @@ window.APP_DATA = {
       "tier": "insight",
       "icon": "📊",
       "title": "최근 3개월 지출 안정 추세",
-      "body": "최근 3개월 중앙값 $6,927은 이전 3개월 중앙값 $7,460 대비 -7%입니다.",
+      "body": "최근 3개월 중앙값 $7,922은 이전 3개월 중앙값 $7,460 대비 +6%입니다.",
       "severity": "low",
       "score": 40,
       "evidence": [
         "이전 3개월: $5,308, $7,460, $7,853",
-        "최근 3개월: $5,472, $6,927, $7,972"
+        "최근 3개월: $7,922, $6,953, $7,991"
       ],
       "top": false
     }
   ],
   "scores": {
     "health": {
-      "score": 20,
+      "score": 15,
       "label": "기초 단계",
       "parts": {
         "저축률": 5,
         "현금흐름": 0,
-        "비상금": 15,
+        "비상금": 0,
         "소비안정성": 75
       },
       "method": "ratio_based_heuristic"
     },
     "lifestyle_inflation": {
-      "score": 35,
-      "label": "낮음",
+      "score": 60,
+      "label": "높음",
       "method": "recent_3m_vs_prior_3m"
     },
     "savings_momentum": {
@@ -29748,18 +26939,16 @@ window.APP_DATA = {
   },
   "action_items": {
     "now": [
-      "11월 적자 $1,892 — 다음달 변동지출 한도 $5,108 설정",
+      "11월 적자 $1,961 — 다음달 변동지출 한도 $5,434 설정",
+      "남은 16일 변동지출 하루 $130 이하로 관리",
       "주거비 급증분 점검 (과거比 +$1,084)"
     ],
-    "keep": [
-      "현재 지출 속도 유지 — 예상 월말 지출 $5,542"
-    ],
+    "keep": [],
     "reduce": [
-      "확인된 구독 3종 중 ai 구독 이용 여부 점검",
       "생활용품 평소 지출 월 $75 조정 목표"
     ],
     "watch": [
-      "반복지출 후보 7개 확인",
+      "반복지출 후보 6개 확인",
       "고정비 비중 높음 — 보험·통신 재협상 검토"
     ]
   },
@@ -29785,25 +26974,25 @@ window.APP_DATA = {
       },
       {
         "name": "식비",
-        "delta": 704
+        "delta": 654
       },
       {
-        "name": "가족지원",
-        "delta": 472
+        "name": "생활용품",
+        "delta": 272
       }
     ],
     "cat_decrease_top": [
       {
-        "name": "차량유지비",
-        "delta": -202
-      },
-      {
         "name": "기타",
-        "delta": -201
+        "delta": -204
       },
       {
         "name": "보험",
         "delta": -182
+      },
+      {
+        "name": "차량유지비",
+        "delta": -133
       }
     ],
     "history_range": {
