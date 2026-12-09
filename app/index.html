@@ -3258,7 +3258,7 @@
     container.querySelectorAll('.asset-group').forEach(g => g.remove());
 
     // 그룹 순서 고정
-    const GROUP_ORDER = ['현금성 자산', '투자 자산', '신용카드 (부채)', '대출'];
+    const GROUP_ORDER = ['현금성 자산', '투자 자산', '신용카드 (부채)', '대출', '기타'];
     const byGroup = {};
     d.accounts.forEach(a => {
       (byGroup[a.group] = byGroup[a.group] || []).push(a);
@@ -3333,7 +3333,7 @@
         ${uniqAccs.map(name => {
           const count = txs.filter(t => t.account === name || ACTIVE_KEY_TO_DISPLAY[t.account] === name).length;
           // 'Chase'로만 줄이면 Chase 계좌 3개가 구분되지 않는다 → 계좌마다 다른 짧은 이름
-          const short = ({ 'Chase Checking': 'Checking', 'Chase Sapphire': 'Sapphire', 'Chase Marriott': 'Marriott', 'Robinhood Bank': 'RH Bank' })[name] || name;
+          const short = ({ 'Chase Checking': 'Checking', 'Chase Sapphire': 'Sapphire', 'Chase Marriott': 'Marriott', 'Robinhood Bank': 'RH Bank', 'Robinhood Checking': 'RH Checking', 'Robinhood Gold': 'RH Gold' })[name] || name;
           return `<button class="chip account-chip${count ? '' : ' is-empty'}" data-account="${name}">${short}<span class="chip-n">${count}</span></button>`;
         }).join('')}`;
       // 칩 핸들러 재연결
@@ -3505,8 +3505,14 @@
   function populateAccountSelect() {
     const sel = document.getElementById('inAccount');
     const lastUsed = localStorage.getItem('lastAccount') || 'Chase Sphire';
-    sel.innerHTML = MODAL_ACCOUNTS.map(a =>
-      `<option value="${a}" ${a === lastUsed ? 'selected' : ''}>${ACCOUNT_DISPLAY_NAMES[a] || a}</option>`
+    // 계좌가 많아져서 그룹(신용카드/현금성/투자…)으로 묶어 보여줌. 지출에 자주 쓰는 카드가 위로.
+    const opt = a => `<option value="${a}" ${a === lastUsed ? 'selected' : ''}>${ACCOUNT_DISPLAY_NAMES[a] || a}</option>`;
+    const ORDER = ['신용카드 (부채)', '현금성 자산', '투자 자산', '대출', '기타'];
+    const groups = {};
+    ACCOUNTS_MASTER.forEach(a => { (groups[a.group] = groups[a.group] || []).push(a.key); });
+    const names = ORDER.filter(g => groups[g]).concat(Object.keys(groups).filter(g => !ORDER.includes(g)));
+    sel.innerHTML = names.map(g =>
+      `<optgroup label="${g.replace(' (부채)', '')}">${groups[g].map(opt).join('')}</optgroup>`
     ).join('');
   }
 
